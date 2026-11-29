@@ -72,19 +72,19 @@ const labels = {
   ],
   "en": [
     "THE INTELLECTUAL DIARY",
-    "A kind of engineering of one’s own life. Not only technological systems, but the self, too.",
+    "A kind of life engineering: building technological systems and shaping the person I’m becoming.",
     "All essays",
     "Marina Ravliuk"
   ],
   "it": [
     "THE INTELLECTUAL DIARY",
-    "Una sorta di ingegneria della propria vita. Non solo dei sistemi tecnologici, ma anche di sé.",
+    "Una forma di ingegneria della vita: progettare sistemi tecnologici e, allo stesso tempo, dare forma a me stessa.",
     "Tutti gli articoli",
     "Marina Ravliuk"
   ],
   "ru": [
     "THE INTELLECTUAL DIARY",
-    "Своеобразная инженерия собственной жизни. Не только технологических систем, но и самой себя.",
+    "Своеобразная инженерия собственной жизни: я создаю не только технологические системы, но и саму себя.",
     "Все статьи",
     "Марина Равлюк"
   ]
@@ -192,7 +192,7 @@ if (index < 0) {
   document.querySelector("[data-story-section]").textContent = sections[lang][0];
   document.querySelector("[data-notes-section]").textContent = sections[lang][1];
   document.querySelector("#write-essay").textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
-  header.querySelector("p").textContent = intro;
+  heading.nextElementSibling.textContent = intro;
   const storyIntro = {
     uk: "Я народилася в Сокирянах. Від перших уроків на кухні до життя й роботи в Мілані, тут моя історія: рішення, втрати, зміни та шлях до себе.",
     en: "I was born in Sokyriany. From teaching at my kitchen table to building a life and work in Milan, this is my story of choices, loss, change and finding my way back to myself.",

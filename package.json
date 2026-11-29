@@ -1,5 +1,5 @@
 {
-  "name": "marina-ravliuk-portfolio",
+  "name": "marina-ravliuk-website",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -24,4 +24,3 @@
     "vite": "^7.1.3"
   }
 }
-
