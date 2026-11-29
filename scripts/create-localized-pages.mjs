@@ -12,16 +12,17 @@ if (matches.length !== 3) throw new Error('Expected metadata for UA, EN and IT i
 const meta = Object.fromEntries(['ua', 'en', 'it'].map((lang, i) =>
   [lang, { title: matches[i][1], description: matches[i][2] }]
 ));
+meta.ru = { title: 'Марина Равлюк — разработчица AI-агентов и автоматизаций', description: 'Независимая разработчица AI-агентов и автоматизаций в Милане. AI-агенты, автоматизация бизнеса, API-интеграции и разработка AI-систем.' };
 
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function substitute(html, pattern, value, label) {
   if (!pattern.test(html)) throw new Error('Missing metadata placeholder: ' + label);
   return html.replace(pattern, value);
 }
-for (const language of ['ua', 'en', 'it']) {
+for (const language of ['ua', 'ru', 'en', 'it']) {
   const { title, description } = meta[language];
   const url = 'https://marinaravliuk.com/' + language;
-  const ogLocale = language === 'ua' ? 'uk_UA' : language === 'en' ? 'en_US' : 'it_IT';
+  const ogLocale = language === 'ua' ? 'uk_UA' : language === 'ru' ? 'ru_RU' : language === 'en' ? 'en_US' : 'it_IT';
   let html = builtHTML;
   html = substitute(html, /<html lang="[^"]*"/, '<html lang="' + (language === 'ua' ? 'uk' : language) + '"', 'html-lang');
   html = substitute(html, /<title>[^<]*<\/title>/, '<title>' + escape(title) + '</title>', 'title');
