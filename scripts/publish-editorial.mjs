@@ -12,13 +12,6 @@ const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;
 const alternates = Object.entries(pages).map(([route, [lang]]) =>
   '<link rel="alternate" hreflang="' + lang + '" href="' + origin + '/' + route + '">');
 alternates.push('<link rel="alternate" hreflang="x-default" href="' + origin + '/">');
-const mav8Descriptions = {
-  uk: 'MAV8 об’єднує вісім навичок, які я застосовую, коли створюю цифрові рішення для клієнтів.',
-  en: 'MAV8 brings together the eight skills I use to build digital solutions for clients.',
-  it: 'MAV8 riunisce le otto competenze che uso per creare soluzioni digitali per i clienti.',
-  ru: 'MAV8 объединяет восемь навыков, которые я применяю, когда создаю цифровые решения для клиентов.',
-};
-
 for (const route of ['', ...Object.keys(pages)]) {
   const [lang, title, description] = pages[route || 'en'];
   const url = origin + '/' + route;
@@ -48,7 +41,6 @@ for (const route of ['', ...Object.keys(pages)]) {
     .replace(/<title>[^<]+<\/title>/, '<title>' + escape(title) + '</title>')
     .replace(/<meta name="description" content="[^"]+" \/>/, '<meta name="description" content="' + escape(description) + '" />')
     .replace('<!-- localized-home-metadata -->', metadata)
-    .replace(/(<p data-i18n="mav8About">)[^<]+/, (_, start) => start + escape(mav8Descriptions[lang]))
     .replace('value="en" selected', 'value="en"')
     .replace('value="' + lang + '"', 'value="' + lang + '" selected');
   if (route) {
