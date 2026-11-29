@@ -89,14 +89,14 @@ translations.ru = {
 
 translations.en.languageLabel = "Language";
 translations.en.pageTitle = "Marina Ravliuk — AI Agents & Automation Developer";
-translations.en.metaDescription = "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer based in Milan, Italy.";
+translations.en.metaDescription = "Independent AI Agents & Automation Developer in Milan. AI agents, business automation, API integrations and AI systems development and care.";
 translations.it.languageLabel = "Lingua";
 translations.it.pageTitle = "Marina Ravliuk — Agenti AI e automazioni";
-translations.it.metaDescription = "Marina Ravliuk, sviluppatrice indipendente a Milano. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali.";
+translations.it.metaDescription = "Sviluppatrice indipendente di agenti AI e automazioni a Milano. Agenti AI, automazione aziendale, integrazioni API e sviluppo e supporto di sistemi AI.";
 translations.uk.pageTitle = "Marina Ravliuk — AI Agents та автоматизація";
-translations.uk.metaDescription = "Марина Равлюк, незалежна розробниця з Мілана. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи.";
+translations.uk.metaDescription = "Незалежна розробниця AI Agents та автоматизацій у Мілані. AI-агенти, автоматизація бізнесу, API-інтеграції та розробка й підтримка AI-систем.";
 translations.ru.pageTitle = "Marina Ravliuk — AI Agents и автоматизация";
-translations.ru.metaDescription = "Марина Равлюк, независимая разработчица из Милана. Создаю ИИ-агентов и цифровые системы, автоматизирую бизнес-процессы.";
+translations.ru.metaDescription = "Независимая разработчица AI-агентов и автоматизаций в Милане. AI-агенты, автоматизация бизнес-процессов, интеграции API, разработка и поддержка AI-систем.";
 
 Object.assign(translations.en, {
   navAbout: "About", heroSecondary: "Get to know me", scrollCue: "SCROLL TO EXPLORE ↓", roleShort: "AI AGENTS · AUTOMATION",
@@ -199,13 +199,13 @@ Object.assign(translations.it, {
 });
 
 Object.assign(translations.en, {
-  pageTitle: "Marina Ravliuk | AI Agents, Automation & Digital Systems",
+  pageTitle: "Marina Ravliuk — AI Systems, Curiosity & Ideas",
   navAbout: "About", eyebrow: "Independent AI Agents & Automation Developer · Milan, Italy",
   heroLine1: "I build AI systems.", heroLine2: "I follow questions further.",
   heroLede: "AI agents, business automation and systems designed around real work. Beyond the build: an ongoing curiosity about how technology, people and change shape one another.",
-  heroCta: "Discuss a project", heroSecondary: "Read the diary", heroFoot: "AI systems · Human curiosity · Milan",
-  aboutKicker: "MEET MARINA", aboutTitle: "A builder by trade.<br /><em>Curious by nature.</em>", aboutNote: "Thoughtful systems, built around real people.",
-  aboutText: "I’m Marina Ravliuk, an independent AI Agents & Automation Developer. I build practical systems for teams, and I keep asking what sits behind them: how intelligence works, how people change, and how a clever idea becomes a thoughtful plan.",
+  heroCta: "Discuss a project", heroSecondary: "Read the journal", heroFoot: "AI systems · Human curiosity · Milan",
+  aboutKicker: "MEET MARINA", aboutTitle: "A builder by trade.<br /><em>Curious by nature.</em>",
+  aboutText: "I’m Marina Ravliuk, an independent AI Agents & Automation Developer based in Milan. I build practical systems for teams, and I keep asking what sits behind them: how intelligence works, how people change, and how a clever idea becomes a thoughtful plan. Home is Milan; curiosity travels.",
   journalPurpose: "AI ENGINEERING × HUMAN CURIOSITY",
   journalTitle: "How things work.<br />And what they make <em>possible.</em>",
   journalIntro: "A field notebook for the systems beneath everyday life: hardware, learning machines, agents, security—and the people who build and live with them.",
@@ -219,13 +219,13 @@ Object.assign(translations.en, {
   journalCardOneAlt: "Powder-blue woven texture with chocolate-brown stars", footerCredit: "Made in Milan, with curiosity."
 });
 Object.assign(translations.it, {
-  pageTitle: "Marina Ravliuk | Agenti AI, automazione e sistemi digitali",
+  pageTitle: "Marina Ravliuk — Sistemi AI, curiosità e idee",
   navAbout: "Chi sono", eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni · Milano, Italia",
   heroLine1: "Creo sistemi AI.", heroLine2: "Seguo le domande più lontano.",
   heroLede: "Agenti AI, automazioni aziendali e sistemi progettati intorno al lavoro reale. E una curiosità continua per il modo in cui tecnologia, persone e cambiamento si influenzano a vicenda.",
   heroCta: "Parliamo di un progetto", heroSecondary: "Leggi il diario", heroFoot: "Sistemi AI · Curiosità umana · Milano",
-  aboutKicker: "INCONTRA MARINA", aboutTitle: "Costruisco per mestiere.<br /><em>Esploro per natura.</em>", aboutNote: "Sistemi concreti, pensati per le persone.",
-  aboutText: "Sono Marina Ravliuk, sviluppatrice indipendente di agenti AI e automazioni. Creo sistemi pratici per i team e continuo a chiedermi cosa c’è dietro: come funziona l’intelligenza, come cambiano le persone e come un’idea diventa un piano ben pensato.",
+  aboutKicker: "INCONTRA MARINA", aboutTitle: "Costruisco per mestiere.<br /><em>Esploro per natura.</em>",
+  aboutText: "Sono Marina Ravliuk, sviluppatrice indipendente di agenti AI e automazioni con base a Milano. Creo sistemi pratici per i team e continuo a chiedermi cosa c’è dietro: come funziona l’intelligenza, come cambiano le persone e come un’idea diventa un piano ben pensato. Milano è casa; la curiosità viaggia.",
   journalPurpose: "AI ENGINEERING × CURIOSITÀ UMANA",
   journalTitle: "Come funzionano le cose.<br />E cosa rendono <em>possibile.</em>",
   journalIntro: "Un quaderno di ricerca sui sistemi sotto la superficie della vita quotidiana: hardware, apprendimento automatico, agenti, sicurezza e le persone che li costruiscono e li usano.",
@@ -239,13 +239,13 @@ Object.assign(translations.it, {
   footerCredit: "Creato a Milano, con curiosità."
 });
 Object.assign(translations.uk, {
-  pageTitle: "Марина Равлюк | AI-агенти, автоматизація та цифрові системи",
+  pageTitle: "Марина Равлюк — AI-системи, цікавість та ідеї",
   navAbout: "Про мене", eyebrow: "Незалежна розробниця AI-агентів та автоматизацій · Мілан, Італія",
   heroLine1: "Створюю AI-системи.", heroLine2: "І йду за питаннями далі.",
   heroLede: "AI-агенти, автоматизація бізнесу й системи, спроєктовані для реальної роботи. А поза розробкою — постійна цікавість до того, як технології, люди й зміни формують одне одного.",
-  heroCta: "Обговорити проєкт", heroSecondary: "Читати щоденник", heroFoot: "AI-системи · Людська цікавість · Мілан",
-  aboutKicker: "ЗНАЙОМСТВО З МАРИНОЮ", aboutTitle: "Створюю системи за фахом.<br /><em>Цікавлюся світом за природою.</em>", aboutNote: "Практичні системи, створені навколо людей.",
-  aboutText: "Я — Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
+  heroCta: "Обговорити проєкт", heroSecondary: "Читати блог", heroFoot: "AI-системи · Людська цікавість · Мілан",
+  aboutKicker: "ЗНАЙОМСТВО З МАРИНОЮ", aboutTitle: "Створюю системи за фахом.<br /><em>Цікавлюся світом за природою.</em>",
+  aboutText: "Я — Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій у Мілані. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план. Мілан — мій дім, а цікавість не знає кордонів.",
   journalPurpose: "AI ENGINEERING × ЛЮДСЬКА ЦІКАВІСТЬ",
   journalTitle: "Як усе працює.<br />І що це робить <em>можливим.</em>",
   journalIntro: "Дослідницький щоденник про системи під поверхнею повсякденного життя: апаратне забезпечення, машинне навчання, агентів, безпеку — і людей, які це створюють та використовують.",
@@ -259,13 +259,13 @@ Object.assign(translations.uk, {
   footerCredit: "Створено в Мілані з цікавістю."
 });
 Object.assign(translations.ru, {
-  pageTitle: "Марина Равлюк | ИИ-агенты, автоматизация и цифровые системы",
+  pageTitle: "Марина Равлюк — AI-системы, любопытство и идеи",
   navAbout: "Обо мне", eyebrow: "Независимый разработчик AI-агентов и автоматизации · Милан, Италия",
   heroLine1: "Создаю AI-системы.", heroLine2: "И иду за вопросами дальше.",
   heroLede: "AI-агенты, автоматизация бизнеса и системы для реальной работы. А за пределами разработки — постоянный интерес к тому, как технологии, люди и перемены влияют друг на друга.",
-  heroCta: "Обсудить проект", heroSecondary: "Читать дневник", heroFoot: "AI-системы · Человеческое любопытство · Милан",
-  aboutKicker: "ЗНАКОМСТВО С МАРИНОЙ", aboutTitle: "Создаю системы по профессии.<br /><em>Интересуюсь миром по натуре.</em>", aboutNote: "Практичные системы, созданные вокруг людей.",
-  aboutText: "Я — Марина Равлюк, независимый разработчик AI-агентов и автоматизации. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
+  heroCta: "Обсудить проект", heroSecondary: "Читать блог", heroFoot: "AI-системы · Человеческое любопытство · Милан",
+  aboutKicker: "ЗНАКОМСТВО С МАРИНОЙ", aboutTitle: "Создаю системы по профессии.<br /><em>Интересуюсь миром по натуре.</em>",
+  aboutText: "Я — Марина Равлюк, независимый разработчик AI-агентов и автоматизации в Милане. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план. Милан — мой дом, а любопытство не знает границ.",
   journalPurpose: "AI ENGINEERING × ЧЕЛОВЕЧЕСКОЕ ЛЮБОПЫТСТВО",
   journalTitle: "Как всё устроено.<br />И что это делает <em>возможным.</em>",
   journalIntro: "Исследовательский дневник о системах под поверхностью повседневной жизни: оборудовании, машинном обучении, агентах, безопасности — и людях, которые всё это создают и используют.",
@@ -288,10 +288,10 @@ Object.assign(translations.uk,{journalTitle:"Щоденник",journalPurpose:""
 Object.assign(translations.en,{journalTitle:"Diary",journalPurpose:"",journalIntro:"Here I tell my story and write about life and psychology. I am currently working on a series about how AI works.",personalJournal:"Read the essays ↗",aiTopicHeading:"Upcoming articles on AI"});
 Object.assign(translations.it,{journalTitle:"Diario",journalPurpose:"",journalIntro:"Qui racconto la mia storia e scrivo di vita e psicologia. Sto preparando una serie di articoli su come funziona l’IA.",personalJournal:"Leggi gli articoli ↗",aiTopicHeading:"Prossimi articoli sull’IA"});
 Object.assign(translations.ru,{journalTitle:"Дневник",journalPurpose:"",journalIntro:"Здесь я рассказываю свою историю и пишу о жизни и психологии. Сейчас работаю над статьями о том, как устроен ИИ.",personalJournal:"Читать статьи ↗",aiTopicHeading:"Будущие статьи об ИИ"});
-Object.assign(translations.uk, {"lifeKicker":"Моя історія","lifeHeadline":"Шлях від кухні до життя, про яке я мріяла","lifeIntro":"Я починала з уроків за кухонним столом, а згодом змогла більше заробляти, вчитися й опинятися в місцях, про які колись лише мріяла. Ця історія також про те, як дорогою я зрозуміла цінність здоров’я: іноді найбільше хочеться просто мати сили встати з ліжка й жити своє життя.","lifeCta":"Познайомитися ближче","footerSupport":"Підтримати щоденник","footerTop":"На початок"});
-Object.assign(translations.en, {"lifeKicker":"My story","lifeHeadline":"From a kitchen table to a life I once dreamed of","lifeIntro":"I started out teaching at my kitchen table. Over time, I began earning more, studying and visiting places I had once only dreamed of. My story also holds a harder truth I learned along the way: health matters deeply when all you want is the strength to get out of bed and live your life.","lifeCta":"Get to know me","footerSupport":"Support the diary","footerTop":"Back to top"});
-Object.assign(translations.it, {"lifeKicker":"La mia storia","lifeHeadline":"Dalla cucina a una vita che sognavo","lifeIntro":"Ho cominciato dando lezioni al tavolo della cucina. Col tempo ho iniziato a guadagnare di più, a studiare e a visitare luoghi che prima sognavo soltanto. La mia storia custodisce anche una lezione più dura: la salute conta davvero quando desideri solo avere la forza di alzarti dal letto e vivere la tua vita.","lifeCta":"Conosciamoci meglio","footerSupport":"Sostieni il diario","footerTop":"Torna all’inizio"});
-Object.assign(translations.ru, {"lifeKicker":"Моя история","lifeHeadline":"От кухонного стола к жизни, о которой я мечтала","lifeIntro":"Я начинала с уроков за кухонным столом. Со временем стала больше зарабатывать, учиться и бывать в местах, о которых раньше только мечтала. Но моя история и о более трудном понимании: здоровье бесценно, когда больше всего хочется просто найти силы встать с постели и жить.","lifeCta":"Познакомиться ближе","footerSupport":"Поддержать дневник","footerTop":"Наверх"});
+Object.assign(translations.uk, {"lifeKicker":"Моя історія","lifeHeadline":"Звідки я і як опинилася тут","lifeIntro":"Від уроків англійської на кухні до нового життя в Мілані. Пишу про рішення, які мене змінили, і про те, що досі намагаюся зрозуміти.","lifeCta":"Читати мою історію","footerSupport":"Підтримати журнал","footerTop":"На початок"});
+Object.assign(translations.en, {"lifeKicker":"My story","lifeHeadline":"Where I started and how I got here","lifeIntro":"From teaching English at my kitchen table to starting over in Milan. I write about the choices that changed me and the things I’m still trying to understand.","lifeCta":"Read my story","footerSupport":"Support the journal","footerTop":"Back to top"});
+Object.assign(translations.it, {"lifeKicker":"La mia storia","lifeHeadline":"Da dove vengo e come sono arrivata fin qui","lifeIntro":"Dalle lezioni d’inglese al tavolo della cucina a una nuova vita a Milano. Scrivo delle scelte che mi hanno cambiata e di quello che sto ancora cercando di capire.","lifeCta":"Leggi la mia storia","footerSupport":"Sostieni il diario","footerTop":"Torna all’inizio"});
+Object.assign(translations.ru, {"lifeKicker":"Моя история","lifeHeadline":"Откуда я и как я здесь оказалась","lifeIntro":"От уроков английского за кухонным столом до новой жизни в Милане. Пишу о решениях, которые меня изменили, и о том, в чём до сих пор пытаюсь разобраться.","lifeCta":"Читать мою историю","footerSupport":"Поддержать журнал","footerTop":"Наверх"});
 const languageSelect = document.querySelector("#language-select");
 const mobileMenu = document.querySelector("#mobile-menu");
 const menuToggle = document.querySelector(".menu-toggle");
@@ -317,15 +317,9 @@ function setLanguage(language) {
   document.querySelector('meta[name="description"]').content = copy.metaDescription || translations.en.metaDescription;
 }
 
-languageSelect.addEventListener("change", (event) => {
-  const language = event.target.value;
-  siteLanguage.remember(language);
-  const url = new URL(location.href);
-  url.searchParams.set("lang", language);
-  if (/^https?:$/.test(url.protocol)) history.replaceState(history.state, "", url);
-  setLanguage(language);
-});
-setLanguage(siteLanguage.resolve());
+languageSelect.addEventListener("change", (event) => setLanguage(event.target.value));
+const initialLanguage = new URLSearchParams(location.search).get("lang");
+setLanguage(Object.hasOwn(translations, initialLanguage) ? initialLanguage : languageSelect.value);
 menuToggle.addEventListener("click", () => {
   const expanded = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-expanded", String(!expanded));
