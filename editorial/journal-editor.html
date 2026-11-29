@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Редактор · Щоденник</title>
+  <link rel="stylesheet" href="journal.css?v=4">
+  <link rel="stylesheet" href="journal-editor.css">
+  <script defer src="journal-editor.js"></script>
+</head>
+<body>
+  <header><a href="journal.html">← Щоденник</a><h1>Редактор щоденника</h1></header>
+  <main class="editor-workspace">
+    <p>Тут можна редагувати копії статей і писати нові. Чернетки зберігаються в цьому браузері. Збереження чернетки не змінює публічну сторінку.</p>
+    <div class="editor-actions">
+      <label>Мої чернетки<select id="drafts"><option value="">Нова стаття</option></select></label>
+      <button id="new-draft" type="button">Почати нову</button>
+    </div>
+    <div class="editor-actions">
+      <label>Опублікована стаття<select id="published" disabled><option value="">Обери статтю</option></select></label>
+      <button id="load-article" disabled type="button">Відкрити копію</button>
+    </div>
+    <form id="editor">
+      <label>Мова<select id="language"><option value="uk">Українська</option><option value="en">English</option><option value="it">Italiano</option><option value="ru">Русский</option></select></label>
+      <label>Заголовок<input name="headline" required></label>
+      <label>Текст<textarea name="body" rows="14" required aria-describedby="paragraph-help"></textarea></label>
+      <p id="paragraph-help">Відділяй абзаци порожнім рядком.</p>
+      <div class="editor-actions">
+        <button type="submit">Зберегти чернетку</button>
+        <button type="button" id="download">Завантажити всі чернетки</button>
+      </div>
+      <label>Відновити чернетки з JSON<input id="restore" type="file" accept=".json,application/json"></label>
+      <p role="status" id="editor-status"></p>
+    </form>
+    <section class="editor-preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">Попередній перегляд</h2>
+      <div id="preview"></div>
+    </section>
+  </main>
+</body>
+</html>
