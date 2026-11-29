@@ -11,4 +11,4 @@ The source for [marinaravliuk.com](https://marinaravliuk.com), Marina Ravliuk’
 | `editorial/assets/` | Images and fonts used by the site |
 | `scripts/publish-editorial.mjs` | Builds the current site into `dist`, including `/ua/`, `/en/`, `/it/` and `/ru/` |
 
-Run `npm run build` to generate the static site, then `npm run preview` to open it locally. Cloudflare Pages uses `dist` as its output directory.
+Install dependencies with `npm install`, run `npm run build` to generate the static site, then run `npm run preview` to open it locally. Cloudflare Pages uses `dist` as its output directory.

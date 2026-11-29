@@ -29,16 +29,13 @@ LINE = HexColor("#DAD0C4")
 DATA = {
  "UA": {
   "profile_title":"ПРОФІЛЬ",
-  "profile":"Засновниця MAV8. Створюю AI-агентів, автоматизації та цифрові бізнес-системи. Поєдную технології, продуктове мислення й досвід управління бізнесами, щоб перетворювати складні процеси на практичні рішення — від ідеї до впровадження.",
+  "profile":"Працюю з AI-агентами, автоматизацією та цифровими бізнес-системами. Поєдную технології, продуктове мислення й досвід управління бізнесами, щоб перетворювати складні процеси на практичні рішення — від ідеї до впровадження.",
   "skills_title":"КЛЮЧОВІ КОМПЕТЕНЦІЇ",
   "skills":["AI ТА АВТОМАТИЗАЦІЯ  ·  AI agents, LLM, n8n, API, інтеграції, RAG",
             "ЦИФРОВІ ПРОДУКТИ  ·  MVP, вебплатформи, UX, продуктові рішення",
             "БІЗНЕС-СИСТЕМИ  ·  CRM, продажі, процеси, операційна ефективність"],
   "experience_title":"ПРОФЕСІЙНИЙ ДОСВІД",
   "jobs":[
-   ("2026 — ДОТЕПЕР","MAV8 · ЗАСНОВНИЦЯ","Компанія AI, Automation & Digital Systems",
-    ["Розвиваю MAV8 як B2B-компанію та екосистему цифрових рішень, продуктів і навчання.",
-     "Напрями: AI-агенти, автоматизація, бізнес-системи, аналітика та цифрові продукти."]),
    ("2024 — ДОТЕПЕР","НЕЗАЛЕЖНІ AI ТА DIGITAL-ПРОЄКТИ","AI Automation / Digital Product Development",
     ["Проєктую AI-асистентів, агентні процеси та інтеграції на базі OpenAI, Claude, n8n, Supabase.",
      "Працюю від визначення бізнес-завдання до прототипу й впровадження."]),
@@ -59,16 +56,13 @@ DATA = {
   "langs":"Українська — рідна · Російська — рідна · Англійська — B2 · Італійська — A1 (вивчаю)"},
  "EN": {
   "profile_title":"PROFILE",
-  "profile":"Founder of MAV8. I build AI agents, automations and digital business systems. My approach combines technology, product thinking and experience running businesses to turn complex processes into practical solutions — from concept to implementation.",
+  "profile":"I build AI agents, automations and digital business systems. My approach combines technology, product thinking and experience running businesses to turn complex processes into practical solutions — from concept to implementation.",
   "skills_title":"CORE EXPERTISE",
   "skills":["AI & AUTOMATION  ·  AI agents, LLMs, n8n, APIs, integrations, RAG",
             "DIGITAL PRODUCTS  ·  MVPs, web platforms, UX, product development",
             "BUSINESS SYSTEMS  ·  CRM, sales workflows, operations, process optimization"],
   "experience_title":"PROFESSIONAL EXPERIENCE",
   "jobs":[
-   ("2026 — PRESENT","MAV8 · FOUNDER","AI, Automation & Digital Systems company",
-    ["Developing MAV8 as a B2B services company and digital solutions and education ecosystem.",
-     "Focus: AI agents, business automation, internal systems, analytics and digital products."]),
    ("2024 — PRESENT","INDEPENDENT AI & DIGITAL PROJECTS","AI Automation / Digital Product Development",
     ["Designing AI assistants, agentic workflows and integrations with OpenAI, Claude, n8n and Supabase.",
      "From business problem definition to prototypes and practical implementation."]),
@@ -89,16 +83,13 @@ DATA = {
   "langs":"Ukrainian — Native · Russian — Native · English — B2 · Italian — A1 (learning)"},
  "IT": {
   "profile_title":"PROFILO",
-  "profile":"Fondatrice di MAV8. Progetto agenti AI, automazioni e sistemi digitali per le aziende. Unisco tecnologia, visione di prodotto ed esperienza imprenditoriale per trasformare processi complessi in soluzioni concrete — dall’idea all’implementazione.",
+  "profile":"Progetto agenti AI, automazioni e sistemi digitali per le aziende. Unisco tecnologia, visione di prodotto ed esperienza imprenditoriale per trasformare processi complessi in soluzioni concrete — dall’idea all’implementazione.",
   "skills_title":"COMPETENZE PRINCIPALI",
   "skills":["AI E AUTOMAZIONE  ·  Agenti AI, LLM, n8n, API, integrazioni, RAG",
             "PRODOTTI DIGITALI  ·  MVP, piattaforme web, UX, sviluppo di prodotto",
             "SISTEMI AZIENDALI  ·  CRM, flussi commerciali, processi, operatività"],
   "experience_title":"ESPERIENZA PROFESSIONALE",
   "jobs":[
-   ("2026 — OGGI","MAV8 · FONDATRICE","Azienda AI, Automation & Digital Systems",
-    ["Sviluppo MAV8 come azienda B2B ed ecosistema di soluzioni, prodotti e formazione.",
-     "Ambiti: agenti AI, automazione, sistemi interni, analisi dati e prodotti digitali."]),
    ("2024 — OGGI","PROGETTI INDIPENDENTI AI E DIGITAL","AI Automation / Digital Product Development",
     ["Progetto assistenti AI, workflow agentici e integrazioni con OpenAI, Claude, n8n e Supabase.",
      "Dalle esigenze aziendali al prototipo e all'implementazione."]),
@@ -139,7 +130,7 @@ def build(code,d):
                           title=f"Marina Ravliuk CV {code} 2026",author="Marina Ravliuk")
     story=[P("MARINA RAVLIUK","name"),P("AI AUTOMATION  ·  DIGITAL SYSTEMS  ·  PRODUCT DEVELOPMENT","sub"),
            P("Milano, Italy  ·  info@marinaravliuk.com  ·  +39 351 463 5461","contact"),
-           P("mav8.site  ·  linkedin.com/in/marina-rav-609504b9/","contact")]
+           P("marinaravliuk.com  ·  linkedin.com/in/marina-rav-609504b9/","contact")]
     section(story,d["profile_title"]);story.append(P(d["profile"]))
     section(story,d["skills_title"])
     for line in d["skills"]:story.append(P(line,"small"))
