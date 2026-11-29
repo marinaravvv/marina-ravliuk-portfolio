@@ -29,16 +29,22 @@ const queueEssay = {
 };
 const essayTitles = {
   "perestaty-movchaty": [
-    "Як я навчилася бути зручною і чому більше так не хочу",
-    "How I learned to make myself easy to please, and why I stopped",
-    "Come ho imparato a non dare fastidio e perché ho smesso",
-    "Как я научилась быть удобной и почему больше так не хочу"
+    "Звідки я родом і чому так довго мовчала",
+    "Where I come from, and why I stayed quiet for so long",
+    "Da dove vengo e perché sono rimasta in silenzio così a lungo",
+    "Откуда я родом и почему так долго молчала"
   ],
   "moya-istoriia": [
     "Скільки учнів поміститься на одній кухні?",
-    "How many students can you fit in one kitchen?",
-    "Quanti allievi ci stanno in una cucina?",
-    "Сколько учеников поместится на одной кухне?"
+    "How many students can you fit around one kitchen table?",
+    "Quanti allievi possono sedersi attorno al tavolo della cucina?",
+    "Сколько учеников поместится за одним кухонным столом?"
+  ],
+  "bankrutstvo": [
+    "Поки я лікувалася, борги нікуди не зникли",
+    "While I was getting treatment, the debt was still there",
+    "Mentre mi curavo, i debiti erano ancora lì",
+    "Пока я лечилась, долги никуда не исчезли"
   ],
   "mriia-v-kredyt": [
     "Коли мрія починає жити від платежу до платежу",
@@ -59,10 +65,16 @@ const essayTitles = {
     "Сколько можно тащить всё на себе?"
   ],
   "milan": [
-    "Я збиралася до Америки. Чому залишилася в Мілані?",
-    "I was headed for America. Why did I stay in Milan?",
-    "Stavo per trasferirmi in America. Perché sono rimasta a Milano?",
-    "Я собиралась в Америку. Почему осталась в Милане?"
+    "Я збиралася до Америки. Де тоді мій дім?",
+    "I was headed to America. So where is home?",
+    "Stavo per partire per l’America. E ora, dov’è casa?",
+    "Я собиралась уехать в Америку. Так где мой дом?"
+  ],
+  "zminy-bazhan": [
+    "А якщо ти просто переросла те, чого так хотіла?",
+    "What if you simply outgrew the life you once wanted?",
+    "E se fossi semplicemente cresciuta oltre la vita che desideravo?",
+    "А что, если ты просто переросла то, чего когда-то так хотела?"
   ],
   "shcho-iak-vona-vtomylasia": [
     "Що, як вона просто втомилася?",
