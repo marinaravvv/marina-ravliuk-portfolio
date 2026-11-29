@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    navServices: "Services", navApproach: "Approach", navJournal: "Journal", navCta: "Start a conversation",
+    navServices: "Services", navApproach: "Approach", navJournal: "Diary", navCta: "Start a conversation",
     menuLabel: "Open menu", eyebrow: "Independent AI Agents & Automation Developer · Milan, Italy",
     heroLine1: "Make room for", heroLine2: "better work.",
     heroLede: "I design and build AI agents and automations that take manual work off your team — and keep them running after launch.",
@@ -56,7 +56,7 @@ const translations = {
 };
 
 translations.uk = {
-  navServices: "Послуги", navApproach: "Підхід", navJournal: "Блог", navCta: "Обговорити проєкт", menuLabel: "Відкрити меню", languageLabel: "Мова",
+  navServices: "Послуги", navApproach: "Підхід", navJournal: "Щоденник", navCta: "Обговорити проєкт", menuLabel: "Відкрити меню", languageLabel: "Мова",
   eyebrow: "Independent AI Agents & Automation Developer · Мілан, Італія", heroLine1: "Звільняю простір для", heroLine2: "важливої роботи.",
   heroLede: "Проєктую та створюю AI-агентів і автоматизації, що зменшують ручну роботу команди — і супроводжую їх після запуску.", heroCta: "Обговорити ваш процес", heroSecondary: "Дізнатися про мене", heroMeta: "Працюю з командами в Італії та Європі", heroFoot: "Реальна робота. Продумані системи. Підтримка після запуску.",
   aboutKicker: "РОЗРОБНИЦЯ З БІЗНЕС-МЕНТАЛІТЕТОМ", aboutTitle: "Технології мають робити роботу <em>зрозумілішою.</em>", aboutText: "Я знаю, як працює бізнес зсередини. Тепер застосовую цей досвід у AI-агентах, автоматизаціях і цифрових системах: починаю з реального процесу й добираю технологію під нього.", aboutNote: "Працюю незалежно й поруч із людьми, які користуються створеним.", principle1: "СПОЧАТКУ РЕАЛЬНИЙ ПРОЦЕС", principle2: "ЛЮДИНА КЕРУЄ", principle3: "ПІДТРИМКА ПІСЛЯ ЗАПУСКУ",
@@ -72,7 +72,7 @@ translations.uk = {
 };
 
 translations.ru = {
-  navServices: "Услуги", navApproach: "Подход", navJournal: "Блог", navCta: "Обсудить проект", menuLabel: "Открыть меню", languageLabel: "Язык",
+  navServices: "Услуги", navApproach: "Подход", navJournal: "Дневник", navCta: "Обсудить проект", menuLabel: "Открыть меню", languageLabel: "Язык",
   eyebrow: "Independent AI Agents & Automation Developer · Милан, Италия", heroLine1: "Освобождаю время для", heroLine2: "важной работы.",
   heroLede: "Проектирую и создаю AI-агентов и автоматизации, которые сокращают ручную работу команды, и сопровождаю их после запуска.", heroCta: "Обсудить ваш процесс", heroSecondary: "Обо мне", heroMeta: "Работаю с командами в Италии и Европе", heroFoot: "Реальная работа. Продуманные системы. Поддержка после запуска.",
   aboutKicker: "РАЗРАБОТЧИК С БИЗНЕС-МЫШЛЕНИЕМ", aboutTitle: "Технологии должны делать работу <em>понятнее.</em>", aboutText: "Я знаю, как устроен бизнес изнутри. Сейчас применяю этот опыт в AI-агентах, автоматизациях и цифровых системах: начинаю с реального процесса и подбираю подходящую технологию.", aboutNote: "Работаю независимо и рядом с людьми, которые пользуются созданным.", principle1: "СНАЧАЛА РЕАЛЬНЫЙ ПРОЦЕСС", principle2: "ЧЕЛОВЕК КОНТРОЛИРУЕТ", principle3: "ПОДДЕРЖКА ПОСЛЕ ЗАПУСКА",
@@ -279,15 +279,15 @@ Object.assign(translations.ru, {
   footerCredit: "Создано в Милане с любопытством."
 });
 
-Object.assign(translations.uk, {personalJournal: "Журнал ↗"});
-Object.assign(translations.en, {personalJournal: "Personal essays ↗"});
-Object.assign(translations.it, {personalJournal: "Scritti personali ↗"});
-Object.assign(translations.ru, {personalJournal: "Личные заметки ↗"});
+Object.assign(translations.uk, {personalJournal: "Читати щоденник ↗"});
+Object.assign(translations.en, {personalJournal: "Read the diary ↗"});
+Object.assign(translations.it, {personalJournal: "Leggi il diario ↗"});
+Object.assign(translations.ru, {personalJournal: "Читать дневник ↗"});
 
-Object.assign(translations.uk,{journalTitle:"Журнал",journalPurpose:"",journalIntro:"Тут я розповідаю свою історію й пишу про життя та психологію. Зараз працюю над статтями про те, як працює AI.",personalJournal:"Читати статті ↗",aiTopicHeading:"Майбутні статті про AI"});
-Object.assign(translations.en,{journalTitle:"Journal",journalPurpose:"",journalIntro:"Here I tell my story and write about life and psychology. I am currently working on a series about how AI works.",personalJournal:"Read the essays ↗",aiTopicHeading:"Upcoming articles on AI"});
+Object.assign(translations.uk,{journalTitle:"Щоденник",journalPurpose:"",journalIntro:"Тут я розповідаю свою історію й пишу про життя та психологію. Зараз працюю над статтями про те, як працює AI.",personalJournal:"Читати статті ↗",aiTopicHeading:"Майбутні статті про AI"});
+Object.assign(translations.en,{journalTitle:"Diary",journalPurpose:"",journalIntro:"Here I tell my story and write about life and psychology. I am currently working on a series about how AI works.",personalJournal:"Read the essays ↗",aiTopicHeading:"Upcoming articles on AI"});
 Object.assign(translations.it,{journalTitle:"Diario",journalPurpose:"",journalIntro:"Qui racconto la mia storia e scrivo di vita e psicologia. Sto preparando una serie di articoli su come funziona l’IA.",personalJournal:"Leggi gli articoli ↗",aiTopicHeading:"Prossimi articoli sull’IA"});
-Object.assign(translations.ru,{journalTitle:"Журнал",journalPurpose:"",journalIntro:"Здесь я рассказываю свою историю и пишу о жизни и психологии. Сейчас работаю над статьями о том, как устроен ИИ.",personalJournal:"Читать статьи ↗",aiTopicHeading:"Будущие статьи об ИИ"});
+Object.assign(translations.ru,{journalTitle:"Дневник",journalPurpose:"",journalIntro:"Здесь я рассказываю свою историю и пишу о жизни и психологии. Сейчас работаю над статьями о том, как устроен ИИ.",personalJournal:"Читать статьи ↗",aiTopicHeading:"Будущие статьи об ИИ"});
 Object.assign(translations.uk, {"lifeKicker":"Моя історія","lifeHeadline":"Звідки я і як опинилася тут","lifeIntro":"Від уроків англійської на кухні до нового життя в Мілані. Пишу про рішення, які мене змінили, і про те, що досі намагаюся зрозуміти.","lifeCta":"Читати мою історію","footerSupport":"Підтримати журнал","footerTop":"На початок"});
 Object.assign(translations.en, {"lifeKicker":"My story","lifeHeadline":"Where I started and how I got here","lifeIntro":"From teaching English at my kitchen table to starting over in Milan. I write about the choices that changed me and the things I’m still trying to understand.","lifeCta":"Read my story","footerSupport":"Support the journal","footerTop":"Back to top"});
 Object.assign(translations.it, {"lifeKicker":"La mia storia","lifeHeadline":"Da dove vengo e come sono arrivata fin qui","lifeIntro":"Dalle lezioni d’inglese al tavolo della cucina a una nuova vita a Milano. Scrivo delle scelte che mi hanno cambiata e di quello che sto ancora cercando di capire.","lifeCta":"Leggi la mia storia","footerSupport":"Sostieni il diario","footerTop":"Torna all’inizio"});

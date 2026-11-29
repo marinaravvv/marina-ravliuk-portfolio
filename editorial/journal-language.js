@@ -91,6 +91,7 @@ const labels = {
 };
 const story = {"uk":["Усе почалося на кухні","Я працювала в державній школі, а після уроків займалася репетиторством удома. У мене була звичайна кухня, старий ноутбук і велике бажання змінити своє життя.","Учнів ставало більше, і я почала орендувати кабінет погодинно. Паралельно вела інтернет-магазин текстилю, а ночами шила речі для дітей. За три місяці до повномасштабного вторгнення я залишилася сама з дитиною й відкрила власну школу англійської на кредитні кошти. Було страшно, але я це зробила."],"en":["It started in my kitchen","I taught at a state school and tutored at home after class. I had an ordinary kitchen, an old laptop and a real desire to change my life.","As I took on more students, I started renting a classroom by the hour. I also ran an online textile shop and stayed up sewing things for children. Three months before the full-scale invasion, I found myself on my own with a child and borrowed money to open an English school. I was scared. I did it anyway."],"it":["È cominciata in cucina","Insegnavo in una scuola pubblica e dopo le lezioni davo ripetizioni a casa. Avevo una cucina normalissima, un vecchio portatile e tanta voglia di cambiare vita.","Quando gli allievi sono aumentati ho iniziato ad affittare un’aula a ore. Nel frattempo gestivo un negozio online di tessili e la sera cucivo articoli per bambini. Tre mesi prima dell’invasione su larga scala, mi sono ritrovata sola con una figlia e ho aperto una scuola d’inglese con soldi presi in prestito. Avevo paura, ma l’ho fatto."],"ru":["Всё началось на кухне","Я работала в государственной школе, а после уроков занималась репетиторством дома. У меня была обычная кухня, старый ноутбук и большое желание изменить свою жизнь.","Учеников становилось больше, и я начала арендовать кабинет по часам. Параллельно вела интернет-магазин текстиля, а по ночам шила вещи для детей. За три месяца до полномасштабного вторжения я осталась одна с ребёнком и открыла свою школу английского на кредитные деньги. Было страшно, но я это сделала."]};
 for (const lang of ["en", "it", "ru"]) translations[lang].push(story[lang]);
+for (const lang of ["en", "it", "ru"]) story[lang].splice(2, 1);
 story.en.push(
   "I did not begin with a business plan or a clear picture of where I was going. I was a teacher, and my kitchen became the place where I tried to make a little more room for the life I wanted. One student became several, and the work that had started at home began to grow beyond that room.",
   "I started renting a classroom by the hour. At the same time, I ran an online textile shop and sewed things for children at night. It was a lot to carry, but each small project showed me that I could make something from the resources I had, even when they were limited.",
@@ -143,7 +144,7 @@ for (const locale of ["en","it","ru"]) {
   translations[locale].push(milanStory[locale]);
 }
 const lifeSlugs = ["perestaty-movchaty","mriia-v-kredyt","rik-koly-vse-zminylosia","rozluchennia-i-viina"];
-const journey = ["perestaty-movchaty","moya-istoriia","mriia-v-kredyt","bankrutstvo","rik-koly-vse-zminylosia","rozluchennia-i-viina","milan"];
+const journey = ["perestaty-movchaty", "moya-istoriia", "mriia-v-kredyt", "rozluchennia-i-viina", "rik-koly-vse-zminylosia", "bankrutstvo", "milan", "vid-podorozhei-do-ai"];
 for (const locale of ["en","it","ru"]) translations[locale].push(...lifeTranslations[locale]);
 lifeTranslations.ru[0][3] = "Рассказать свою историю для меня означает перестать молчать.";
 for (const locale of ["en","it","ru"]) translations[locale].push(queueEssay[locale]);
@@ -162,6 +163,14 @@ if (typeof priceEssay !== "undefined") {
 }
 const requested = new URLSearchParams(location.search).get("lang");
 const lang = Object.hasOwn(labels, requested) ? requested : "uk";
+const timeline = typeof storyTimeline === "undefined" ? null : storyTimeline[lang];
+if (timeline) {
+  slugs.push(journey.at(-1));
+  for (const locale of ["en", "it", "ru"]) {
+    const copy = storyTimeline[locale];
+    translations[locale].push([copy.titles.at(-1), ...copy.body.at(-1)]);
+  }
+}
 const [name, intro, back, author] = labels[lang];
 const slug = location.pathname.split("/").pop().replace(".html", "");
 const index = slugs.indexOf(slug);
@@ -375,20 +384,69 @@ if (index < 0) {
 
 
 
-const psychologyTopic = main.querySelector("[data-topic-psychology]");
-if (psychologyTopic) psychologyTopic.textContent = {
+for (const topic of main.querySelectorAll("[data-topic-psychology]")) topic.textContent = {
   uk:"Психологія повсякденності",en:"Everyday psychology",it:"Psicologia quotidiana",ru:"Повседневная психология"
 }[lang];
 
-const journeyPosition = journey.indexOf(slug);
-if (journeyPosition >= 0 && journeyPosition < journey.length - 1) {
-  const next = document.createElement("a");
-  next.className = "essay-next";
-  next.href = withLanguage(journey[journeyPosition + 1] + ".html");
-  next.textContent = {
-    uk:"Далі в моїй історії ↗",en:"Continue my story ↗",it:"Continua a leggere la mia storia ↗",ru:"Читать историю дальше ↗"
-  }[lang];
-  main.querySelector("a").before(next);
+if (timeline) {
+  const [diary, start, previous, next, contents] = timeline.labels;
+  const position = journey.indexOf(slug);
+  const storyUrl = (i) => withLanguage(journey[i] + ".html");
+  function timelineLink(label, url) {
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = label;
+    return link;
+  }
+  if (position >= 0) {
+    heading.textContent = timeline.titles[position];
+    document.title = heading.textContent + " · Marina Rav";
+    home.textContent = "← " + diary;
+    const period = document.createElement("p");
+    period.className = "story-period";
+    period.textContent = timeline.periods[position];
+    heading.before(period);
+    const backLink = main.querySelector(":scope > a:last-of-type");
+    if (position === 0) {
+      const paras = main.querySelectorAll(":scope > p");
+      const roots = document.createElement("p");
+      roots.textContent = timeline.roots;
+      paras[0].after(roots);
+      paras[3]?.remove();
+      paras[4]?.remove();
+    }
+    if (position >= 5) {
+      main.querySelectorAll(":scope > p, :scope > h2").forEach((element) => element.remove());
+      timeline.body[position - 5].forEach((text, i) => {
+        const paragraph = document.createElement("p");
+        paragraph.className = i === 0 ? "essay-lead" : "essay-body";
+        paragraph.textContent = text;
+        backLink.before(paragraph);
+      });
+    }
+    const sequence = document.createElement("nav");
+    sequence.className = "story-sequence";
+    sequence.setAttribute("aria-label", diary);
+    for (const [target, label] of [[position - 1, previous], [position + 1, next]]) {
+      if (!journey[target]) continue;
+      const link = timelineLink(label, storyUrl(target));
+      const title = document.createElement("strong");
+      title.textContent = timeline.titles[target];
+      link.append(title);
+      sequence.append(link);
+    }
+    backLink.before(sequence);
+    backLink.textContent = contents;
+  } else if (index < 0) {
+    const list = main.querySelector(".story-index");
+    list.querySelectorAll("article").forEach((article, i) => {
+      article.querySelector("[data-story-period]").textContent = timeline.periods[i];
+      article.querySelector("a span").textContent = timeline.titles[i];
+    });
+    const entry = timelineLink(start + " ↓", storyUrl(0));
+    entry.className = "story-start";
+    list.querySelector(".story-description").after(entry);
+  }
 }
 
 

@@ -45,6 +45,12 @@ main > p.essay-aside { font-style: italic; }
 .essay-index section + section { margin-top: clamp(32px, 7vw, 78px); }
 .essay-index h2 { margin: 0; font: 800 clamp(23px, 3.5vw, 37px)/1.15 Montserrat, Manrope, sans-serif; letter-spacing: -.03em; }
 .story-index { border-left: 3px solid var(--blue); padding-inline-start: clamp(12px, 3vw, 36px); }
+.story-period { margin-bottom: .75rem; font: 500 12px/1.5 Manrope, Arial, sans-serif; letter-spacing: .055em; }
+.story-start { display: inline-block; margin: 0 0 1.25rem; text-decoration: underline; text-underline-offset: .2em; }
+.story-sequence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; margin: 3rem 0 1.25rem; }
+.story-sequence a { display: block; padding: 1rem; border-block-start: 2px solid var(--blue); background: rgb(169 197 226 / 15%); font-size: .8rem; text-decoration: none; }
+.story-sequence strong { display: block; margin-top: .5rem; font-size: 1.05rem; line-height: 1.35; }
+.story-sequence a:hover strong, .story-sequence a:focus-visible strong { text-decoration: underline; }
 .story-description { max-width: 52rem; margin-block: .8rem 1.25rem; }
 .notes-description { max-width: 58rem; margin: 1rem 0 1.5rem; font-size: clamp(16px, 1.8vw, 19px); }
 .essay-index article { border-bottom: 1px solid var(--line); padding: 18px 0; }
