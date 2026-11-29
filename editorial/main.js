@@ -283,6 +283,10 @@ Object.assign(translations.uk, {personalJournal: "Читати щоденник 
 Object.assign(translations.en, {personalJournal: "Read the diary ↗"});
 Object.assign(translations.it, {personalJournal: "Leggi il diario ↗"});
 Object.assign(translations.ru, {personalJournal: "Читать дневник ↗"});
+translations.en.mav8About = "MAV8 brings together the eight skills I use to build digital solutions for clients.";
+translations.uk.mav8About = "MAV8 об’єднує вісім навичок, які я застосовую, коли створюю цифрові рішення для клієнтів.";
+translations.it.mav8About = "MAV8 riunisce le otto competenze che uso per creare soluzioni digitali per i clienti.";
+translations.ru.mav8About = "MAV8 объединяет восемь навыков, которые я применяю, когда создаю цифровые решения для клиентов.";
 
 Object.assign(translations.uk,{journalTitle:"Щоденник",journalPurpose:"",journalIntro:"Тут я розповідаю свою історію й пишу про життя та психологію. Зараз працюю над статтями про те, як працює AI.",personalJournal:"Читати статті ↗",aiTopicHeading:"Майбутні статті про AI"});
 Object.assign(translations.en,{journalTitle:"Diary",journalPurpose:"",journalIntro:"Here I tell my story and write about life and psychology. I am currently working on a series about how AI works.",personalJournal:"Read the essays ↗",aiTopicHeading:"Upcoming articles on AI"});

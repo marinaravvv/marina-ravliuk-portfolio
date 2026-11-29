@@ -28,6 +28,18 @@ const queueEssay = {
   ]
 };
 const essayTitles = {
+  "hraty-v-dovhu": [
+    "Мій десятирічний план іноді руйнує будильник",
+    "My ten-year plan sometimes falls apart at the alarm",
+    "A volte basta la sveglia a mandare all’aria il mio piano decennale",
+    "Мой план на десять лет иногда рушится от одного будильника"
+  ],
+  "sim-dniv": [
+    "Дев’ятий поверх у темряві. Навіщо мені комфорт?",
+    "Nine flights of stairs in the dark. Why does comfort matter to me?",
+    "Nove piani al buio. Perché per me conta il comfort?",
+    "Девятый этаж в темноте. Зачем мне комфорт?"
+  ],
   "perestaty-movchaty": [
     "Звідки я родом і чому так довго мовчала",
     "Where I come from, and why I stayed quiet for so long",

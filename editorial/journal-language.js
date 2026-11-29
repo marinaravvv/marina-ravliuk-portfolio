@@ -144,7 +144,9 @@ for (const locale of ["en","it","ru"]) {
   translations[locale].push(milanStory[locale]);
 }
 const lifeSlugs = ["perestaty-movchaty","mriia-v-kredyt","rik-koly-vse-zminylosia","rozluchennia-i-viina"];
-const journey = ["perestaty-movchaty", "moya-istoriia", "mriia-v-kredyt", "rozluchennia-i-viina", "rik-koly-vse-zminylosia", "bankrutstvo", "milan", "vid-podorozhei-do-ai"];
+const originalJourney = ["perestaty-movchaty", "moya-istoriia", "mriia-v-kredyt", "rozluchennia-i-viina", "rik-koly-vse-zminylosia", "bankrutstvo", "milan", "vid-podorozhei-do-ai"];
+const newEssays = ["koly-kamera-vymknulasia", "dvi-shkoly", "yakshcho-vzhe-ne-poklykannia"];
+const journey = [...originalJourney.slice(0, 5), ...newEssays.slice(0, 2), ...originalJourney.slice(5, 7), newEssays[2], originalJourney[7]];
 for (const locale of ["en","it","ru"]) translations[locale].push(...lifeTranslations[locale]);
 lifeTranslations.ru[0][3] = "Рассказать свою историю для меня означает перестать молчать.";
 for (const locale of ["en","it","ru"]) translations[locale].push(queueEssay[locale]);
@@ -163,12 +165,30 @@ if (typeof priceEssay !== "undefined") {
 }
 const requested = new URLSearchParams(location.search).get("lang");
 const lang = Object.hasOwn(labels, requested) ? requested : "uk";
+function storyBySlug(locale) {
+  const original = storyTimeline[locale];
+  const additions = storyAdditions[locale];
+  const stories = Object.fromEntries(originalJourney.map((key, i) => [key, {
+    title: additions.titles[i], body: original.body[i - 5]
+  }]));
+  stories.bankrutstvo.body = original.body[0].slice(2);
+  stories["vid-podorozhei-do-ai"].body = [
+    original.body[2][0], ...additions.next, original.body[2][2]
+  ];
+  newEssays.forEach((key, i) => {
+    const [title, ...body] = additions.essays[i];
+    stories[key] = {title, body};
+  });
+  return stories;
+}
 const timeline = typeof storyTimeline === "undefined" ? null : storyTimeline[lang];
+const stories = timeline ? storyBySlug(lang) : null;
 if (timeline) {
-  slugs.push(journey.at(-1));
+  const extraSlugs = [...newEssays, originalJourney.at(-1)];
+  slugs.push(...extraSlugs);
   for (const locale of ["en", "it", "ru"]) {
-    const copy = storyTimeline[locale];
-    translations[locale].push([copy.titles.at(-1), ...copy.body.at(-1)]);
+    const localized = storyBySlug(locale);
+    translations[locale].push(...extraSlugs.map((key) => [localized[key].title, ...localized[key].body]));
   }
 }
 const [name, intro, back, author] = labels[lang];
@@ -399,13 +419,10 @@ if (timeline) {
     return link;
   }
   if (position >= 0) {
-    heading.textContent = timeline.titles[position];
+    const story = stories[slug];
+    heading.textContent = story.title;
     document.title = heading.textContent + " · Marina Rav";
     home.textContent = "← " + diary;
-    const period = document.createElement("p");
-    period.className = "story-period";
-    period.textContent = timeline.periods[position];
-    heading.before(period);
     const backLink = main.querySelector(":scope > a:last-of-type");
     if (position === 0) {
       const paras = main.querySelectorAll(":scope > p");
@@ -415,9 +432,9 @@ if (timeline) {
       paras[3]?.remove();
       paras[4]?.remove();
     }
-    if (position >= 5) {
+    if (story.body) {
       main.querySelectorAll(":scope > p, :scope > h2").forEach((element) => element.remove());
-      timeline.body[position - 5].forEach((text, i) => {
+      story.body.forEach((text, i) => {
         const paragraph = document.createElement("p");
         paragraph.className = i === 0 ? "essay-lead" : "essay-body";
         paragraph.textContent = text;
@@ -431,7 +448,7 @@ if (timeline) {
       if (!journey[target]) continue;
       const link = timelineLink(label, storyUrl(target));
       const title = document.createElement("strong");
-      title.textContent = timeline.titles[target];
+      title.textContent = stories[journey[target]].title;
       link.append(title);
       sequence.append(link);
     }
@@ -440,8 +457,7 @@ if (timeline) {
   } else if (index < 0) {
     const list = main.querySelector(".story-index");
     list.querySelectorAll("article").forEach((article, i) => {
-      article.querySelector("[data-story-period]").textContent = timeline.periods[i];
-      article.querySelector("a span").textContent = timeline.titles[i];
+      article.querySelector("a span").textContent = stories[journey[i]].title;
     });
     const entry = timelineLink(start + " ↓", storyUrl(0));
     entry.className = "story-start";
@@ -453,12 +469,6 @@ if (timeline) {
 
 
 
-if (index < 0) {
-  const moneyLabel = main.querySelector("[data-topic-money]").textContent;
-  main.querySelectorAll("[data-topic-money]").forEach((label) => {
-    label.textContent = moneyLabel;
-  });
-}
 const related = {
   "mriia-v-kredyt": ["tsina-moho-chasu", {uk:"Що змінилося в моїх стосунках із грошима",en:"How my relationship with money changed",it:"Com’è cambiato il mio rapporto con i soldi",ru:"Как изменились мои отношения с деньгами"}],
   "tsina-moho-chasu": ["mriia-v-kredyt", {uk:"З чого почалася моя історія з боргами",en:"How I fell into debt",it:"Come sono finita nei debiti",ru:"С чего началась моя история с долгами"}]
