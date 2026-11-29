@@ -192,7 +192,7 @@ if (index < 0) {
   document.querySelector("[data-story-section]").textContent = sections[lang][0];
   document.querySelector("[data-notes-section]").textContent = sections[lang][1];
   document.querySelector("#write-essay").textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
-  header.querySelector("p").textContent = intro;
+  heading.nextElementSibling.textContent = intro;
   const storyIntro = {
     uk: "Я народилася в Сокирянах. Від перших уроків на кухні до життя й роботи в Мілані, тут моя історія: рішення, втрати, зміни та шлях до себе.",
     en: "I was born in Sokyriany. From teaching at my kitchen table to building a life and work in Milan, this is my story of choices, loss, change and finding my way back to myself.",
