@@ -1,11 +1,11 @@
 {
-  "name": "marina-ravliuk-website",
+  "name": "marina-ravliuk-portfolio",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/publish-editorial.mjs",
+    "build": "tsc --noEmit && vite build && node scripts/create-localized-pages.mjs && node scripts/publish-editorial.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
