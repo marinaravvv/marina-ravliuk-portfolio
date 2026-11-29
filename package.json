@@ -1,11 +1,11 @@
 {
-  "name": "marina-ravliuk-portfolio",
+  "name": "marina-ravliuk-website",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node scripts/publish-editorial.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -24,3 +24,4 @@
     "vite": "^7.1.3"
   }
 }
+
