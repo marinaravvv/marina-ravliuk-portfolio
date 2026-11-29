@@ -72,25 +72,26 @@ const labels = {
   ],
   "en": [
     "THE INTELLECTUAL DIARY",
-    "A kind of engineering of one’s own life. Not only technological systems, but the self, too.",
+    "A kind of life engineering: building technological systems and shaping the person I’m becoming.",
     "All essays",
     "Marina Ravliuk"
   ],
   "it": [
     "THE INTELLECTUAL DIARY",
-    "Una sorta di ingegneria della propria vita. Non solo dei sistemi tecnologici, ma anche di sé.",
+    "Una forma di ingegneria della vita: progettare sistemi tecnologici e, allo stesso tempo, dare forma a me stessa.",
     "Tutti gli articoli",
     "Marina Ravliuk"
   ],
   "ru": [
     "THE INTELLECTUAL DIARY",
-    "Своеобразная инженерия собственной жизни. Не только технологических систем, но и самой себя.",
+    "Своеобразная инженерия собственной жизни: я создаю не только технологические системы, но и саму себя.",
     "Все статьи",
     "Марина Равлюк"
   ]
 };
 const story = {"uk":["Усе почалося на кухні","Я працювала в державній школі, а після уроків займалася репетиторством удома. У мене була звичайна кухня, старий ноутбук і велике бажання змінити своє життя.","Учнів ставало більше, і я почала орендувати кабінет погодинно. Паралельно вела інтернет-магазин текстилю, а ночами шила речі для дітей. За три місяці до повномасштабного вторгнення я залишилася сама з дитиною й відкрила власну школу англійської на кредитні кошти. Було страшно, але я це зробила."],"en":["It started in my kitchen","I taught at a state school and tutored at home after class. I had an ordinary kitchen, an old laptop and a real desire to change my life.","As I took on more students, I started renting a classroom by the hour. I also ran an online textile shop and stayed up sewing things for children. Three months before the full-scale invasion, I found myself on my own with a child and borrowed money to open an English school. I was scared. I did it anyway."],"it":["È cominciata in cucina","Insegnavo in una scuola pubblica e dopo le lezioni davo ripetizioni a casa. Avevo una cucina normalissima, un vecchio portatile e tanta voglia di cambiare vita.","Quando gli allievi sono aumentati ho iniziato ad affittare un’aula a ore. Nel frattempo gestivo un negozio online di tessili e la sera cucivo articoli per bambini. Tre mesi prima dell’invasione su larga scala, mi sono ritrovata sola con una figlia e ho aperto una scuola d’inglese con soldi presi in prestito. Avevo paura, ma l’ho fatto."],"ru":["Всё началось на кухне","Я работала в государственной школе, а после уроков занималась репетиторством дома. У меня была обычная кухня, старый ноутбук и большое желание изменить свою жизнь.","Учеников становилось больше, и я начала арендовать кабинет по часам. Параллельно вела интернет-магазин текстиля, а по ночам шила вещи для детей. За три месяца до полномасштабного вторжения я осталась одна с ребёнком и открыла свою школу английского на кредитные деньги. Было страшно, но я это сделала."]};
 for (const lang of ["en", "it", "ru"]) translations[lang].push(story[lang]);
+for (const lang of ["en", "it", "ru"]) story[lang].splice(2, 1);
 story.en.push(
   "I did not begin with a business plan or a clear picture of where I was going. I was a teacher, and my kitchen became the place where I tried to make a little more room for the life I wanted. One student became several, and the work that had started at home began to grow beyond that room.",
   "I started renting a classroom by the hour. At the same time, I ran an online textile shop and sewed things for children at night. It was a lot to carry, but each small project showed me that I could make something from the resources I had, even when they were limited.",
@@ -143,7 +144,9 @@ for (const locale of ["en","it","ru"]) {
   translations[locale].push(milanStory[locale]);
 }
 const lifeSlugs = ["perestaty-movchaty","mriia-v-kredyt","rik-koly-vse-zminylosia","rozluchennia-i-viina"];
-const journey = ["perestaty-movchaty","moya-istoriia","mriia-v-kredyt","bankrutstvo","rik-koly-vse-zminylosia","rozluchennia-i-viina","milan"];
+const originalJourney = ["perestaty-movchaty", "moya-istoriia", "mriia-v-kredyt", "rozluchennia-i-viina", "rik-koly-vse-zminylosia", "bankrutstvo", "milan", "vid-podorozhei-do-ai"];
+const newEssays = ["koly-kamera-vymknulasia", "dvi-shkoly", "yakshcho-vzhe-ne-poklykannia", "avtobus-proikhav-povz"];
+const journey = [...originalJourney.slice(0, 5), ...newEssays.slice(0, 2), ...originalJourney.slice(5, 7), newEssays[3], newEssays[2], originalJourney[7]];
 for (const locale of ["en","it","ru"]) translations[locale].push(...lifeTranslations[locale]);
 lifeTranslations.ru[0][3] = "Рассказать свою историю для меня означает перестать молчать.";
 for (const locale of ["en","it","ru"]) translations[locale].push(queueEssay[locale]);
@@ -160,8 +163,33 @@ if (typeof priceEssay !== "undefined") {
   slugs.push("tsina-moho-chasu");
   for (const locale of ["en","it","ru"]) translations[locale].push(priceEssay[locale]);
 }
-const requested = new URLSearchParams(location.search).get("lang");
-const lang = Object.hasOwn(labels, requested) ? requested : "uk";
+const lang = siteLanguage.resolve();
+function storyBySlug(locale) {
+  const original = storyTimeline[locale];
+  const additions = storyAdditions[locale];
+  const stories = Object.fromEntries(originalJourney.map((key, i) => [key, {
+    title: additions.titles[i], body: original.body[i - 5]
+  }]));
+  stories.bankrutstvo.body = original.body[0].slice(2);
+  stories["vid-podorozhei-do-ai"].body = [
+    original.body[2][0], ...additions.next, original.body[2][2], ...additions.closing
+  ];
+  newEssays.forEach((key, i) => {
+    const [title, ...body] = additions.essays[i];
+    stories[key] = {title, body};
+  });
+  return stories;
+}
+const timeline = typeof storyTimeline === "undefined" ? null : storyTimeline[lang];
+const stories = timeline ? storyBySlug(lang) : null;
+if (timeline) {
+  const extraSlugs = [...newEssays, originalJourney.at(-1)];
+  slugs.push(...extraSlugs);
+  for (const locale of ["en", "it", "ru"]) {
+    const localized = storyBySlug(locale);
+    translations[locale].push(...extraSlugs.map((key) => [localized[key].title, ...localized[key].body]));
+  }
+}
 const [name, intro, back, author] = labels[lang];
 const slug = location.pathname.split("/").pop().replace(".html", "");
 const index = slugs.indexOf(slug);
@@ -181,6 +209,7 @@ const switcher = document.createElement("div");
 for (const [code, label] of [["uk","UA"],["ru","RU"],["en","EN"],["it","IT"]]) {
   const link = document.createElement("a");
   link.href = "?lang=" + code;
+  link.addEventListener("click", () => siteLanguage.remember(code));
   link.textContent = label;
   if (lang === code) link.setAttribute("aria-current","page");
   switcher.append(link);
@@ -188,26 +217,42 @@ for (const [code, label] of [["uk","UA"],["ru","RU"],["en","EN"],["it","IT"]]) {
 nav.append(switcher);
 if (index < 0) {
   heading.textContent = name;
-  const sections = {uk:["Моя історія","Мої спостереження"],en:["My story","Things I notice"],it:["La mia storia","Quello che noto"],ru:["Моя история","Мои наблюдения"]};
+  const sections = {uk:["Познайомимося ближче?","Мої спостереження"],en:["Shall we get to know each other?","Things I notice"],it:["Ci conosciamo meglio?","Quello che noto"],ru:["Давайте познакомимся ближе?","Мои наблюдения"]};
   document.querySelector("[data-story-section]").textContent = sections[lang][0];
   document.querySelector("[data-notes-section]").textContent = sections[lang][1];
   document.querySelector("#write-essay").textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
-  header.querySelector("p").textContent = intro;
+  heading.nextElementSibling.textContent = intro;
   const storyIntro = {
-    uk: "Я народилася в Сокирянах. Від перших уроків на кухні до життя й роботи в Мілані, тут моя історія: рішення, втрати, зміни та шлях до себе.",
-    en: "I was born in Sokyriany. From teaching at my kitchen table to building a life and work in Milan, this is my story of choices, loss, change and finding my way back to myself.",
-    it: "Sono nata a Sokyriany. Dalle prime lezioni al tavolo della cucina alla vita e al lavoro a Milano, questa è la mia storia: scelte, perdite, cambiamenti e il percorso per ritrovare me stessa.",
-    ru: "Я родилась в Сокирянах. От первых уроков за кухонным столом до жизни и работы в Милане: моя история о решениях, потерях, переменах и пути к себе."
+    uk: "Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, цікаві відкриття та речі, яких я навчилася дорогою.",
+    en: "I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and all the things I’ve learned along the way.",
+    it: "Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.",
+    ru: "Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути."
   };
-  const lead = document.createElement("p");
-  lead.className = "story-description";
-  lead.textContent = storyIntro[lang];
-  main.querySelector("[data-story-section]").after(lead);
+  const lead = main.querySelector("[data-story-intro]");
+  if (lead) lead.textContent = storyIntro[lang];
+  const storyStart = {
+    uk: "Почати знайомство ↗", en: "Start getting to know me ↗",
+    it: "Cominciamo a conoscerci ↗", ru: "Начать знакомство ↗"
+  };
+  const archiveLabel = {
+    uk: "Уся історія за порядком", en: "My story, in order",
+    it: "La mia storia, in ordine", ru: "Вся история по порядку"
+  };
+  const startLink = main.querySelector("[data-story-start]");
+  if (startLink) startLink.textContent = storyStart[lang];
+  const archiveSummary = main.querySelector("[data-story-archive]");
+  if (archiveSummary) archiveSummary.textContent = archiveLabel[lang];
+  const notesArchiveLabel = {
+    uk: "Відкрити тексти щоденника", en: "Browse the diary entries",
+    it: "Leggi i testi del diario", ru: "Открыть записи дневника"
+  };
+  const notesArchive = main.querySelector("[data-notes-archive]");
+  if (notesArchive) notesArchive.textContent = notesArchiveLabel[lang];
   const notesIntro = {
-    uk: "Я не називаю себе письменницею. Просто завжди любила писати, нотувати, спостерігати й аналізувати. Тут ділюся думками про життя, людей, психологію, гроші, технології та зміни з тими, кому цікаво шукати себе. Можливо, ти теж досі не знаєш, ким хочеш бути, коли виростеш.",
-    en: "I don’t think of myself as a writer. I’ve simply always loved writing things down, noticing details and thinking them through. Here I share reflections on life, people, psychology, money, technology and change with anyone who is still figuring themselves out. Maybe you still wonder what you want to be when you grow up, too.",
-    it: "Non mi considero una scrittrice. Ho sempre amato mettere le cose per iscritto, osservare e cercare di capirle. Qui condivido pensieri sulla vita, sulle persone, sulla psicologia, sui soldi, sulla tecnologia e sul cambiamento con chi è ancora alla ricerca di sé. Magari anche tu non sai ancora cosa vuoi fare da grande.",
-    ru: "Я не считаю себя писательницей. Просто всегда любила записывать, наблюдать и анализировать. Здесь я делюсь мыслями о жизни, людях, психологии, деньгах, технологиях и переменах с теми, кто тоже ищет себя. Может быть, ты и сейчас не знаешь, кем хочешь стать, когда вырастешь."
+    uk: "Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє. Пишу про AI, психологію, філософію, роботу, зростання та щоденні відкриття. Я багато вчуся, читаю й досліджую, тому нові тексти з’являтимуться регулярно.",
+    en: "This is where I write about trying to understand and shape my own life: what influences our decisions, how our desires change, why money can mean freedom of choice, and how technology shapes the future. I explore AI, psychology, philosophy, work, personal growth and the things I notice along the way. I’m always learning, reading and researching, so new entries will appear regularly.",
+    it: "Qui scrivo di come cerco di capire e progettare la mia vita: che cosa influenza le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia incide sul futuro. Mi interessano l’IA, la psicologia, la filosofia, il lavoro, la crescita personale e le piccole scoperte quotidiane. Studio, leggo e faccio ricerca, perciò aggiungerò nuovi testi con regolarità.",
+    ru: "Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее. Меня интересуют ИИ, психология, философия, работа, личный рост и открытия повседневной жизни. Я постоянно учусь, читаю и исследую, поэтому новые записи будут появляться регулярно."
   };
   const notes = main.querySelector("[data-notes-intro]");
   if (notes) notes.textContent = notesIntro[lang];
@@ -270,8 +315,13 @@ function capitalizeSentenceStarts(element) {
 }
 
 function finishEssayTitle(element) {
-  const title = element.textContent.trim();
-  if (title && !/[.!?…]$/.test(title)) element.textContent = title + ".";
+  element.textContent = withFinalPunctuation(element.textContent);
+}
+
+function withFinalPunctuation(value) {
+  const text = value.trim();
+  if (!text || /[.!?…](?:[»”"’')\]]+)?$/.test(text)) return text;
+  return text + ".";
 }
 if (essayTitles[slug]) heading.textContent = essayTitles[slug][titleIndex[lang]];
 if (index >= 0) finishEssayTitle(heading);
@@ -304,6 +354,7 @@ if (typeof expandedDebt !== "undefined") {
     });
   } else if (slug === "rik-koly-vse-zminylosia") {
     const revised = recoveryAdditions[lang];
+    if (typeof recoveryOpening !== "undefined") paragraphs[0].textContent = recoveryOpening[lang];
     paragraphs[1].textContent = revised[0];
     appendReadingHeading(sectionLabels[lang][1]);
     appendReadingParagraph(revised[1]);
@@ -355,52 +406,84 @@ if (index >= 0) {
 
 
 if (index < 0) {
-  const rubrics = {
-    uk: ["Вступ до історії", "Хвороба й відновлення", "Про що я пишу", "AI та технології", "Мої дослідження про AI", "Філософія, ріст і майбутнє", "Життя, гроші й свобода вибору"],
-    en: ["An introduction", "Illness and recovery", "What I write about", "AI and technology", "My AI research notes", "Philosophy, growth and the future", "Life, money and the freedom to choose"],
-    it: ["Introduzione", "Malattia e ripresa", "Di cosa scrivo", "IA e tecnologia", "I miei appunti sull’IA", "Filosofia, crescita e futuro", "Vita, soldi e libertà di scelta"],
-    ru: ["Вступление", "Болезнь и восстановление", "О чём я пишу", "ИИ и технологии", "Мои заметки об ИИ", "Философия, рост и будущее", "Жизнь, деньги и свобода выбора"]
-  };
-  const fields = ["story-intro", "story-recovery", "notes-section", "topic-ai", "ai-link", "topic-growth", "topic-money"];
-  fields.forEach((field, i) => {
-    const target = main.querySelector("[data-" + field + "]");
-    if (field === "ai-link") {
-      target.href = withLanguage("index.html") + "#journal";
-      target.firstElementChild.textContent = rubrics[lang][i];
-    } else {
-      if (target) target.textContent = rubrics[lang][i];
-    }
-  });
+  main.querySelector("[data-notes-section]").textContent = {
+    uk: "Тексти щоденника", en: "Diary entries", it: "Dal diario", ru: "Тексты дневника"
+  }[lang];
 }
 
 
 
-const psychologyTopic = main.querySelector("[data-topic-psychology]");
-if (psychologyTopic) psychologyTopic.textContent = {
+for (const topic of main.querySelectorAll("[data-topic-psychology]")) topic.textContent = {
   uk:"Психологія повсякденності",en:"Everyday psychology",it:"Psicologia quotidiana",ru:"Повседневная психология"
 }[lang];
 
-const journeyPosition = journey.indexOf(slug);
-if (journeyPosition >= 0 && journeyPosition < journey.length - 1) {
-  const next = document.createElement("a");
-  next.className = "essay-next";
-  next.href = withLanguage(journey[journeyPosition + 1] + ".html");
-  next.textContent = {
-    uk:"Далі в моїй історії ↗",en:"Continue my story ↗",it:"Continua a leggere la mia storia ↗",ru:"Читать историю дальше ↗"
-  }[lang];
-  main.querySelector("a").before(next);
+if (timeline) {
+  const [diary, start, previous, next, contents] = timeline.labels;
+  const position = journey.indexOf(slug);
+  const storyUrl = (i) => withLanguage(journey[i] + ".html");
+  function timelineLink(label, url) {
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = label;
+    return link;
+  }
+  if (position >= 0) {
+    const story = stories[slug];
+    heading.textContent = withFinalPunctuation(story.title);
+    document.title = heading.textContent + " · Marina Rav";
+    home.textContent = "← " + diary;
+    const backLink = main.querySelector(":scope > a:last-of-type");
+    const clarification = storyAdditions[lang].clarification;
+    if (position === 0) {
+      const paras = main.querySelectorAll(":scope > p");
+      if (clarification) paras[0].textContent = clarification.roots;
+      const roots = document.createElement("p");
+      roots.textContent = timeline.roots;
+      paras[0].after(roots);
+      paras[3]?.remove();
+      paras[4]?.remove();
+    }
+    if (slug === "rozluchennia-i-viina" && clarification) {
+      const paragraphs = main.querySelectorAll(":scope > p");
+      clarification.marriage.forEach((text, i) => { paragraphs[i].textContent = text; });
+    }
+    if (story.body) {
+      main.querySelectorAll(":scope > p, :scope > h2").forEach((element) => element.remove());
+      story.body.forEach((text, i) => {
+        const paragraph = document.createElement("p");
+        paragraph.className = i === 0 ? "essay-lead" : "essay-body";
+        paragraph.textContent = text;
+        backLink.before(paragraph);
+      });
+    }
+    const sequence = document.createElement("nav");
+    sequence.className = "story-sequence";
+    sequence.setAttribute("aria-label", diary);
+    for (const [target, label] of [[position - 1, previous], [position + 1, next]]) {
+      if (!journey[target]) continue;
+      const link = timelineLink(label, storyUrl(target));
+      const title = document.createElement("strong");
+      title.textContent = withFinalPunctuation(stories[journey[target]].title);
+      link.append(title);
+      sequence.append(link);
+    }
+    backLink.before(sequence);
+    backLink.textContent = contents;
+  } else if (index < 0) {
+    const list = main.querySelector(".story-index");
+    list.querySelectorAll("article").forEach((article, i) => {
+      const link = article.querySelector("a");
+      if (link && stories[journey[i]]) link.textContent = withFinalPunctuation(stories[journey[i]].title);
+    });
+  const entry = list.querySelector("[data-story-start]");
+  if (entry) entry.href = storyUrl(0);
+  }
 }
 
 
 
 
 
-if (index < 0) {
-  const moneyLabel = main.querySelector("[data-topic-money]").textContent;
-  main.querySelectorAll("[data-topic-money]").forEach((label) => {
-    label.textContent = moneyLabel;
-  });
-}
 const related = {
   "mriia-v-kredyt": ["tsina-moho-chasu", {uk:"Що змінилося в моїх стосунках із грошима",en:"How my relationship with money changed",it:"Com’è cambiato il mio rapporto con i soldi",ru:"Как изменились мои отношения с деньгами"}],
   "tsina-moho-chasu": ["mriia-v-kredyt", {uk:"З чого почалася моя історія з боргами",en:"How I fell into debt",it:"Come sono finita nei debiti",ru:"С чего началась моя история с долгами"}]
