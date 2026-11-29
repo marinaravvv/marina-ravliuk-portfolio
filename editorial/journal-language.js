@@ -48,7 +48,7 @@ const translations = {
       "Хотя мой собственный хитроумный план иногда рушится уже на будильнике",
       "В последнее время мне интересно, насколько сильно можно изменить себя, если подойти к этому как к долгосрочному проекту. Как меняются привычки, реакции и сам образ мыслей?",
       "Мы создаём сложные технологии и учим ИИ делать что угодно. А сами иногда годами не можем договориться с собственным мозгом",
-      "Мне хочется понять, как мы принимаем решения и насколько вообще можем влиять на своё будущее. И, пожалуй, самый интересный долгосрочный проект, над которым я могу работать, — это я сама.",
+      "Мне хочется понять, как мы принимаем решения и насколько вообще можем влиять на своё будущее. И, пожалуй, самым интересным долгосрочным проектом для меня стала я сама.",
       "Интересно, с какой версией себя я познакомлюсь через десять лет? Главное, чтобы она к тому времени научилась регулярно ходить в зал"
     ],
     [
@@ -56,7 +56,7 @@ const translations = {
       "Ну что, синий паспорт вернулся в Италию",
       "Семь дней в Украине, там, откуда я родом, дались мне тяжело и морально, и физически. Однажды поднималась пешком на девятый этаж в полной темноте. Пока дошла, вспомнила все молитвы",
       "В Киеве я искала способы оставаться на связи во время отключений, покупала лампы, чтобы работать и учиться, и придумывала, как обогреть комнату. За два года в Италии привыкла работать в тепле и с быстрым интернетом. Эта поездка напомнила, как много это для меня значит.",
-      "Избалована ли я и многого ли хочу? Да Для меня комфорт — это условия, в которых я могу сосредоточиться, учиться и нормально работать.",
+      "Избалована ли я и многого ли хочу? Да. Для меня комфорт означает условия, в которых я могу сосредоточиться, учиться и нормально работать.",
       "Я считала дни до возвращения в Италию, а уезжать всё равно было трудно. Часть моей семьи остаётся в Украине, и я не могу забрать с собой всех, кому хотела бы подарить немного спокойствия.",
       "Эти семь дней напомнили мне, зачем я хочу дальше учиться и работать. Я хочу сама выбирать, где жить, в каких условиях работать и как заботиться о себе и своём ребёнке.",
       "Для меня деньги = свобода выбора."
@@ -65,49 +65,96 @@ const translations = {
 };
 const labels = {
   "uk": [
-    "Журнал",
-    "Про життя між країнами, свободу вибору й хитромудрі плани.",
+    "THE INTELLECTUAL DIARY",
+    "Своєрідна інженерія власного життя. Не лише технологічних систем, а й самої себе.",
     "Усі статті",
     "Марина Равлюк"
   ],
   "en": [
-    "Personal essays",
-    "On life between countries, the freedom to choose and elaborate plans.",
+    "THE INTELLECTUAL DIARY",
+    "A kind of engineering of one’s own life. Not only technological systems, but the self, too.",
     "All essays",
     "Marina Ravliuk"
   ],
   "it": [
-    "Scritti personali",
-    "Vivere tra due Paesi, essere liberi di scegliere e fare piani complicatissimi.",
+    "THE INTELLECTUAL DIARY",
+    "Una sorta di ingegneria della propria vita. Non solo dei sistemi tecnologici, ma anche di sé.",
     "Tutti gli articoli",
     "Marina Ravliuk"
   ],
   "ru": [
-    "Личные заметки",
-    "О жизни между странами, свободе выбора и хитроумных планах.",
+    "THE INTELLECTUAL DIARY",
+    "Своеобразная инженерия собственной жизни. Не только технологических систем, но и самой себя.",
     "Все статьи",
     "Марина Равлюк"
   ]
 };
 const story = {"uk":["Усе почалося на кухні","Я працювала в державній школі, а після уроків займалася репетиторством удома. У мене була звичайна кухня, старий ноутбук і велике бажання змінити своє життя.","Учнів ставало більше, і я почала орендувати кабінет погодинно. Паралельно вела інтернет-магазин текстилю, а ночами шила речі для дітей. За три місяці до повномасштабного вторгнення я залишилася сама з дитиною й відкрила власну школу англійської на кредитні кошти. Було страшно, але я це зробила."],"en":["It started in my kitchen","I taught at a state school and tutored at home after class. I had an ordinary kitchen, an old laptop and a real desire to change my life.","As I took on more students, I started renting a classroom by the hour. I also ran an online textile shop and stayed up sewing things for children. Three months before the full-scale invasion, I found myself on my own with a child and borrowed money to open an English school. I was scared. I did it anyway."],"it":["È cominciata in cucina","Insegnavo in una scuola pubblica e dopo le lezioni davo ripetizioni a casa. Avevo una cucina normalissima, un vecchio portatile e tanta voglia di cambiare vita.","Quando gli allievi sono aumentati ho iniziato ad affittare un’aula a ore. Nel frattempo gestivo un negozio online di tessili e la sera cucivo articoli per bambini. Tre mesi prima dell’invasione su larga scala, mi sono ritrovata sola con una figlia e ho aperto una scuola d’inglese con soldi presi in prestito. Avevo paura, ma l’ho fatto."],"ru":["Всё началось на кухне","Я работала в государственной школе, а после уроков занималась репетиторством дома. У меня была обычная кухня, старый ноутбук и большое желание изменить свою жизнь.","Учеников становилось больше, и я начала арендовать кабинет по часам. Параллельно вела интернет-магазин текстиля, а по ночам шила вещи для детей. За три месяца до полномасштабного вторжения я осталась одна с ребёнком и открыла свою школу английского на кредитные деньги. Было страшно, но я это сделала."]};
 for (const lang of ["en", "it", "ru"]) translations[lang].push(story[lang]);
+story.en.push(
+  "I did not begin with a business plan or a clear picture of where I was going. I was a teacher, and my kitchen became the place where I tried to make a little more room for the life I wanted. One student became several, and the work that had started at home began to grow beyond that room.",
+  "I started renting a classroom by the hour. At the same time, I ran an online textile shop and sewed things for children at night. It was a lot to carry, but each small project showed me that I could make something from the resources I had, even when they were limited.",
+  "Three months before the full-scale invasion, I was on my own with my daughter and opened an English school using borrowed money. I was not sure how it would work. I was sure I wanted to try. That decision gave my ambition a real address, and it also began a complicated relationship with debt that I would have to understand later."
+);
+story.it.push(
+  "Non avevo un piano imprenditoriale né un’idea precisa di dove mi avrebbe portata quella strada. Insegnavo, e la cucina di casa era diventata il posto in cui cercavo di allargare un po’ lo spazio per la vita che desideravo. Un’allieva dopo l’altra, il lavoro iniziato tra le mura di casa cominciò a diventare troppo grande per quella stanza.",
+  "Ho iniziato ad affittare un’aula a ore. Intanto portavo avanti un negozio online di tessili e la sera cucivo articoli per bambini. Era molto da tenere insieme, ma ogni piccolo progetto mi dimostrava che potevo costruire qualcosa con le risorse che avevo, anche se erano poche.",
+  "Tre mesi prima dell’invasione su larga scala, mi sono ritrovata sola con mia figlia e ho aperto una scuola d’inglese con soldi presi in prestito. Non sapevo come sarebbe andata. Sapevo che volevo provarci. Quella scelta diede una forma concreta alla mia ambizione e segnò anche l’inizio di un rapporto complicato con i debiti, che avrei capito meglio più avanti."
+);
+story.ru.push(
+  "У меня не было бизнес-плана и чёткого представления, куда всё приведёт. Я преподавала, а домашняя кухня стала местом, где я пыталась освободить немного пространства для жизни, которой хотела. Ученики приходили один за другим, и работа, начавшаяся дома, постепенно перестала помещаться в одной комнате.",
+  "Я начала арендовать кабинет по часам. Параллельно вела интернет-магазин текстиля, а по вечерам шила вещи для детей. Нужно было многое совмещать, но каждый небольшой проект показывал мне, что я могу создавать что-то из тех ресурсов, которые у меня есть, даже если их немного.",
+  "За три месяца до полномасштабного вторжения я осталась одна с дочерью и открыла школу английского на заёмные деньги. Я не знала, как всё сложится. Я знала, что хочу попробовать. Это решение придало моей мечте конкретную форму, но вместе с ним началась и непростая история отношений с долгами, которую мне предстояло понять позже."
+);
 const recoveryStory = {"uk":["Банкрутство. Борги. Хвороба.","Було страшно. Дуже страшно.","За два роки я пережила два викидні й п’ять операцій. Був міхуровий занесок, передраковий стан, лікування хіміопрепаратами. Паралельно я проходила через розлучення. На лікування пішли тисячі євро, а борги нікуди не зникали.","Я працювала без зупинки, щоб віддати кожен борг. У той період організовувала дитячі табори, поїздки й свята, запустила YouTube-подкаст для освітян. Робота тривала, навіть коли мені було дуже важко.","Це був найскладніший період у моєму житті. І я вийшла з нього сама.","Згодом я вилікувалася й поступово поверталася до життя. Той період навчив мене цінувати себе і своє життя. Літом 2024 року я прийняла ще одне рішення: більше не хочу жити в постійному очікуванні тривог, обстрілів і невідомості."],"en":["Bankruptcy, debt and illness","I was scared. Really scared.","In two years I went through two miscarriages and five operations. I had a molar pregnancy, a precancerous condition and treatment with chemotherapy drugs. I was going through a divorce at the same time. Treatment cost thousands of euros, and the debts were still there.","I worked nonstop to pay back every debt. During that period I organised children’s camps, trips and parties and started a YouTube podcast for educators. I kept working even when things were really hard.","It was the hardest period of my life. I got through it on my own.","Eventually I recovered and slowly found my way back to everyday life. That period taught me to value myself and my life. In the summer of 2024 I made another decision: I didn’t want to spend my life waiting for the next air raid alert, the next strike or whatever came after."],"it":["Fallimento, debiti e malattia","Avevo paura. Davvero tanta.","In due anni ho avuto due aborti spontanei e cinque interventi. Ho avuto una gravidanza molare, una condizione precancerosa e una terapia con farmaci chemioterapici. Nel frattempo stavo divorziando. Ho speso migliaia di euro per curarmi e i debiti erano ancora lì.","Ho lavorato senza sosta per ripagare ogni debito. In quel periodo organizzavo campi, gite e feste per bambini e ho lanciato un podcast su YouTube per chi lavora nella scuola. Ho continuato a lavorare anche quando era davvero dura.","È stato il periodo più difficile della mia vita. E ne sono uscita da sola.","Poi sono guarita e, poco alla volta, sono tornata alla vita di tutti i giorni. Quel periodo mi ha insegnato a dare valore a me stessa e alla mia vita. Nell’estate del 2024 ho preso un’altra decisione: non volevo più vivere in attesa del prossimo allarme aereo, del prossimo bombardamento, di chissà cos’altro."],"ru":["Банкротство. Долги. Болезнь.","Было страшно. Очень страшно.","За два года я пережила два выкидыша и пять операций. Были пузырный занос, предраковое состояние, лечение химиопрепаратами. В это же время я проходила через развод. На лечение ушли тысячи евро, а долги никуда не делись.","Я работала без остановки, чтобы вернуть каждый долг. В тот период организовывала детские лагеря, поездки и праздники, запустила подкаст на YouTube для педагогов. Продолжала работать, даже когда было очень тяжело.","Это был самый трудный период в моей жизни. И я вышла из него сама.","Потом я вылечилась и постепенно возвращалась к жизни. Тот период научил меня ценить себя и свою жизнь. Летом 2024 года я приняла ещё одно решение: больше не хочу жить в постоянном ожидании тревог, обстрелов и неизвестности."]};
 for (const locale of ["en", "it", "ru"]) translations[locale].push(recoveryStory[locale]);
-const milanStory = {"uk":["Як Мілан став моїм домом","Я готувалася переїхати до США, але зміни в імміграційній політиці зупинили процес, і ми з донькою залишилися в Мілані. Тут я почала організовувати подорожі для жінок і мам із дітьми, а також зустрічі й майстер-класи. Мене захопило, як люди знаходять одне одного завдяки цим зустрічам. Звідси й виросла ідея зібрати все в одному місці.","У вересні 2025 року я продала освітній бізнес у Києві. У лютому 2026-го запустила першу версію Mamma Mia Trips. Згодом мені захотілося створити щось ширше за платформу для подорожей. Тепер я працюю з AI, а тут, у «Журналі», хочу розповідати, як усе це складалося, і записувати те, про що думаю зараз."],"en":["How Milan became home","I was preparing to move to the US when changes in immigration policy stalled the process, and my daughter and I stayed in Milan. I began organising trips for women and mothers with children, as well as meetups and workshops. I loved seeing people find each other through those events. That’s where the idea of bringing it all together in one place came from.","I sold my education business in Kyiv in September 2025. The first version of Mamma Mia Trips launched in February 2026. Over time I wanted to build something broader than a travel platform. Now I work with AI, and this is where I want to write about how I got here and what’s on my mind today."],"it":["Come Milano è diventata casa","Mi stavo preparando a trasferirmi negli Stati Uniti, ma i cambiamenti nelle politiche migratorie hanno bloccato tutto. Io e mia figlia siamo rimaste a Milano. Ho iniziato a organizzare viaggi per donne e mamme con bambini, incontri e laboratori. Mi piaceva vedere le persone conoscersi grazie a quegli eventi. Da lì è nata l’idea di riunire tutto in un unico posto.","A settembre 2025 ho venduto la mia attività nel settore dell’istruzione a Kyiv. A febbraio 2026 ho lanciato la prima versione di Mamma Mia Trips. Col tempo ho capito che volevo creare qualcosa di più ampio di una piattaforma di viaggi. Ora lavoro con l’IA e qui voglio scrivere di come ci sono arrivata e di quello a cui penso oggi."],"ru":["Как Милан стал моим домом","Я готовилась к переезду в США, но изменения в иммиграционной политике остановили процесс, и мы с дочкой остались в Милане. Здесь я стала организовывать поездки для женщин и мам с детьми, встречи и мастер-классы. Мне нравилось видеть, как люди находят друг друга на этих встречах. Так появилась идея собрать всё в одном месте.","В сентябре 2025 года я продала образовательный бизнес в Киеве. В феврале 2026-го запустила первую версию Mamma Mia Trips. Со временем мне захотелось создать что-то большее, чем платформа для путешествий. Сейчас я работаю с ИИ, а здесь хочу писать о том, как я к этому пришла и о чём думаю сегодня."]};
-const milanOpening = {
-  en: "In the summer of 2024, I realised I no longer wanted to plan each day around air raid alerts and uncertainty.",
-  it: "Nell’estate del 2024 ho capito che non volevo più organizzare ogni giornata intorno agli allarmi aerei e all’incertezza.",
-  ru: "Летом 2024 года я поняла, что больше не хочу выстраивать каждый день вокруг воздушных тревог и неизвестности."
+const bankrutstvoStory = {
+  en: ["When I realised I was no longer in control of my money", "I thought every loan was temporary. A few days to get through a difficult month, then a payment would arrive, a client would come, and I would catch up. I was earning around seven thousand hryvnias a month, but it did not cover even the basics. I wanted to build something of my own and borrowed for cameras, a classroom and the ideas I believed in.", "Then one loan began covering another. Interest, penalties and due dates started deciding what I could plan and how much energy I had left. Almost everything I earned went straight back out. I worked weekends and late into the night, often with no room to think beyond the next payment.", "I kept going because there were children and responsibilities depending on me. I organised camps, trips and celebrations, kept the school running and made plans for the next project. From the outside, it could look like ambition. Inside, I was exhausted and frightened by how little control I had over my own life.", "That was the point at which I had to admit that working harder was not automatically making things better. I had wanted money to create freedom. Instead, the repayment calendar was setting the pace of my days. Naming that truth did not solve everything, but it let me see the pattern and begin to change it.", "I did not come out of that period with a perfect plan or an easy reset. I came out knowing that survival can look like competence from a distance, and that asking what a life is costing you matters as much as asking what it might become."],
+  it: ["Quando ho capito che non ero più io a decidere dei miei soldi", "Pensavo che ogni prestito fosse provvisorio. Mi servivano pochi giorni per superare un mese difficile; poi sarebbe arrivato un pagamento, un cliente, e avrei rimesso tutto a posto. Guadagnavo circa settemila grivne al mese, ma non bastavano neanche per le spese essenziali. Volevo costruire qualcosa di mio e ho chiesto soldi in prestito per le videocamere, per un’aula e per le idee in cui credevo.", "Poi ho cominciato a usare un prestito per coprirne un altro. Interessi, penali e scadenze decidevano cosa potevo programmare e quante energie mi restavano. Quasi tutto quello che guadagnavo usciva di nuovo. Lavoravo nei fine settimana e fino a tardi, senza riuscire a pensare ad altro che alla rata successiva.", "Continuavo perché c’erano bambini e responsabilità che dipendevano da me. Organizzavo campi, gite e feste, mandavo avanti la scuola e pensavo al progetto successivo. Da fuori poteva sembrare ambizione. Dentro ero esausta e mi spaventava quanto poco controllo avessi sulla mia vita.", "A un certo punto ho dovuto ammettere che lavorare di più non stava automaticamente migliorando le cose. Volevo che i soldi mi dessero libertà. Invece erano le scadenze a scandire le mie giornate. Dare un nome a quello che stava succedendo non ha risolto tutto, ma mi ha permesso di riconoscere lo schema e cominciare a cambiarlo.", "Non sono uscita da quel periodo con un piano perfetto o una soluzione facile. Ho capito che, da lontano, sopravvivere può sembrare competenza. E che chiedersi quanto ti costa una vita è importante quanto chiedersi cosa potrebbe diventare."],
+  ru: ["Когда я поняла, что больше не управляю своими деньгами", "Мне казалось, любой заём временный. Пережить трудный месяц, а потом придёт платёж, появится клиент, и я выровняю положение. Я зарабатывала около семи тысяч гривен в месяц, но этого не хватало даже на самое необходимое. Мне хотелось создать своё дело, и я занимала на камеры, кабинет и идеи, в которые верила.", "Потом один заём стал закрывать другой. Проценты, штрафы и сроки выплат начали решать, что я могу планировать и сколько сил у меня остаётся. Почти всё заработанное сразу уходило обратно. Я работала по выходным и допоздна, часто не думая ни о чём дальше следующего платежа.", "Я продолжала, потому что от меня зависели дети и другие обязанности. Организовывала лагеря, поездки и праздники, поддерживала работу школы и придумывала следующий проект. Со стороны это могло выглядеть как целеустремлённость. Внутри я была измотана и боялась того, как мало влияю на собственную жизнь.", "В какой-то момент пришлось признать: больше работать не значит автоматически улучшать свою жизнь. Я хотела, чтобы деньги дали мне свободу. Но темп моих дней задавал календарь платежей. Осознать это не значило сразу всё исправить, но я увидела повторяющийся сценарий и смогла начать его менять.", "Я не вышла из того периода с идеальным планом и лёгким перезапуском. Я поняла, что со стороны выживание может выглядеть как собранность, и что важно спрашивать не только о том, чем может стать жизнь, но и чего она тебе стоит."]
 };
+translations.en[3] = bankrutstvoStory.en;
+translations.it[3] = bankrutstvoStory.it;
+translations.ru[3] = bankrutstvoStory.ru;
+bankrutstvoStory.en[0] = "While I was getting treatment, the debt was still there";
+bankrutstvoStory.it[0] = "Mentre mi curavo, i debiti erano ancora lì";
+bankrutstvoStory.ru[0] = "Пока я лечилась, долги никуда не исчезли";
+bankrutstvoStory.en.splice(3, 0,
+  "Over two years, I went through two miscarriages and five operations. After one pregnancy loss, doctors diagnosed a partial molar pregnancy and a precancerous condition. Treatment with methotrexate brought nausea and dizziness, but after hospital visits I often went straight back to work.",
+  "Before one operation, I was told that severe bleeding could mean a hysterectomy. I was twenty-nine, waiting for anesthesia and thinking about my daughter. The operation was over, and my uterus had been saved. Treatment and follow-up lasted a year and a half, cost thousands of euros, and happened while the debts were still waiting for me.");
+bankrutstvoStory.it.splice(3, 0,
+  "Nel giro di due anni ho avuto due aborti spontanei e cinque interventi. Dopo una delle gravidanze, i medici hanno diagnosticato una gravidanza molare parziale e una condizione precancerosa. La terapia con metotrexato mi provocava nausea e giramenti di testa, ma spesso dopo una visita in ospedale tornavo direttamente al lavoro.",
+  "Prima di un intervento mi dissero che, in caso di forte emorragia, avrebbero potuto dovermi asportare l’utero. Avevo ventinove anni, aspettavo l’anestesia e pensavo a mia figlia. L’intervento finì e l’utero fu salvato. Le cure e i controlli durarono un anno e mezzo, costarono migliaia di euro e si svolsero mentre i debiti erano ancora lì.");
+bankrutstvoStory.ru.splice(3, 0,
+  "За два года я пережила два выкидыша и пять операций. После одной из потерь врачи диагностировали частичный пузырный занос и предраковое состояние. Лечение метотрексатом вызывало тошноту и головокружение, но после больницы я часто сразу возвращалась к работе.",
+  "Перед одной из операций мне сказали, что при сильном кровотечении может понадобиться удалить матку. Мне было двадцать девять. Я ждала наркоза и думала о дочери. После операции я узнала, что матку удалось сохранить. Лечение и наблюдение заняли полтора года, стоили тысячи евро, а долги всё это время никуда не исчезали.");
+translations.en[3] = bankrutstvoStory.en;
+translations.it[3] = bankrutstvoStory.it;
+translations.ru[3] = bankrutstvoStory.ru;
+const milanStory = {"uk":["Я збиралася до Америки. Де тоді мій дім?","Я готувалася переїхати до США, але зміни в імміграційній політиці зупинили процес, і ми з донькою залишилися в Мілані. Тут я почала організовувати подорожі для жінок і мам із дітьми, а також зустрічі й майстер-класи. Мене захопило, як люди знаходять одне одного завдяки цим зустрічам. Звідси й виросла ідея зібрати все в одному місці.","У вересні 2025 року я продала освітній бізнес у Києві. У лютому 2026-го запустила першу версію Mamma Mia Trips. Згодом мені захотілося створити щось ширше за платформу для подорожей. Тепер я працюю з AI, а тут ділюся тим, що помічаю, переживаю й думаю сьогодні."],"en":["I was headed to America. So where is home?","I was preparing to move to the US when changes in immigration policy stalled the process, and my daughter and I stayed in Milan. I began organising trips for women and mothers with children, as well as meetups and workshops. I loved seeing people find each other through those events. That’s where the idea of bringing it all together in one place came from.","I sold my education business in Kyiv in September 2025. The first version of Mamma Mia Trips launched in February 2026. Over time I wanted to build something broader than a travel platform. Now I work with AI, and this is where I want to write about how I got here and what’s on my mind today."],"it":["Stavo per partire per l’America. E ora, dov’è casa?","Mi stavo preparando a trasferirmi negli Stati Uniti, ma i cambiamenti nelle politiche migratorie hanno bloccato tutto. Io e mia figlia siamo rimaste a Milano. Ho iniziato a organizzare viaggi per donne e mamme con bambini, incontri e laboratori. Mi piaceva vedere le persone conoscersi grazie a quegli eventi. Da lì è nata l’idea di riunire tutto in un unico posto.","A settembre 2025 ho venduto la mia attività nel settore dell’istruzione a Kyiv. A febbraio 2026 ho lanciato la prima versione di Mamma Mia Trips. Col tempo ho capito che volevo creare qualcosa di più ampio di una piattaforma di viaggi. Ora lavoro con l’IA e qui voglio scrivere di come ci sono arrivata e di quello a cui penso oggi."],"ru":["Я собиралась уехать в Америку. Так где мой дом?","Я готовилась к переезду в США, но изменения в иммиграционной политике остановили процесс, и мы с дочкой остались в Милане. Здесь я стала организовывать поездки для женщин и мам с детьми, встречи и мастер-классы. Мне нравилось видеть, как люди находят друг друга на этих встречах. Так появилась идея собрать всё в одном месте.","В сентябре 2025 года я продала образовательный бизнес в Киеве. В феврале 2026-го запустила первую версию Mamma Mia Trips. Со временем мне захотелось создать что-то большее, чем платформа для путешествий. Сейчас я работаю с ИИ, а здесь хочу писать о том, как я к этому пришла и о чём думаю сегодня."]};
+const homeEnding = {
+  uk: "Я досі шукаю свій дім у великому світі подій, змін і постійного руху. Люди кудись біжать, змінюються, починають спочатку, і я теж не залишаюся тією самою. Дім для мене не дорівнює місцю проживання чи прописці. Це відчуття спокою, безпеки й можливості бути собою. Я не знаю, у якій країні житиму далі. Знаю лише, що хочу обирати її сама.",
+  en: "I am still looking for home in a wide world of events, change and constant motion. People keep moving, changing and beginning again, and I am changing too. Home, to me, is not an address or a registration on paper. It is the feeling of being safe, at peace and able to be myself. I do not know which country I will live in next. I only know I want that choice to be mine.",
+  it: "Continuo a cercare casa in un mondo vasto, attraversato dagli eventi, dai cambiamenti e da un movimento continuo. Le persone si spostano, cambiano, ricominciano; anch’io non sono più la stessa. Per me casa non è un indirizzo né una residenza scritta su un documento. È sentirmi tranquilla, al sicuro e libera di essere me stessa. Non so in quale Paese vivrò in futuro. So solo che voglio poterlo scegliere io.",
+  ru: "Я всё ещё ищу свой дом в большом мире событий, перемен и постоянного движения. Люди куда-то спешат, меняются, начинают заново, и я тоже уже не та, что прежде. Для меня дом не равен адресу или прописке. Это чувство спокойствия, безопасности и возможности быть собой. Я не знаю, в какой стране буду жить дальше. Знаю только, что хочу сама сделать этот выбор."
+};
+for (const locale of ["uk", "en", "it", "ru"]) milanStory[locale].push(homeEnding[locale]);
 for (const locale of ["en","it","ru"]) {
-  const [title, ...paragraphs] = milanStory[locale];
-  translations[locale].push([title, milanOpening[locale], ...paragraphs]);
+  translations[locale].push(milanStory[locale]);
 }
 const lifeSlugs = ["perestaty-movchaty","mriia-v-kredyt","rik-koly-vse-zminylosia","rozluchennia-i-viina"];
-const journey = ["perestaty-movchaty","moya-istoriia","mriia-v-kredyt","rik-koly-vse-zminylosia","rozluchennia-i-viina","milan"];
+const journey = ["perestaty-movchaty","moya-istoriia","mriia-v-kredyt","bankrutstvo","rik-koly-vse-zminylosia","rozluchennia-i-viina","milan"];
 for (const locale of ["en","it","ru"]) translations[locale].push(...lifeTranslations[locale]);
+lifeTranslations.ru[0][3] = "Рассказать свою историю для меня означает перестать молчать.";
 for (const locale of ["en","it","ru"]) translations[locale].push(queueEssay[locale]);
+const desireEssay = {
+  en: ["What if you simply outgrew the life you once wanted?", "I find it fascinating to watch our desires change over a lifetime, especially when I remember how important certain things once seemed, things I feel completely indifferent to now.", "At one point, I wanted to be around people all the time, to go out, collect new experiences and feel that something was always happening. These days, I can get much more pleasure from a quiet evening at home, finally understanding a difficult idea in technology or reading a book that holds my attention.", "The most interesting part is that I never forced myself to give up my old way of living. At some point, it simply stopped fitting what I needed inside.", "I don’t think we always notice how much our desires are shaped by our surroundings, the people around us, age, experience and our ideas about what a successful or happy person is supposed to be.", "Sometimes we keep chasing something because we decided long ago that it would make us happy, even though the person who made that decision has changed a great deal.", "That is why I like to revisit my own desires from time to time and ask whether I still want the life I was trying to build a few years ago.", "You can change direction because something did not work out. You can also change direction because you no longer want it.", "Different mind. Different desires."],
+  it: ["E se fossi semplicemente cresciuta oltre la vita che desideravo?", "Mi interessa osservare come cambiano i nostri desideri nel corso della vita, soprattutto quando penso a quanto fossero importanti certe cose a cui oggi sono del tutto indifferente.", "A un certo punto volevo stare sempre in mezzo alla gente, uscire, fare nuove esperienze e sentire che succedeva sempre qualcosa. Oggi provo molto più piacere in una serata tranquilla a casa, quando finalmente capisco un concetto tecnologico complicato o leggo un libro che mi appassiona.", "La cosa più interessante è che non mi sono imposta di rinunciare al mio vecchio stile di vita. A un certo punto, semplicemente, non rispondeva più a quello di cui avevo bisogno.", "Non sempre ci rendiamo conto di quanto i nostri desideri dipendano dall’ambiente, dalle persone che frequentiamo, dall’età, dalle esperienze e dall’idea che abbiamo di come dovrebbe essere una persona felice o di successo.", "A volte continuiamo a inseguire qualcosa solo perché un tempo abbiamo deciso che ci avrebbe rese felici, anche se nel frattempo siamo cambiate molto.", "Per questo mi piace ogni tanto rivedere i miei desideri e chiedermi se voglio ancora la vita che cercavo di costruire qualche anno fa.", "Si può cambiare direzione perché qualcosa non è andato. Ma anche perché non lo si desidera più.", "Una mente diversa. Desideri diversi."],
+  ru: ["А что, если ты просто переросла то, чего когда-то так хотела?", "Мне интересно наблюдать за тем, как меняются наши желания на протяжении жизни, особенно вспоминая, насколько важными когда-то казались вещи, к которым сегодня я совершенно равнодушна.", "В какой-то период мне хотелось постоянно быть среди людей, куда-то выходить, получать новые впечатления и чувствовать, что всё время что-то происходит. Сейчас я могу получить гораздо больше удовольствия от тихого вечера дома, когда наконец разобралась в сложной технологической концепции или прочитала интересную книгу.", "И самое интересное, что я не заставляла себя отказываться от прежнего образа жизни. В какой-то момент он просто перестал отвечать моим внутренним потребностям.", "Мне кажется, мы не всегда замечаем, насколько наши желания зависят от среды, окружения, возраста, опыта и представлений о том, каким должен быть успешный или счастливый человек.", "Иногда мы продолжаем к чему-то стремиться только потому, что когда-то решили: именно это сделает нас счастливыми. Хотя человек, принявший это решение, уже сильно изменился.", "Поэтому мне нравится время от времени пересматривать собственные желания и спрашивать себя, хочу ли я всё ещё ту жизнь, которую пыталась построить несколько лет назад.", "Менять направление можно не только тогда, когда что-то не получилось, но и тогда, когда ты просто перестала этого хотеть.", "Другой взгляд. Другие желания."]
+};
+for (const locale of ["en", "it", "ru"]) translations[locale].push(desireEssay[locale]);
 const slugs = ["hraty-v-dovhu","sim-dniv","moya-istoriia","bankrutstvo","milan",...lifeSlugs,"shcho-iak-vona-vtomylasia"];
+slugs.push("zminy-bazhan");
 const titleIndex = {uk:0,en:1,it:2,ru:3};
 if (typeof priceEssay !== "undefined") {
   slugs.push("tsina-moho-chasu");
@@ -141,21 +188,29 @@ for (const [code, label] of [["uk","UA"],["ru","RU"],["en","EN"],["it","IT"]]) {
 nav.append(switcher);
 if (index < 0) {
   heading.textContent = name;
-  const sections = {uk:["Моя історія","Нотатки"],en:["My story","Notes"],it:["La mia storia","Appunti"],ru:["Моя история","Заметки"]};
+  const sections = {uk:["Моя історія","Мої спостереження"],en:["My story","Things I notice"],it:["La mia storia","Quello che noto"],ru:["Моя история","Мои наблюдения"]};
   document.querySelector("[data-story-section]").textContent = sections[lang][0];
   document.querySelector("[data-notes-section]").textContent = sections[lang][1];
   document.querySelector("#write-essay").textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
   header.querySelector("p").textContent = intro;
   const storyIntro = {
-    uk: "Я виросла в Сокирянах, відкрила школу англійської й почала нове життя в Мілані. Тут розповідаю, як працювала, через що пройшла і як дійшла до того, що роблю сьогодні.",
-    en: "I grew up in Sokyriany, opened an English school and started a new life in Milan. Here I write about the work, what I went through and how I got to where I am today.",
-    it: "Sono cresciuta a Sokyriany, ho aperto una scuola d’inglese e ho iniziato una nuova vita a Milano. Qui racconto il mio lavoro, quello che ho attraversato e il percorso che mi ha portata fin qui.",
-    ru: "Я выросла в Сокирянах, открыла школу английского и начала новую жизнь в Милане. Здесь рассказываю о своей работе, о том, через что прошла и как пришла к тому, чем занимаюсь сегодня."
+    uk: "Я народилася в Сокирянах. Від перших уроків на кухні до життя й роботи в Мілані, тут моя історія: рішення, втрати, зміни та шлях до себе.",
+    en: "I was born in Sokyriany. From teaching at my kitchen table to building a life and work in Milan, this is my story of choices, loss, change and finding my way back to myself.",
+    it: "Sono nata a Sokyriany. Dalle prime lezioni al tavolo della cucina alla vita e al lavoro a Milano, questa è la mia storia: scelte, perdite, cambiamenti e il percorso per ritrovare me stessa.",
+    ru: "Я родилась в Сокирянах. От первых уроков за кухонным столом до жизни и работы в Милане: моя история о решениях, потерях, переменах и пути к себе."
   };
   const lead = document.createElement("p");
   lead.className = "story-description";
   lead.textContent = storyIntro[lang];
   main.querySelector("[data-story-section]").after(lead);
+  const notesIntro = {
+    uk: "Я не називаю себе письменницею. Просто завжди любила писати, нотувати, спостерігати й аналізувати. Тут ділюся думками про життя, людей, психологію, гроші, технології та зміни з тими, кому цікаво шукати себе. Можливо, ти теж досі не знаєш, ким хочеш бути, коли виростеш.",
+    en: "I don’t think of myself as a writer. I’ve simply always loved writing things down, noticing details and thinking them through. Here I share reflections on life, people, psychology, money, technology and change with anyone who is still figuring themselves out. Maybe you still wonder what you want to be when you grow up, too.",
+    it: "Non mi considero una scrittrice. Ho sempre amato mettere le cose per iscritto, osservare e cercare di capirle. Qui condivido pensieri sulla vita, sulle persone, sulla psicologia, sui soldi, sulla tecnologia e sul cambiamento con chi è ancora alla ricerca di sé. Magari anche tu non sai ancora cosa vuoi fare da grande.",
+    ru: "Я не считаю себя писательницей. Просто всегда любила записывать, наблюдать и анализировать. Здесь я делюсь мыслями о жизни, людях, психологии, деньгах, технологиях и переменах с теми, кто тоже ищет себя. Может быть, ты и сейчас не знаешь, кем хочешь стать, когда вырастешь."
+  };
+  const notes = main.querySelector("[data-notes-intro]");
+  if (notes) notes.textContent = notesIntro[lang];
   [...main.querySelectorAll("article a")].forEach((link) => {
     const articleIndex = slugs.indexOf(link.getAttribute("href").replace(".html", ""));
     if (articleIndex < 0) return;
@@ -183,24 +238,19 @@ if (index < 0) {
     }
   }
 }
-if (index >= 0 && lang !== "uk") {
-  const tag = document.createElement("p");
-  tag.className = "essay-tag";
-  tag.textContent = "#писанина";
-
-}
 const support = document.createElement("footer");
 support.className = "essay-support";
 const supportCopy = {
-  uk: ["Якщо тобі близькі мої тексти, можеш підтримати мою роботу разовими чайовими.", "Залишити чайові ↗"],
-  en: ["If my writing resonates with you, you can support it with a one-time tip.", "Leave a tip ↗"],
-  it: ["Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia una tantum.", "Lascia una mancia ↗"],
-  ru: ["Если тебе близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.", "Оставить чаевые ↗"]
+  uk: ["Якщо тобі близькі мої тексти, можеш підтримати мою роботу разовими чайовими.", "Залишити чайові"],
+  en: ["If my writing resonates with you, you can support it with a one-time tip.", "Leave a tip"],
+  it: ["Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia una tantum.", "Lascia una mancia"],
+  ru: ["Если тебе близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.", "Оставить чаевые"]
 };
 const supportText = document.createElement("p");
 const supportLink = document.createElement("a");
 [supportText.textContent, supportLink.textContent] = supportCopy[lang];
 supportLink.href = "https://ko-fi.com/marinaravvv";
+supportLink.className = "tip-link";
 support.append(supportText, supportLink);
 main.after(support);
 document.title = heading.textContent + " · Marina Rav";
@@ -286,7 +336,7 @@ if (index >= 0) {
     "hraty-v-dovhu": lang === "uk" ? [] : [[1, "essay-aside"], [2, "essay-quote"], [3, "essay-strong"]],
     "sim-dniv": [[3, "essay-strong"], [6, "essay-quote"]],
     "moya-istoriia": [[1, "essay-strong"], [3, "essay-body"], [4, "essay-quote"]],
-    "bankrutstvo": [[2, "essay-strong"], [3, "essay-quote"]],
+    "bankrutstvo": [[3, "essay-strong"], [6, "essay-quote"]],
     "tsina-moho-chasu": [[4, "essay-quote"]],
     "shcho-iak-vona-vtomylasia": [[2, "essay-strong"], [4, "essay-quote"]],
     "perestaty-movchaty": [[2, "essay-quote"], [4, "essay-strong"]],

@@ -19,6 +19,8 @@ header {
   border-bottom: 1px solid var(--ink);
 }
 header > * { max-width: 1080px; margin-inline: auto; }
+.journal-kicker { margin-top: clamp(24px, 5vw, 60px); font: 500 12px/1.4 Manrope, Arial, sans-serif; letter-spacing: .16em; }
+.journal-kicker + h1 { margin-top: 12px; font-size: clamp(30px, 5.5vw, 68px); letter-spacing: -.025em; }
 .essay-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; font-size: 14px; }
 .essay-nav div { display: flex; gap: 14px; }
 .essay-nav [aria-current=page] { font-weight: bold; text-decoration-thickness: 2px; }
@@ -44,6 +46,7 @@ main > p.essay-aside { font-style: italic; }
 .essay-index h2 { margin: 0; font: 800 clamp(23px, 3.5vw, 37px)/1.15 Montserrat, Manrope, sans-serif; letter-spacing: -.03em; }
 .story-index { border-left: 3px solid var(--blue); padding-inline-start: clamp(12px, 3vw, 36px); }
 .story-description { max-width: 52rem; margin-block: .8rem 1.25rem; }
+.notes-description { max-width: 58rem; margin: 1rem 0 1.5rem; font-size: clamp(16px, 1.8vw, 19px); }
 .essay-index article { border-bottom: 1px solid var(--line); padding: 18px 0; }
 .essay-index article small { display: block; margin-bottom: 5px; font: 500 13px/1.4 Manrope, Arial, sans-serif; }
 .essay-index article a {
@@ -73,6 +76,15 @@ main > p.essay-aside { font-style: italic; }
 }
 .essay-support p { margin: 0; }
 .essay-support a { font-weight: bold; }
+.essay-support a { position: relative; display: inline-flex; align-items: center; gap: .45em; padding: .45em .75em; border: 1px solid currentColor; text-decoration: none; transition: color .25s ease, background-color .25s ease, transform .25s ease; }
+.essay-support a::after { content: "↗"; display: inline-block; transition: transform .3s ease; }
+.essay-support a:hover, .essay-support a:focus-visible { color: var(--paper); background: var(--ink); transform: translateY(-2px); }
+.essay-support a:hover::after, .essay-support a:focus-visible::after { transform: translate(3px, -3px); }
+@media (prefers-reduced-motion: no-preference) {
+  .essay-support a { animation: tip-in 700ms both; }
+  @keyframes tip-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+}
+@media (prefers-reduced-motion: reduce) { .essay-support a, .essay-support a::after { animation: none; transition: none; } }
 label { display: block; margin: 16px 0; }
 input, textarea { display: block; width: 100%; padding: 12px; font: inherit; }
 button { background: var(--ink); color: white; padding: 12px; border: 0; font: inherit; margin: 4px; }
