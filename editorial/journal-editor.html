@@ -1,52 +1,42 @@
 <!doctype html>
 <html lang="uk">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width">
-<link rel="stylesheet" href="journal.css">
-<title>Редактор · Журнал</title>
-<header><a href="journal.html">← Журнал</a><h1>Нова стаття</h1></header>
-<main>
-<form>
-<label>Заголовок<input name="headline" required></label>
-<label>Текст<textarea name="body" rows="14" required></textarea></label>
-<button type="submit">Зберегти в цьому браузері</button>
-<button type="button" id="download">Завантажити текст</button>
-<p role="status"></p>
-</form>
-</main>
-<script>
-const form = document.querySelector("form");
-const headline = form.elements.headline;
-const body = form.elements.body;
-const status = document.querySelector("[role=status]");
-const key = "marina-pysanyna-draft";
-try {
-  const draft = JSON.parse(localStorage.getItem(key));
-  if (draft) {
-    headline.value = draft.headline;
-    body.value = draft.body;
-  }
-} catch {
-  status.textContent = "Локальне сховище недоступне. Можна завантажити текст.";
-}
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  try {
-    localStorage.setItem(key, JSON.stringify({ headline: headline.value, body: body.value }));
-    status.textContent = "Чернетку збережено в цьому браузері.";
-  } catch {
-    status.textContent = "Не вдалося зберегти. Завантаж текст, щоб зберегти копію.";
-  }
-});
-document.querySelector("#download").addEventListener("click", () => {
-  if (!form.reportValidity()) return;
-  const text = headline.value + "\n\n" + body.value;
-  const url = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = "pysanyna.txt";
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-});
-</script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Редактор · Щоденник</title>
+  <link rel="stylesheet" href="journal.css?v=4">
+  <link rel="stylesheet" href="journal-editor.css">
+  <script defer src="journal-editor.js"></script>
+</head>
+<body>
+  <header><a href="journal.html">← Щоденник</a><h1>Редактор щоденника</h1></header>
+  <main class="editor-workspace">
+    <p>Тут можна редагувати копії статей і писати нові. Чернетки зберігаються в цьому браузері. Збереження чернетки не змінює публічну сторінку.</p>
+    <div class="editor-actions">
+      <label>Мої чернетки<select id="drafts"><option value="">Нова стаття</option></select></label>
+      <button id="new-draft" type="button">Почати нову</button>
+    </div>
+    <div class="editor-actions">
+      <label>Опублікована стаття<select id="published" disabled><option value="">Обери статтю</option></select></label>
+      <button id="load-article" disabled type="button">Відкрити копію</button>
+    </div>
+    <form id="editor">
+      <label>Мова<select id="language"><option value="uk">Українська</option><option value="en">English</option><option value="it">Italiano</option><option value="ru">Русский</option></select></label>
+      <label>Заголовок<input name="headline" required></label>
+      <label>Текст<textarea name="body" rows="14" required aria-describedby="paragraph-help"></textarea></label>
+      <p id="paragraph-help">Відділяй абзаци порожнім рядком.</p>
+      <div class="editor-actions">
+        <button type="submit">Зберегти чернетку</button>
+        <button type="button" id="download">Завантажити всі чернетки</button>
+      </div>
+      <label>Відновити чернетки з JSON<input id="restore" type="file" accept=".json,application/json"></label>
+      <p role="status" id="editor-status"></p>
+    </form>
+    <section class="editor-preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">Попередній перегляд</h2>
+      <div id="preview"></div>
+    </section>
+  </main>
+</body>
 </html>

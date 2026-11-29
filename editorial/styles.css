@@ -166,6 +166,10 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   margin: 42px 0 70px;
 }
 .journal-lead-photo { width: 100%; display: block; }
+.diary-home-title { margin: 0; color: var(--chocolate); font: 800 clamp(38px, 6vw, 76px)/1.05 var(--display); letter-spacing: -.075em; }
+.diary-home { align-items: center; }
+.diary-home .journal-lead-photo { aspect-ratio: 5 / 4; object-fit: cover; object-position: center 32%; }
+.diary-home-copy p { max-width: 40ch; margin: 0 0 1.5rem; font-size: clamp(16px, 2vw, 22px); line-height: 1.65; }
 .journal-spread .journal-grid { display: block; margin: 0; }
 .journal-spread .journal-card {
   min-height: 0;
@@ -244,9 +248,13 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .rav-about .intro-grid {display:block;margin:0;}
 .rav-about .intro-copy {margin-top:24px;}
 @media(max-width:720px) {
-  .rav-cover {grid-template-columns:1fr;background:#fffaf4;}
-  .rav-cover h1 {top:16px;left:16px;transform:none;writing-mode:horizontal-tb;}
-  .rav-cover-photo {height:auto;aspect-ratio:1.12;object-position:32% center;margin-top:40px;}
+  .site-header {display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:8px;padding-inline:clamp(12px,4vw,22px);}
+  .site-header .wordmark {font-size:clamp(11px,3.4vw,13px);letter-spacing:.055em;}
+  .site-header .header-actions {margin:0;gap:0;}
+  .site-header .menu-toggle {display:flex;align-items:center;justify-content:center;inline-size:44px;block-size:44px;padding:0;}
+  .rav-cover {grid-template-columns:minmax(0,1fr);min-height:0;background:#fffaf4;}
+  .rav-cover h1 {width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;transform:none;}
+  .rav-cover-photo {height:auto;aspect-ratio:1.03;object-position:32% 25%;margin:0;}
   .rav-cover-copy {padding:24px;background:#a9c5e2;}
   .rav-cover-links {margin-top:20px;}
   .rav-about {grid-template-columns:1fr;}
@@ -357,4 +365,6 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   .life-feature, .rav-footer-grid { grid-template-columns: 1fr; }
   .life-feature-photo img { height: min(105vw, 440px); }
   .rav-footer-name { font-size: clamp(40px, 12vw, 76px); }
+  .rav-footer-links a { border-bottom: 0; padding-block: 9px; }
+  .rav-footer-bottom { margin-top: 18px; }
 }
