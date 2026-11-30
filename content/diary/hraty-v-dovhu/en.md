@@ -28,6 +28,8 @@ That’s why I want to study psychology, human and artificial intelligence, econ
 
 ! And perhaps the most interesting long-term project I could work on is myself.
 
+Sometimes I imagine that one day a personal AI agent will work alongside me, knowing my habits better than I do. It will certainly notice that I’ve put off the gym again. The only question is whether I’ll listen. Technology can give feedback, but the decision to get out of bed will still be a human one.
+
 > I wonder which version of myself I’ll meet in ten years?
 
 ~ As long as, by then, that version of me has learned to go to the gym regularly.

@@ -16,6 +16,8 @@ Ogni piccolo progetto mi mostrava la stessa cosa: posso creare qualcosa con le r
 
 Non sapevo come sarebbe andata. Sapevo solo che volevo provarci. La psicologia delle decisioni dice che sopravvalutiamo sistematicamente il nostro controllo sul futuro, e forse senza questo errore quasi nessuno comincerebbe mai qualcosa. Il mio ottimismo era al tempo stesso carburante e punto cieco.
 
+Oggi chi ha una cucina e un portatile ha a disposizione più di quanto avessi io allora: l’AI può tradurre una lezione, costruire un sito, fare i conti del budget. La barriera d’ingresso si abbassa, ed è bellissimo. Ma strategicamente significa anche un’altra cosa: quando chiunque può cominciare, non decide la partenza, ma chi mantiene la qualità più a lungo senza perdersi per strada. Se cominciassi adesso, forse avrei meno paura e farei più conti.
+
 > Quella decisione ha dato al mio sogno una forma concreta. E ha dato inizio a un rapporto difficile con i debiti, che dovevo ancora capire.
 
 + Parti dalla versione minima: anche una cucina e un vecchio portatile sono infrastruttura, se ti permettono di verificare un’ipotesi

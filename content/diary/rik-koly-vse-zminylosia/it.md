@@ -28,6 +28,8 @@ Aspettavo l’anestesia e pensavo a mia figlia. Avevo ventinove anni. Volevo anc
 
 Ho pagato tutto da sola. Nessuno mi ha aiutata economicamente. Del sostegno morale non parlo nemmeno. La medicina conta analisi e interventi, ma esiste anche un’altra contabilità: le ore in cui stai davanti ai tuoi studenti con la nausea, e i soldi che spendi per cure che non hai mai scelto.
 
+Penso spesso a come sarebbe questa storia tra qualche anno. Forse un assistente medico basato sull’AI mi avrebbe spiegato tutto nella mia lingua, con calma, senza l’orrore notturno di un motore di ricerca. La tecnologia non avrebbe cancellato il dolore. Ma avrebbe potuto toglierne almeno uno strato: la solitudine di non capire.
+
 > Quando mi sono svegliata e ho sentito che erano riusciti a salvare l’utero, sono scoppiata a piangere. Una piccola vittoria. Ma vera.
 
 + Senza una lingua comune, nemmeno la cura degli altri riesce a raggiungerti

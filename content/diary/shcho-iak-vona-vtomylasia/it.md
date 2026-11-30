@@ -22,6 +22,8 @@ Per me può essere un tono brusco che dimenticherò dopo un’ora. Un’altra pe
 
 > Mentre bevevo il tè, ho pensato che forse la prossima volta potrei semplicemente vedere che anche chi mi sta accanto è una persona stanca.
 
+È curioso che pretendiamo dagli assistenti AI una cortesia impeccabile anche quando noi siamo bruschi con loro. Un modello non si stanca e non si offende, per questo è comodo sfogarsi su di lui. Forse è questo il miglior test di maturità: come tratti chi non può risponderti allo stesso modo.
+
 Oggi mi è facile pensarla così. Domani forse mi irriterò di nuovo in fila per una sciocchezza. Non credo nelle illuminazioni una volta per tutte. Ma voglio ricordarmi di quella panchina, del tè caldo e del momento in cui ho smesso di dimostrare a me stessa che quella donna aveva torto e ho cominciato a pensare a quante cose non so di lei.
 
 + Giudichiamo gli altri da un singolo fotogramma e noi stessi dall’intero film

@@ -16,6 +16,8 @@ I especially valued people with whom I could be silent and still feel understood
 
 I’m still looking for my home in a big world where people keep changing, rushing somewhere and starting over. Home, for me, is the possibility to relax, exhale and be myself. Not a point on a map, but a state of the nervous system in which it finally stops scanning the room for threats.
 
+I think the people of the future will ask less “where are you from?” and more “where do you feel good right now?” Work is going remote, AI translates languages, and many people already have not one country but two or three. In a world like that, home is less a place than a protocol: a set of conditions under which you can breathe out. I’m still configuring mine.
+
 > I don’t know where I’ll live next. I know what feeling I’m looking for.
 
 + Distinguish what is in your power from what isn’t, and invest energy only in the first

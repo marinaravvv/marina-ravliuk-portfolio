@@ -14,6 +14,8 @@ It felt awkward to admit this next to conversations about sincerity. As if wanti
 
 Truly listening takes a lot of energy. You don’t just receive the words. You are constantly building a model of the other person: what they mean, what they leave unsaid, where it hurts. Simone Weil wrote that attention is the rarest and purest form of generosity. Now I understand why it is so rare: you can’t give it without spending yourself. The camera helped me see how much people hide behind a cheerful answer. And how long I had been doing the same thing.
 
+Now that AI can transcribe, edit and even ask questions, I wonder what will be left to people in conversations. I think it will be the pauses. A machine fills silence quickly, because it is optimised to answer. A person knows how to wait. Perhaps in the future, knowing when to stay quiet will become a rare professional skill.
+
 > Some of the guests stayed in my life precisely because of what we never said on air.
 
 + A pause in a conversation isn’t emptiness. It’s data being processed

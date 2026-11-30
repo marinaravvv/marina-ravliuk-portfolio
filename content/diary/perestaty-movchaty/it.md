@@ -24,6 +24,8 @@ Kierkegaard scriveva che la vita si può capire solo all’indietro, ma va vissu
 
 Per questo scrivo questa storia prima di tutto per me. Ho bisogno di vedere cause e conseguenze, non solo singoli episodi. Adesso mi incuriosisce tornare da quella bambina e vedere cosa sapeva già fare: osservare, ascoltare e notare ciò di cui tutti tacevano.
 
+A volte penso che tra vent’anni le ragazze dei piccoli paesi impareranno dagli algoritmi come io ho imparato dagli adulti: cosa viene approvato e cosa no. Anche il feed dei social premia chi è comodo, solo che lo fa milioni di volte al giorno. Non so se riusciremo a riscrivere regole così più in fretta di quanto loro si scrivano dentro di noi. Ma so che il primo passo è lo stesso: notare la regola che nessuno ha detto ad alta voce.
+
 E la lascio qui per chi conosce la sensazione che la propria vita stia passando mentre cerchi di accontentare tutti. Forse ci ritroverai qualcosa di tuo.
 
 + Le regole più forti non si trasmettono con le parole, ma con ciò per cui vieni lodata

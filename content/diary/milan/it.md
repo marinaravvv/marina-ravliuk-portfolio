@@ -16,6 +16,8 @@ Apprezzavo soprattutto le persone accanto a cui potevo stare in silenzio e senti
 
 Cerco ancora la mia casa in un mondo grande, dove le persone cambiano di continuo, corrono da qualche parte e ricominciano da capo. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
 
+Credo che le persone del futuro chiederanno meno «di dove sei?» e più «dove stai bene adesso?». Il lavoro diventa da remoto, l’AI traduce le lingue, e molte persone hanno già non uno ma due o tre paesi. In un mondo così, casa non è tanto un luogo quanto un protocollo: un insieme di condizioni in cui puoi tirare il fiato. Il mio lo sto ancora configurando.
+
 > Non so dove vivrò in futuro. So quale sensazione sto cercando.
 
 + Distingui ciò che dipende da te da ciò che non dipende da te, e investi energia solo nel primo

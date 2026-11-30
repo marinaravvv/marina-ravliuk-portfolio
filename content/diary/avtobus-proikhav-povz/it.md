@@ -14,6 +14,8 @@ Non succede niente di speciale. Sono semplicemente qui. Forse è lo stato più r
 
 Ma quando penso alla sensazione di casa in Italia, mi viene in mente una giornata in cui non succede niente di speciale. Esco a prendere un caffè, riconosco la strada e so già dove ripararmi se comincia a piovere. La casa è fatta di piccole conoscenze come queste. Da turista non le ottieni. Si accumulano solo con la ripetizione.
 
+Un’altra osservazione: l’autobus italiano non si lascia ottimizzare da nessun algoritmo. Puoi avere l’orario perfetto sul telefono, e lui ti passerà comunque davanti. Forse è proprio qui che l’Italia mi insegna ciò che nessuna tecnologia può insegnare: accettare un sistema che non puoi controllare e amarlo lo stesso.
+
 > E se l’autobus mi passa di nuovo davanti, posso comunque arrabbiarmi ed essere felice di vivere proprio qui.
 
 + Confrontiamo la nostra vita normale con il meglio della vita degli altri

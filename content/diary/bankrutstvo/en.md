@@ -16,6 +16,8 @@ I remember morning coffee that had no taste and thoughts that kept going round i
 
 It took me time to understand that being needed by others all the time doesn’t mean I’m doing well. It’s easy to confuse being needed with being valued. But being needed measures how much you give, not how much you have left.
 
+To be honest, I’m still not sure I’ve learned to stop in time. My calendar sometimes looks like a server with no load limit. But now I at least monitor the metrics: sleep, the taste of coffee, wanting to see people. Maybe one day trackers will tell us “stop” on their own. Although I suspect we’ll learn to ignore those notifications too.
+
 > After my treatment I slowly came back to life and learned to notice what I wanted from an ordinary day. One of the answers turned out to be peace. That is what I set out to find next.
 
 + A survival mechanism doesn’t know the crisis is over. You have to switch it off by hand

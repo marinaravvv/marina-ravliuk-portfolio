@@ -16,6 +16,8 @@ The most dangerous part of that state isn’t the numbers. It’s what happens t
 
 > One day I realised I was no longer in control. My debts were running my life.
 
+If I ran that situation as a simulation with different parameters, the scenario without those first loans would have been slower but more resilient. The scenario with them gave me speed I paid for over years. Fintech apps now hand out a loan in a minute, and the future seems set to shorten that path even further. Technology that removes friction also removes the pause for thought. And sometimes that pause would have been the best financial advice.
+
 Sometimes I think about how much peace I could have had if I hadn’t been constantly covering loans. But I don’t look down on that version of myself. I remember well how she carried everything without a backup plan. She wanted a better life and tried to make it possible with what she had. Her mistake wasn’t the dream. It was building the dream on a foundation that had to be poured again every single month.
 
 + A temporary fix without an end date becomes permanent

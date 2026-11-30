@@ -14,6 +14,8 @@ Eppure le ore le contavo ancora io. È un dettaglio che dice molto. Nella proget
 
 Si è rivelato più difficile di qualsiasi bel report. Dovevo lasciare loro spazio per le proprie decisioni e accettare che avrebbero fatto alcune cose in modo diverso. Diverso non vuol dire peggiore. Nel Tao Te Ching si dice che il miglior capo è quello di cui le persone sanno appena che esiste, e quando il lavoro è fatto dicono: «L’abbiamo fatto da soli». Allora ero molto lontana da tutto questo. Mi chiedevo che tipo di leader sarei stata quando qualcosa non fosse andato secondo i piani, e la risposta dipendeva proprio dalla mia capacità di lasciar andare.
 
+Oggi costruisco agenti AI, e in questo lavoro riconosco di continuo lo stesso problema: a quale nodo del sistema si può affidare una decisione, e dove serve una persona. Con gli agenti la logica è la stessa che con un team. Se tutto dipende da un solo punto, il sistema è fragile. Solo che ora me lo chiedo non solo per le persone, ma anche per le macchine.
+
 > È allora che ho capito che l’esperienza di guidare un’attività puoi portarla con te, anche se un giorno l’attività smetterà di essere tua.
 
 + Un sistema che si regge su una sola persona ha un unico punto di rottura

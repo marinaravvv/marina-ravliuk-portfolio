@@ -28,6 +28,8 @@ I waited for the anaesthesia and thought about my daughter. I was twenty-nine. I
 
 I paid for everything myself. No one helped me financially. I won’t even talk about emotional support. Medicine counts tests and operations, but there is another kind of accounting too: the hours you stand in front of your students feeling sick, and the money you pay for treatment you never chose.
 
+I often think about how this story would look a few years from now. Perhaps a medical AI assistant would have explained everything to me in my own language, calmly, without the night-time horror of a search engine. Technology wouldn’t have cancelled the pain. But it could have removed at least one layer of it: the loneliness of not understanding.
+
 > When I woke up and heard that they had managed to save my uterus, I burst into tears. A small victory. But a real one.
 
 + Without a shared language, even other people’s care can’t reach you

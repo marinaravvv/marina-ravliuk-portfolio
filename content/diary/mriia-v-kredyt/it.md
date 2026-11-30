@@ -16,6 +16,8 @@ La parte più pericolosa di quello stato non sono i numeri. È quello che succed
 
 > Un giorno ho capito che non ero più io a decidere. Erano i debiti a guidare la mia vita.
 
+Se facessi girare quella situazione come una simulazione con parametri diversi, lo scenario senza i primi prestiti sarebbe stato più lento ma più solido. Quello con i prestiti mi ha dato una velocità che ho pagato per anni. Oggi le app fintech concedono un prestito in un minuto, e il futuro sembra destinato ad accorciare ancora di più questa strada. Una tecnologia che elimina l’attrito elimina anche la pausa per riflettere. E a volte proprio quella pausa sarebbe stata la migliore consulenza finanziaria.
+
 A volte penso a quanta tranquillità avrei potuto avere, se non avessi dovuto coprire continuamente un prestito con l’altro. Ma non guardo dall’alto in basso quella me. Ricordo bene come portava avanti tutto senza un piano B. Voleva una vita migliore e cercava di renderla possibile con quello che aveva. Il suo errore non era il sogno. Era costruirlo su fondamenta da rifare ogni singolo mese.
 
 + Una soluzione temporanea senza data di fine diventa permanente

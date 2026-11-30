@@ -20,6 +20,8 @@ Per questo mi piace rivedere ogni tanto i miei desideri e chiedermi se voglio da
 
 > Puoi cambiare direzione non solo quando qualcosa non è andato, ma anche quando hai semplicemente smesso di volerlo.
 
+Mi chiedo come cambieranno i desideri delle persone quando gran parte della routine passerà alle macchine. Forse vorremo meno velocità e più profondità, meno cose e più tempo. O forse il contrario: nasceranno desideri che oggi non sappiamo nemmeno formulare. Non lo so. Ma mi piace essere tra chi osserva.
+
 Un altro sguardo. Altri desideri.
 
 + I desideri hanno una data di scadenza, ed è normale

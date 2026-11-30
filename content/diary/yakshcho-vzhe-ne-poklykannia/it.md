@@ -16,6 +16,8 @@ Raramente ci accorgiamo che stiamo mantenendo promesse fatte da un’altra versi
 
 A settembre 2025 ho venduto la mia attività nel settore dell’istruzione a Kyiv. Mi spaventava che, dopo tanti anni, una parte della risposta alla domanda «chi sei?» sarebbe semplicemente scomparsa. Un’identità che per tanto tempo si è retta su una professione non lascia andare senza opporre resistenza.
 
+L’AI cambia le professioni più in fretta di quanto le persone riescano a cambiare l’idea che hanno di sé. Per questo credo che la domanda «qual è la tua vocazione?» diventerà pian piano superata. Ne conterà di più un’altra: quali competenze puoi portare nella prossima versione di te. La vocazione smette di essere un punto e diventa una traiettoria.
+
 > Ma ho portato con me la capacità di partire in piccolo, riunire le persone e portare un’idea fino al primo lancio. Col tempo, tutto questo mi è servito in un lavoro completamente diverso.
 
 + Gli anni investiti sono esperienza, non un obbligo a continuare

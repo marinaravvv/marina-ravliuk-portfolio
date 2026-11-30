@@ -16,6 +16,8 @@ Every small project showed me the same thing: I can create something from the re
 
 I didn’t know how it would turn out. I only knew I wanted to try. Decision psychology says we systematically overestimate our control over the future, and without that error very few people would ever start anything. My optimism was both fuel and a blind spot.
 
+Today someone with a kitchen and a laptop has more at hand than I did back then: AI can translate a lesson, build a website, work out a budget. The barrier to entry is falling, and that’s wonderful. But strategically it also means something else: when anyone can start, what decides the outcome isn’t the start, but who keeps up the quality for longer without losing themselves along the way. If I were starting now, I would probably be less afraid and count more.
+
 > That decision gave my dream a concrete shape. And it began a complicated relationship with debt that I still had to understand.
 
 + Start with the smallest version: a kitchen and an old laptop are infrastructure too, if they let you test a hypothesis

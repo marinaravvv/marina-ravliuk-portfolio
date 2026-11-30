@@ -18,6 +18,8 @@ I counted the days until I could go back to Italy. And at the same time it was h
 
 These seven days reminded me why I want to keep learning and working more. I want to be able to choose where to live, in what conditions to work, and how to take care of myself and my child.
 
+Strategically, this trip reminded me of something simple: infrastructure determines how far a person can go. Light, heat and internet sound mundane until they are taken away. In a future where AI becomes an everyday tool, inequality will probably run right here: between those who have stable access to energy, connection and quiet, and those who don’t.
+
 > For me, money equals freedom of choice.
 
 + Comfort isn’t a luxury. It’s the condition that gives the brain resources for growth

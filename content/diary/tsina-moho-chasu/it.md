@@ -16,6 +16,8 @@ So da dove viene questa paura. Ho vissuto in una modalità in cui copri un prest
 
 Oggi, quando dico il mio prezzo, non penso a un singolo progetto, ma alle ore della mia vita. Il tempo non scala. Non puoi comprarne altro, riavviarlo o riportarlo a una versione precedente. Per questo il prezzo è diventato il mio modo di decidere dove vanno quelle ore. Non voglio più regalarle solo perché ho paura che qualcuno se ne vada.
 
+Quando una parte del lavoro la fa l’AI, la questione del prezzo diventa ancora più interessante. A volte i clienti pensano che, se lo strumento è veloce, anche il lavoro debba costare poco. Ma non si paga il numero di tasti premuti. Si paga la decisione su cosa premere esattamente, e la responsabilità del risultato. Credo che dovremo spiegare questa differenza ancora per molti anni.
+
 > A volte, dopo aver detto il prezzo, cala il silenzio. Una volta mi affrettavo a riempirlo. Ora lo lascio stare.
 
 + Uno sconto prima della richiesta incorpora la tua ansia nel prezzo

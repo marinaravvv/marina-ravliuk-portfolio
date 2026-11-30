@@ -24,6 +24,8 @@ Kierkegaard wrote that life can only be understood backwards, but it must be liv
 
 So I write this story first of all for myself. I need to see causes and consequences, not just separate episodes. Now I’m curious to go back to that girl and see what she already knew how to do: observe, listen and notice what everyone else stayed silent about.
 
+Sometimes I think that twenty years from now, girls from small towns will learn from algorithms the way I learned from adults: what gets approved and what doesn’t. A social media feed also rewards you for being convenient, it just does it millions of times a day. I don’t know whether we’ll manage to rewrite rules like these faster than they write themselves into us. But I do know the first step is the same: notice the rule nobody said out loud.
+
 And I leave this story here for anyone who knows the feeling that your own life is passing you by while you try to please everyone. Maybe you’ll recognise something of yourself in it.
 
 + The strongest rules are passed on not through words, but through what you get praised for

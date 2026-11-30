@@ -14,6 +14,8 @@ Mi metteva a disagio ammetterlo accanto a conversazioni sulla sincerità. Come s
 
 Ascoltare davvero richiede moltissima energia. Non ricevi solo le parole. Costruisci di continuo un modello dell’altra persona: cosa intende, cosa non dice, dove le fa male. Simone Weil scriveva che l’attenzione è la forma più rara e più pura di generosità. Ora capisco perché è così rara: non puoi darla senza spendere te stessa. La telecamera mi ha aiutata a vedere quanto le persone nascondono dietro una risposta allegra. E per quanto tempo avevo fatto lo stesso anch’io.
 
+Ora che l’AI sa trascrivere, montare e persino fare domande, mi chiedo cosa resterà alle persone nelle conversazioni. Credo proprio le pause. Una macchina riempie il silenzio in fretta, perché è ottimizzata per rispondere. Una persona sa aspettare. Forse in futuro saper tacere al momento giusto diventerà una competenza professionale rara.
+
 > Alcuni ospiti sono rimasti nella mia vita proprio grazie a ciò che in onda non ci siamo mai detti.
 
 + Una pausa nella conversazione non è vuoto. È elaborazione dei dati

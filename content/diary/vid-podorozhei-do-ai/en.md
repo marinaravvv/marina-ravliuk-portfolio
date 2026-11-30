@@ -18,6 +18,8 @@ A product launch rarely confirms your original idea completely. More often it sh
 
 Today I work with AI, agents and automation. I’m still drawn to the same question everything began with: what can I build from what’s at hand in order to live and work differently? Only the materials have changed. Once they were people, venues and timetables. Now they also include models, data and tools that can take over part of the work a person used to do.
 
+I have no illusions that AI will solve everything. The most interesting problems I see always lie on the edge: where technology meets a person who is tired, afraid or doesn’t know where to start. The future I want to build isn’t about machines instead of people. It’s about people finally having time for what is human.
+
 > This diary gives me a place to think about it out loud. I observe people, technology and how my own desires change. A kind of engineering of my own life. Not only of technological systems, but of myself.
 
 + A first launch answers “is this possible?”, not “is this right?”

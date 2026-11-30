@@ -16,6 +16,8 @@ Ricordo il caffè del mattino senza sapore e i pensieri che continuavano a girar
 
 Mi ci è voluto tempo per capire che essere sempre necessaria agli altri non significa stare bene. È facile confondere l’essere necessari con l’avere valore. Ma l’essere necessari misura quanto dai, non quanto ti rimane.
 
+A essere sincera, non sono ancora sicura di aver imparato a fermarmi in tempo. La mia agenda a volte sembra un server senza limiti di carico. Ma ora almeno monitoro le metriche: il sonno, il sapore del caffè, la voglia di vedere le persone. Forse un giorno i tracker ci diranno «basta» da soli. Anche se sospetto che impareremo a ignorare anche quelle notifiche.
+
 > Dopo le cure sono tornata poco a poco alla vita e ho imparato a notare cosa volevo da una giornata normale. Una delle risposte è stata la tranquillità. È proprio quella che sono partita a cercare.
 
 + Un meccanismo di sopravvivenza non sa che la crisi è finita. Va spento a mano

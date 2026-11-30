@@ -18,6 +18,8 @@ Contavo i giorni che mi separavano dal ritorno in Italia. E allo stesso tempo mi
 
 Questi sette giorni mi hanno ricordato perché voglio studiare e lavorare di più. Voglio poter scegliere dove vivere, in quali condizioni lavorare e come prendermi cura di me e di mia figlia.
 
+Dal punto di vista strategico, questo viaggio mi ha ricordato una cosa semplice: l’infrastruttura decide fin dove può arrivare una persona. Luce, calore e internet sembrano banali finché non te li tolgono. In un futuro in cui l’AI diventerà uno strumento quotidiano, la disuguaglianza passerà probabilmente proprio da qui: tra chi ha accesso stabile a energia, connessione e silenzio, e chi no.
+
 > Per me il denaro è uguale alla libertà di scelta.
 
 + Il comfort non è un lusso. È la condizione che dà al cervello le risorse per crescere

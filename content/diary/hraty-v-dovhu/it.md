@@ -28,6 +28,8 @@ Per questo voglio studiare psicologia, intelligenza umana e artificiale, economi
 
 ! E forse il progetto a lungo termine più interessante su cui posso lavorare sono io.
 
+A volte immagino che un giorno accanto a me lavorerà un agente AI personale che conosce le mie abitudini meglio di me. Noterà di sicuro che ho rimandato di nuovo la palestra. L’unica domanda è se lo ascolterò. La tecnologia può dare un feedback, ma la decisione di alzarsi dal letto resterà comunque umana.
+
 > Chissà quale versione di me incontrerò tra dieci anni?
 
 ~ L’importante è che, per allora, quella versione di me abbia imparato ad andare in palestra con regolarità.

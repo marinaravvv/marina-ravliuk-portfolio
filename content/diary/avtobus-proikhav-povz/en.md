@@ -14,6 +14,8 @@ Nothing special happens. I’m just here. Perhaps that is the rarest state for s
 
 But when I think about feeling at home in Italy, I remember a day when nothing special happens. I go out for coffee, I recognise the street, and I already know where to duck in if it starts to rain. Home is made of small pieces of knowledge like these. You can’t get them as a tourist. They only build up through repetition.
 
+One more observation: an Italian bus definitely can’t be optimised by algorithms. You can have the perfect timetable on your phone, and it will still drive straight past you. Perhaps this is where Italy teaches me something no technology can: to accept a system you can’t control, and love it anyway.
+
 > And if the bus drives past me again, I can still be annoyed and glad that this is exactly where I live.
 
 + We compare our ordinary lives with other people’s highlight reels

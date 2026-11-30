@@ -22,6 +22,8 @@ For me it might be one sharp tone I forget an hour later. Another person might c
 
 > As I drank my tea, it occurred to me that maybe next time I could simply see that the person next to me is also someone who is tired.
 
+It’s interesting that we expect flawless politeness from AI assistants even when we are sharp with them ourselves. A model doesn’t get tired or offended, so it’s an easy place to vent. Perhaps that’s the best test of maturity: how you treat someone who can’t answer you in kind.
+
 Today it’s easy for me to think this way. Tomorrow I may get irritated in a queue over something small again. I don’t believe in one-time enlightenment. But I want to remember that bench, the warm tea and the moment I stopped proving to myself that the woman was wrong and started thinking about how much I don’t know about her.
 
 + We judge others by a single frame and ourselves by the whole film
