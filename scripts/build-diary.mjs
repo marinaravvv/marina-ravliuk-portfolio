@@ -19,8 +19,8 @@ const ui = {
     intro: 'Своєрідна інженерія власного життя. Не лише технологічних систем, а й самої себе.',
     storyIntro: 'Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, відкриття і речі, яких я навчилася дорогою.',
     notesIntro: 'Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє.',
-    support: 'Якщо мої тексти вам близькі, ви можете підтримати їх разовими чайовими.', supportCta: 'Підтримати на Ko-fi',
-    contact: 'Написати мені', floatSupport: 'Підтримати авторку', pfKicker: 'Листівка', pfLine: 'З Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
+    support: 'Якщо мої тексти вам близькі, можете пригостити мене кавою.', supportCta: 'Пригостити кавою',
+    contact: 'Написати мені', floatSupport: 'Пригостити кавою', pfKicker: 'Листівка', pfLine: 'З Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
@@ -30,8 +30,8 @@ const ui = {
     intro: 'A kind of engineering of my own life. Not only of technological systems, but of myself.',
     storyIntro: 'I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and the things I’ve learned along the way.',
     notesIntro: 'This is where I write about trying to understand and design my own life: what shapes our decisions, how our desires change, why money can mean freedom of choice and how technology is changing the future.',
-    support: 'If my writing resonates with you, you can support it with a one-time tip.', supportCta: 'Support me on Ko-fi',
-    contact: 'Write to me', floatSupport: 'Support the author', pfKicker: 'A postcard', pfLine: 'From Milan, with love,', pfSign: 'Marina', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
+    support: 'If my writing resonates with you, you can buy me a coffee.', supportCta: 'Buy me a coffee',
+    contact: 'Write to me', floatSupport: 'Buy me a coffee', pfKicker: 'A postcard', pfLine: 'From Milan, with love,', pfSign: 'Marina', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
@@ -41,8 +41,8 @@ const ui = {
     intro: 'Una sorta di ingegneria della mia vita. Non solo dei sistemi tecnologici, ma anche di me stessa.',
     storyIntro: 'Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.',
     notesIntro: 'Qui scrivo di come cerco di capire e progettare la mia vita: che cosa guida le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia cambia il futuro.',
-    support: 'Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia.', supportCta: 'Sostienimi su Ko-fi',
-    contact: 'Scrivimi', floatSupport: 'Sostieni l’autrice', pfKicker: 'Una cartolina', pfLine: 'Da Milano, con amore,', pfSign: 'Marina', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
+    support: 'Se ti ritrovi in quello che scrivo, puoi offrirmi un caffè.', supportCta: 'Offrimi un caffè',
+    contact: 'Scrivimi', floatSupport: 'Offrimi un caffè', pfKicker: 'Una cartolina', pfLine: 'Da Milano, con amore,', pfSign: 'Marina', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
@@ -52,8 +52,8 @@ const ui = {
     intro: 'Своего рода инженерия собственной жизни. Не только технологических систем, но и самой себя.',
     storyIntro: 'Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути.',
     notesIntro: 'Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее.',
-    support: 'Если вам близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.', supportCta: 'Поддержать на Ko-fi',
-    contact: 'Написать мне', floatSupport: 'Поддержать автора', pfKicker: 'Открытка', pfLine: 'Из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
+    support: 'Если вам близко то, о чём я пишу, можете угостить меня кофе.', supportCta: 'Угостить кофе',
+    contact: 'Написать мне', floatSupport: 'Угостить кофе', pfKicker: 'Открытка', pfLine: 'Из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
@@ -122,8 +122,8 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/footer.css?v=4">
-<link rel="stylesheet" href="/diary.css?v=7">
+<link rel="stylesheet" href="/footer.css?v=6">
+<link rel="stylesheet" href="/diary.css?v=8">
 </head>
 <body>`;
 }
@@ -172,7 +172,7 @@ function footer(lang) {
 
 const supportBlock = (lang) => `<aside class="support">
   <p>${esc(ui[lang].support)}</p>
-  <a class="support-cta" href="https://ko-fi.com/marinaravvv" rel="noopener">${esc(ui[lang].supportCta)} <span aria-hidden="true">↗</span></a>
+  <a class="support-cta" href="https://ko-fi.com/marinaravvv" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.6 0 2.5M12 3.5c-.6.8.6 1.6 0 2.5"/></svg>${esc(ui[lang].supportCta)}</a>
 </aside>`;
 
 const index = JSON.parse(await readFile('content/diary/index.json', 'utf8'));

@@ -408,3 +408,28 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .filmstrip{--h:clamp(210px,21vw,300px)}
 .filmstrip img{height:var(--h)}
 .filmstrip img.wide{width:calc(var(--h) * 1.9)}
+
+/* Diary stage: black-and-white eyes behind, colour photos on top, text over everything */
+#journal.journal-section{padding-top:0}
+.diary-stage{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;min-height:clamp(560px,50vw,720px);margin:0 calc(-1 * var(--pad));padding:clamp(40px,6vw,80px) var(--pad) clamp(28px,4vw,48px);background:url('assets/images/gallery/eyes-wide-bw.webp') center 38%/cover no-repeat;overflow:hidden}
+.diary-stage::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(246 242 234 / 0%) 0%,rgb(246 242 234 / 10%) 38%,rgb(246 242 234 / 82%) 72%,#f6f2ea 100%),linear-gradient(90deg,rgb(246 242 234 / 55%) 0%,rgb(246 242 234 / 0%) 55%)}
+.stage-text{grid-column:1;grid-row:1;position:relative;z-index:2;max-width:620px}
+.stage-text .diary-home-title{margin:10px 0 14px}
+.stage-text .diary-home-intro{max-width:44ch;margin:0 0 18px;font-size:clamp(15px,1.5vw,18px);line-height:1.65;color:var(--chocolate)}
+.stage-text .diary-home-link{font-weight:600;color:var(--chocolate);text-underline-offset:.25em}
+.stage-photos{grid-column:2;grid-row:1;position:relative;z-index:1;display:flex;justify-content:flex-end;align-items:flex-end;gap:clamp(10px,1.4vw,18px);align-self:center}
+.stage-photos img{width:clamp(120px,12.5vw,190px);height:auto;aspect-ratio:4/5;object-fit:cover;border:6px solid #f6f2ea;box-shadow:0 22px 44px -22px rgb(48 34 25 / 55%);transition:transform .35s ease}
+.stage-photos img:nth-child(1){transform:translateY(26px) rotate(-3deg)}
+.stage-photos img:nth-child(2){transform:translateY(-18px) rotate(1.5deg)}
+.stage-photos img:nth-child(3){transform:translateY(12px) rotate(-1deg)}
+.stage-photos img:hover{transform:translateY(-8px) rotate(0)}
+@media(max-width:720px){
+  .diary-stage{grid-template-columns:1fr;min-height:0;padding-top:150px;background-size:220% auto;background-position:center top}
+  .stage-photos{grid-column:1;grid-row:1;justify-content:center;margin-bottom:26px;align-self:start}
+  .stage-photos img{width:28vw;border-width:4px}
+  .stage-text{grid-row:2}
+}
+@media(max-width:720px){
+  .diary-stage{background:linear-gradient(180deg,rgb(246 242 234 / 0%) 45%,#f6f2ea 100%) center top/100% 440px no-repeat,url('assets/images/gallery/eyes-wide-bw.webp') center top/auto 440px no-repeat;padding-top:120px}
+  .diary-stage::before{display:none}
+}
