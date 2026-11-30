@@ -1,0 +1,19 @@
+# Valigie per l’America, una vita a Milano
+
+^ Ho visto Milano per la prima volta nel 2022 e volevo tornarci da turista. Nell’estate del 2024 stavo già raccogliendo i documenti e mi preparavo a partire per gli Stati Uniti.
+
+Volevo svegliarmi senza chiedermi se oggi ci sarebbe stato un allarme aereo e come fare in tempo a sbrigare tutto entro sera. L’America, nella mia testa, non era tanto un paese quanto uno stato d’animo: una vita in cui puoi fare progetti oltre la settimana. I cambiamenti nelle politiche migratorie hanno fermato i miei piani. Io e mia figlia siamo rimaste a Milano.
+
+È curioso quante volte le decisioni più importanti della nostra vita non le prendiamo noi. Costruiamo un piano dettagliato, e poi una variabile esterna, su cui non abbiamo alcuna influenza, riscrive tutto il percorso. Gli stoici consigliavano di distinguere ciò che dipende da noi da ciò che non dipende da noi. La politica di un altro paese apparteneva di sicuro alla seconda categoria. La mia reazione, alla prima.
+
+## La solitudine comincia dalla grammatica
+
+In una città straniera la solitudine a volte comincia da una conversazione qualunque: sai cosa vuoi dire, ma non trovi ancora le parole. Il pensiero è già formato, ma manca l’interfaccia per esprimerlo. Una donna adulta all’improvviso suona come una bambina, e questo colpisce l’autostima più di quanto sembri da fuori.
+
+Apprezzavo soprattutto le persone accanto a cui potevo stare in silenzio e sentirmi comunque capita. Un silenzio che non c’è bisogno di riempire si è rivelato uno dei test più precisi di vicinanza. È da momenti così che ha cominciato a formarsi la mia sensazione di casa.
+
+! Per me casa è qualcosa di più grande di un indirizzo o di una residenza.
+
+Cerco ancora la mia casa in un mondo grande, dove le persone cambiano di continuo, corrono da qualche parte e ricominciano da capo. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
+
+> Non so dove vivrò in futuro. So quale sensazione sto cercando.

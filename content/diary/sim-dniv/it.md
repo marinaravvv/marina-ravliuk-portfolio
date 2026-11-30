@@ -1,15 +1,21 @@
-# Nove piani al buio. Perché per me conta il comfort?
+# Nove piani al buio. Perché ho bisogno di comfort?
 
-^ E niente, il passaporto blu è tornato in Italia
+^ Bene, il passaporto blu è tornato in Italia.
 
-Sette giorni in Ucraina, dalle mie parti, sono stati pesanti sia fisicamente che emotivamente. Un giorno ho fatto nove piani a piedi al buio. Nel tragitto mi sono tornate in mente tutte le preghiere
+Sette giorni in Ucraina, da dove vengo, sono stati difficili sia moralmente sia fisicamente. Un giorno sono salita al nono piano nel buio più totale. Mi sono ricordata tutte le preghiere che conoscevo prima di arrivare in cima.
 
-A Kyiv cercavo soluzioni per avere internet durante i blackout, compravo lampade per lavorare e studiare e mi ingegnavo per scaldare la stanza. In due anni in Italia mi sono abituata a sedermi a lavorare al caldo, con una connessione veloce. Questo viaggio mi ha ricordato quanto ci tengo.
+A Kyiv cercavo modi per restare connessa durante i blackout, compravo lampade per poter lavorare e studiare e pensavo a come scaldare la stanza. Metà della mia attenzione, ogni giorno, non andava al lavoro, ma a creare le condizioni perché il lavoro fosse possibile. È come far girare un programma su un computer in cui gran parte delle risorse è occupata dai processi in background. Il programma formalmente funziona, ma lentissimo.
 
-! Sono viziata e pretendo troppo? Sì Per me il comfort sono le condizioni che mi permettono di concentrarmi, imparare e lavorare come si deve.
+In due anni in Italia mi ero abituata a sedermi a lavorare al caldo e con una connessione veloce. Ciò che diventa normale smetti di notarlo. Dopo questo viaggio ho visto di nuovo quanto conta per me.
 
-Contavo i giorni per tornare in Italia, e comunque partire è stato difficile. Una parte della mia famiglia resta in Ucraina, e non posso portare con me tutte le persone a cui vorrei regalare un po’ di tranquillità.
+## Viziata o sincera?
 
-Quei sette giorni mi hanno ricordato perché voglio continuare a studiare e lavorare. Voglio poter scegliere dove vivere, in quali condizioni lavorare e come prendermi cura di me e di mia figlia.
+! Sono viziata, voglio troppo? Forse sì. Ma per me il comfort sono le condizioni in cui riesco a concentrarmi, imparare e lavorare come si deve.
 
-> Per me, soldi = libertà di scegliere.
+Spesso ci vergogniamo di desiderare il comfort, come se rendesse una persona più debole. Ma pensare richiede risorse. Un cervello che risolve continuamente problemi di sopravvivenza non ha capacità libera per i problemi di crescita. Non è una debolezza morale. È semplice aritmetica dell’attenzione.
+
+Contavo i giorni che mi separavano dal ritorno in Italia. E allo stesso tempo mi era difficile partire. Una parte della mia famiglia resta in Ucraina, e non posso portare con me tutte le persone a cui vorrei regalare un po’ più di tranquillità. Il sollievo e il senso di colpa possono vivere nello stesso corpo nello stesso momento, e nessuno dei due cancella l’altro.
+
+Questi sette giorni mi hanno ricordato perché voglio studiare e lavorare di più. Voglio poter scegliere dove vivere, in quali condizioni lavorare e come prendermi cura di me e di mia figlia.
+
+> Per me il denaro è uguale alla libertà di scelta.

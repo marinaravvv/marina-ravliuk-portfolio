@@ -282,6 +282,30 @@ Object.assign(translations.ru, {
 Object.assign(translations.uk, {personalJournal: "Читати щоденник ↗"});
 Object.assign(translations.en, {personalJournal: "Read the diary ↗"});
 Object.assign(translations.it, {personalJournal: "Leggi il diario ↗"});
+// Final copy layer: no fixed city in role lines, no long dashes, Milan only in the sign-off.
+Object.assign(translations.uk, {
+  eyebrow: "Незалежна розробниця AI-агентів та автоматизацій",
+  footerLine: "З Мілана з любов’ю. Ваша Марина",
+  aboutText: "Я Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
+  metaDescription: "Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи."
+});
+Object.assign(translations.en, {
+  eyebrow: "Independent AI Agents & Automation Developer",
+  footerLine: "From Milan, with love. Marina",
+  metaDescription: "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer working with teams internationally."
+});
+Object.assign(translations.it, {
+  eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni",
+  footerLine: "Da Milano, con amore. Marina",
+  metaDescription: "Marina Ravliuk, sviluppatrice indipendente. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali."
+});
+Object.assign(translations.ru, {
+  eyebrow: "Независимая разработчица AI-агентов и автоматизаций",
+  footerLine: "Из Милана с любовью. Ваша Марина",
+  aboutText: "Я Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
+  metaDescription: "Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю AI-агентов и цифровые системы, автоматизирую бизнес-процессы."
+});
+
 Object.assign(translations.ru, {personalJournal: "Читать дневник ↗"});
 
 Object.assign(translations.uk,{journalTitle:"Щоденник",journalPurpose:"",journalIntro:"Тут я розповідаю свою історію й пишу про життя та психологію. Зараз працюю над статтями про те, як працює AI.",personalJournal:"Читати статті ↗",aiTopicHeading:"Майбутні статті про AI"});

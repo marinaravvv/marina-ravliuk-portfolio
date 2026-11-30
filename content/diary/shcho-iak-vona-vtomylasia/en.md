@@ -1,13 +1,25 @@
 # What if she was just tired?
 
-^ I taught a few lessons, dropped my child off at an after-school activity and got into an argument at the checkout because I’d accidentally cut in front of a woman. It was the sort of day I could have forgotten by evening. Then I bought a bun and a hot tea, sat on a bench and realised I was still thinking about her.
+^ I had taught a few lessons, taken my child to her after-school clubs and argued with a woman at the checkout because I had accidentally stepped in front of her in the queue. An ordinary day I could have forgotten by evening.
 
-At first I wanted to work out why she’d got so angry over something so small. Maybe she was in a rush. Maybe she’d had a terrible day or simply hadn’t slept. All I knew was that we’d stood next to each other for a few minutes and both been irritated. And yet I knew how easy it was to decide what someone was like based on those few minutes.
+But then I bought myself a bun and a warm tea, sat down on a bench and suddenly realised I was still thinking about that woman. The conflict had lasted a minute, but it had been spinning in my head for half an hour. The brain loves to write the rest of stories in which we are right.
 
-! Then I recognised myself in her. I can be sharp with a cashier who takes too long or a driver who makes a wrong turn. In the moment it feels like they’re the problem. Honestly, sometimes I arrive already worn out and the person beside me just happens to be there when my patience runs out.
+## A mistake we all make
 
-Someone once told me people don’t get angry for no reason. That rings true to me. I’ve felt unspoken resentment, unfinished conversations and ordinary exhaustion build up until it all comes out somewhere that has nothing to do with any of it. To me it might be a sharp word I forget within an hour. Someone else might carry it all day.
+At first I wanted to understand why she had got so angry over something so small. Maybe she was in a hurry. Maybe she was having an awful day or simply hadn’t slept. I knew nothing about her, except that for a few minutes we stood side by side and were both irritated.
 
-> As I drank my tea, it occurred to me that next time I might just notice that the person beside me is tired too.
+What I did know well was how easy it is to draw conclusions about a person from the few minutes they spent near me. Psychology has a name for this: the fundamental attribution error. We explain other people’s behaviour by their character (“she’s rude”) and our own by circumstances (“I’m just tired”). We judge others by a single frame and ourselves by the whole film.
 
-It’s easy to think that today. Tomorrow I might get irritated in a queue over something tiny again. But I want to remember the bench, the hot tea and the moment I stopped trying to prove to myself that she was wrong and started thinking about how little I knew about her.
+! And then I recognised myself in her.
+
+I can be sharp too, with a cashier who scans the items slowly or a driver who takes the wrong turn. In those moments it seems to me the problem is them. To be honest, sometimes I arrive already carrying a tiredness I have had nowhere to put for a long time, and the other person simply happens to be there just as my patience runs out.
+
+## Tension looks for a way out
+
+I once heard a phrase that people don’t get angry for no reason. That idea is close to me, because I have often seen unspoken resentment, unresolved conversations and plain exhaustion build up inside me. Like in an electrical circuit: tension that has no proper outlet sooner or later finds the weakest point. And that point almost never has anything to do with the cause.
+
+For me it might be one sharp tone I forget an hour later. Another person might carry it around all day.
+
+> As I drank my tea, it occurred to me that maybe next time I could simply see that the person next to me is also someone who is tired.
+
+Today it’s easy for me to think this way. Tomorrow I may get irritated in a queue over something small again. I don’t believe in one-time enlightenment. But I want to remember that bench, the warm tea and the moment I stopped proving to myself that the woman was wrong and started thinking about how much I don’t know about her.

@@ -1,0 +1,19 @@
+# Il debito tecnico della mia vita
+
+^ All’inizio era una piccola somma per pochi giorni. Giusto per tappare un buco. Da un momento all’altro sarebbe arrivato un pagamento, una vendita, un cliente, e tutto si sarebbe sistemato.
+
+Ogni prestito arrivava con una breve storia a cui era facile credere. È temporaneo. Solo fino a fine mese. L’ultima volta. Il cervello adora storie così, perché ti permettono di non guardare il sistema nel suo insieme. Risolvi il problema di oggi e non ti accorgi che, insieme, stai creando quello di domani.
+
+Col tempo prendevo un prestito per coprirne un altro. Interessi, penali e scadenze hanno iniziato a decidere cosa potevo pianificare e quante forze mi restavano.
+
+## Come il debito riscrive l’architettura di una vita
+
+In ingegneria esiste il concetto di debito tecnico. Scegli la soluzione veloce invece di quella giusta, perché devi consegnare in tempo. Funziona, ma ogni modifica successiva costa di più, finché un giorno tutto il team non fa altro che mantenere vecchie toppe. Il debito finanziario si comporta allo stesso modo. Prima ti compra del tempo, poi comincia a riprenderselo, con gli interessi.
+
+! Volevo costruire qualcosa di mio. Prendevo in prestito per le telecamere, per un ufficio, per un’idea in cui credevo.
+
+La parte più pericolosa di quello stato non sono i numeri. È quello che succede al tuo orizzonte. Chi studia la scarsità descrive un effetto tunnel: quando una risorsa manca sempre, l’attenzione si restringe alla scadenza più vicina e tutto ciò che sta oltre sparisce dalla vista. Vivevo da una rata all’altra e pensavo fosse una fase temporanea. In realtà era già diventata il mio sistema operativo.
+
+> Un giorno ho capito che non ero più io a decidere. Erano i debiti a guidare la mia vita.
+
+A volte penso a quanta tranquillità avrei potuto avere, se non avessi dovuto coprire continuamente un prestito con l’altro. Ma non guardo dall’alto in basso quella me. Ricordo bene come portava avanti tutto senza un piano B. Voleva una vita migliore e cercava di renderla possibile con quello che aveva. Il suo errore non era il sogno. Era costruirlo su fondamenta da rifare ogni singolo mese.

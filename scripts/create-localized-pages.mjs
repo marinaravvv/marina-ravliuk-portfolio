@@ -12,7 +12,7 @@ if (matches.length !== 3) throw new Error('Expected metadata for UA, EN and IT i
 const meta = Object.fromEntries(['ua', 'en', 'it'].map((lang, i) =>
   [lang, { title: matches[i][1], description: matches[i][2] }]
 ));
-meta.ru = { title: 'Марина Равлюк — разработчица AI-агентов и автоматизаций', description: 'Независимая разработчица AI-агентов и автоматизаций в Милане. AI-агенты, автоматизация бизнеса, API-интеграции и разработка AI-систем.' };
+meta.ru = { title: 'Marina Ravliuk | AI-агенты, автоматизация и цифровые системы', description: 'Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. AI-агенты, автоматизация бизнес-процессов, API-интеграции и дневник о технологиях и людях.' };
 
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function substitute(html, pattern, value, label) {

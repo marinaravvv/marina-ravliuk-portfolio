@@ -340,18 +340,17 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 }
 .rav-footer-name em { color: #a9c5e2; font: italic 400 1.04em/.9 var(--serif); }
 .rav-footer-identity p { margin: 20px 0 0; font-size: clamp(12px, 1.2vw, 16px); }
-.rav-footer-links a {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  color: inherit;
-  border-bottom: 1px solid #87756a;
-  padding: 12px 0;
-  font-size: clamp(14px, 1.45vw, 22px);
-  text-decoration: none;
-}
-.rav-footer-links a span:last-child, .rav-footer-bottom a { color: #a9c5e2; }
-.rav-footer-links a:hover span:first-child { text-decoration: underline; text-underline-offset: .2em; }
+.rav-footer-signoff { font: italic 400 clamp(18px, 1.9vw, 26px)/1.35 var(--serif) !important; color: #e8dccd; }
+.rav-footer-actions { display: grid; gap: 22px; justify-items: end; }
+.rav-footer-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 22px; font-size: 14px; letter-spacing: .04em; }
+.rav-footer-nav a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; }
+.rav-footer-nav a:hover { border-bottom-color: #a9c5e2; }
+.rav-footer-social { display: flex; gap: 10px; }
+.rav-footer-social a { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid rgb(255 250 244 / 28%); border-radius: 50%; color: #fffaf4; transition: background .2s, color .2s, border-color .2s; }
+.rav-footer-social a:hover { background: #a9c5e2; border-color: #a9c5e2; color: #302219; }
+.rav-footer-social svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.rav-footer-social svg .dot { fill: currentColor; stroke: none; }
+.rav-footer-bottom a { color: #a9c5e2; }
 .rav-footer a:focus-visible, .life-feature a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 .rav-footer-bottom {
   display: flex;
@@ -367,6 +366,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   .life-feature, .rav-footer-grid { grid-template-columns: 1fr; }
   .life-feature-photo img { height: min(105vw, 440px); }
   .rav-footer-name { font-size: clamp(40px, 12vw, 76px); }
-  .rav-footer-links a { border-bottom: 0; padding-block: 9px; }
+  .rav-footer-actions { justify-items: start; }
+  .rav-footer-nav { justify-content: flex-start; }
   .rav-footer-bottom { margin-top: 18px; }
 }

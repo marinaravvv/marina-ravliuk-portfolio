@@ -1,13 +1,25 @@
-# E se fosse stata solo stanca?
+# E se fosse solo stanca?
 
-^ Ho fatto qualche lezione, ho accompagnato mia figlia a un’attività e alla cassa ho litigato con una donna perché le ero passata davanti per sbaglio. Una giornata normale, di quelle che potrei dimenticare prima di sera. Poi ho comprato un panino dolce e un tè caldo, mi sono seduta su una panchina e mi sono accorta che pensavo ancora a lei.
+^ Avevo fatto qualche lezione, accompagnato mia figlia alle attività pomeridiane e litigato con una donna alla cassa perché, senza volerlo, le ero passata davanti in fila. Una giornata normale, che avrei potuto dimenticare già prima di sera.
 
-All’inizio volevo capire perché si fosse arrabbiata tanto per una sciocchezza. Magari aveva fretta. Magari aveva passato una giornata terribile o aveva semplicemente dormito poco. Di lei sapevo solo che eravamo state fianco a fianco per qualche minuto e ci eravamo irritate entrambe. Eppure bastano pochi minuti per convincermi di aver capito com’è una persona.
+Ma poi mi sono comprata un panino dolce e un tè caldo, mi sono seduta su una panchina e all’improvviso ho capito che stavo ancora pensando a quella donna. Il litigio era durato un minuto, ma nella mia testa girava da mezz’ora. Il cervello adora completare le storie in cui abbiamo ragione noi.
 
-! Poi mi sono riconosciuta in lei. Anch’io rispondo male a chi alla cassa ci mette troppo o a un autista che sbaglia strada. Sul momento mi sembra che il problema siano loro. A essere sincera, a volte arrivo già sfinita e la persona accanto a me si trova lì proprio quando perdo la pazienza.
+## Un errore che facciamo tutti
 
-Una volta mi hanno detto che la gente non si arrabbia senza motivo. Mi ci ritrovo. Ho visto accumularsi dentro di me risentimenti, discorsi lasciati a metà e semplice stanchezza, finché tutto è venuto fuori in una situazione che non c’entrava niente. Io magari dimentico quel tono brusco dopo un’ora. A qualcun altro può restare addosso tutto il giorno.
+All’inizio volevo capire perché si fosse arrabbiata così per una sciocchezza. Forse aveva fretta. Forse aveva avuto una giornata terribile, o semplicemente non aveva dormito. Non sapevo niente di lei, tranne che per qualche minuto eravamo state una accanto all’altra ed eravamo entrambe irritate.
 
-> Mentre bevevo il tè ho pensato che, la prossima volta, potrei accorgermi che anche la persona accanto a me è stanca.
+In compenso sapevo bene quanto sia facile trarre conclusioni su una persona dai pochi minuti che ha passato vicino a me. In psicologia ha un nome: errore fondamentale di attribuzione. Il comportamento degli altri lo spieghiamo con il carattere («è maleducata»), il nostro con le circostanze («sono solo stanca»). Giudichiamo gli altri da un singolo fotogramma e noi stessi dall’intero film.
 
-Oggi è facile pensarla così. Domani forse mi irriterò di nuovo in fila per una sciocchezza. Ma voglio ricordarmi di quella panchina, del tè caldo e del momento in cui ho smesso di ripetermi che lei aveva torto e ho iniziato a pensare a quanto poco sapevo di lei.
+! E poi in lei ho riconosciuto me stessa.
+
+Anch’io a volte sono brusca con il cassiere che passa i prodotti lentamente o con l’autista che sbaglia strada. In quei momenti mi sembra che il problema siano loro. A essere sincera, a volte arrivo già con una stanchezza che da tempo non so dove mettere, e l’altra persona si trova lì proprio quando la mia pazienza finisce.
+
+## La tensione cerca una via d’uscita
+
+Una volta ho sentito dire che le persone non si arrabbiano senza motivo. Sento vicina questa idea, perché ho visto spesso come dentro di me si accumulano offese mai dette, conversazioni rimaste in sospeso e semplice sfinimento. Come in un circuito elettrico: una tensione che non ha uno sfogo normale, prima o poi trova il punto più debole. E quel punto non ha quasi mai a che fare con la causa.
+
+Per me può essere un tono brusco che dimenticherò dopo un’ora. Un’altra persona potrebbe portarselo dietro tutto il giorno.
+
+> Mentre bevevo il tè, ho pensato che forse la prossima volta potrei semplicemente vedere che anche chi mi sta accanto è una persona stanca.
+
+Oggi mi è facile pensarla così. Domani forse mi irriterò di nuovo in fila per una sciocchezza. Non credo nelle illuminazioni una volta per tutte. Ma voglio ricordarmi di quella panchina, del tè caldo e del momento in cui ho smesso di dimostrare a me stessa che quella donna aveva torto e ho cominciato a pensare a quante cose non so di lei.

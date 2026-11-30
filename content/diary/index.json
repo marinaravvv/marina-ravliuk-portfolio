@@ -1,70 +1,87 @@
 [
  {
   "slug": "perestaty-movchaty",
-  "section": "story"
+  "section": "story",
+  "theme": "roots"
  },
  {
   "slug": "moya-istoriia",
-  "section": "story"
+  "section": "story",
+  "theme": "start"
  },
  {
   "slug": "mriia-v-kredyt",
-  "section": "story"
+  "section": "story",
+  "theme": "debt"
  },
  {
   "slug": "rozluchennia-i-viina",
-  "section": "story"
+  "section": "story",
+  "theme": "choice"
  },
  {
   "slug": "rik-koly-vse-zminylosia",
-  "section": "story"
+  "section": "story",
+  "theme": "health"
  },
  {
   "slug": "koly-kamera-vymknulasia",
-  "section": "story"
+  "section": "story",
+  "theme": "voice"
  },
  {
   "slug": "dvi-shkoly",
-  "section": "story"
+  "section": "story",
+  "theme": "team"
  },
  {
   "slug": "bankrutstvo",
-  "section": "story"
+  "section": "story",
+  "theme": "burnout"
  },
  {
   "slug": "milan",
-  "section": "story"
+  "section": "story",
+  "theme": "move"
  },
  {
   "slug": "avtobus-proikhav-povz",
-  "section": "story"
+  "section": "story",
+  "theme": "home"
  },
  {
   "slug": "yakshcho-vzhe-ne-poklykannia",
-  "section": "story"
+  "section": "story",
+  "theme": "letgo"
  },
  {
   "slug": "vid-podorozhei-do-ai",
-  "section": "story"
+  "section": "story",
+  "theme": "next"
  },
  {
   "slug": "hraty-v-dovhu",
-  "section": "notes"
+  "section": "notes",
+  "theme": "strategy"
  },
  {
   "slug": "sim-dniv",
-  "section": "notes"
+  "section": "notes",
+  "theme": "money"
  },
  {
   "slug": "tsina-moho-chasu",
-  "section": "notes"
+  "section": "notes",
+  "theme": "money"
  },
  {
   "slug": "shcho-iak-vona-vtomylasia",
-  "section": "notes"
+  "section": "notes",
+  "theme": "psychology"
  },
  {
   "slug": "zminy-bazhan",
-  "section": "notes"
+  "section": "notes",
+  "theme": "philosophy"
  }
 ]

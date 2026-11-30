@@ -1,10 +1,16 @@
-# The girl from Sokyriany I kept hidden for so long
+# The girl from Sokyriany and the rule of being convenient
 
-^ I was born in 1993 in Sokyriany, a small town in Ukraine. Early on, I learned one rule there: be convenient. Stay quiet, don’t ask too many questions, and don’t show what really hurts.
+^ When I think of Sokyriany, it isn’t the big events that come back first. It’s dust, hot asphalt and a bicycle. I was born there in 1993, in a small Ukrainian town where people remember what you wore on your first day of school, sometimes better than you do.
+
+That’s where I learned one rule early on: be convenient. Stay quiet, don’t ask too many questions, and don’t show what really hurts. Nobody wrote that rule on a blackboard. It was passed on the way the strongest rules always are: through looks, pauses and what you get praised for.
 
 For a long time I thought that was simply how things should be. On the outside there was a person who walked, worked, talked and coped. Inside lived another one, who wanted freedom, love and the right to make mistakes. I kept her to myself for so long that I almost believed she wasn’t there.
 
-Being convenient only looks neutral. In reality it is an agreement you make with yourself: your needs can wait, as long as no one else feels uncomfortable. That agreement doesn’t disappear with age. It moves into your relationships, into your work, into the way you name your price and how tired you allow yourself to get.
+## An agreement nobody signed
+
+Being convenient only looks neutral. In reality it is an agreement you make with yourself: your needs can wait, as long as no one else feels uncomfortable. Psychologists have different names for it, but the mechanics are simple. A child quickly learns which behaviour keeps her safe and repeats it until it becomes her character.
+
+The trouble is that this agreement has no expiry date. It doesn’t disappear with age. It quietly migrates into new systems: into your relationships, your work, the way you name your price and how tired you allow yourself to get. In engineering you would call it legacy code that half the program still runs on. Nobody rereads it, because it seems to work.
 
 > For me, telling my story means no longer staying silent.
 
@@ -12,4 +18,10 @@ There were betrayals in my life, loneliness, debts and losses. There were days w
 
 ! I started from zero. No money, no guarantees and no idea what tomorrow would bring.
 
-I write this story first of all for myself. I need to put it into one line and see the causes and consequences, not just the separate fragments. And I leave it here for anyone who knows the feeling that your own life is passing you by while you try to please everyone. Maybe you’ll recognise something of yourself here.
+## Why put it all into one line
+
+Kierkegaard wrote that life can only be understood backwards, but it must be lived forwards. That idea is close to me, because while you are inside events, you only see fragments. A separate debt, a separate hospital, a separate conversation after which something broke. The connections between them appear later, like a pattern in data once you have finally collected enough observations.
+
+So I write this story first of all for myself. I need to see causes and consequences, not just separate episodes. Now I’m curious to go back to that girl and see what she already knew how to do: observe, listen and notice what everyone else stayed silent about.
+
+And I leave this story here for anyone who knows the feeling that your own life is passing you by while you try to please everyone. Maybe you’ll recognise something of yourself in it.

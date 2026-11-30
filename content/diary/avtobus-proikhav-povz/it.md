@@ -1,0 +1,17 @@
+# L’Italia fuori dall’inquadratura
+
+^ Nelle foto l’Italia arriva sempre in tempo per il tramonto. Nella vita reale aspetto l’autobus per quaranta minuti e lui mi passa davanti senza fermarsi.
+
+Ad agosto ho caldo, e in risposta sento solo «Eh, fa caldo». E la stradina che in foto sembra deserta è percorsa da decine di persone. Tutti vogliono lo stesso scatto. Anch’io un tempo lo cercavo. Una foto sui social è il risultato di una selezione spietata: su mille momenti se ne tiene uno, e poi confrontiamo la nostra vita normale con il meglio della vita degli altri. Gli statistici lo chiamerebbero bias di sopravvivenza. Vediamo solo gli scatti che hanno superato il filtro.
+
+## Quello che non entra nell’inquadratura
+
+Col tempo ho cominciato a notare cose difficili da far entrare in una foto. Il profumo di un piccolo bar al mattino. Qualcuno che si ferma per strada a fare due chiacchiere, e la conversazione dura venti minuti, anche se tutti sembravano dover andare via da un pezzo. Io che sto lì con il mio caffè, guardo il palazzo di fronte e all’improvviso penso: «Dio, sono qui».
+
+Non succede niente di speciale. Sono semplicemente qui. Forse è lo stato più raro per chi ha vissuto per anni in modalità «dopo»: la prossima rata, il prossimo trasloco, il prossimo piano. La presenza non si può programmare. Si può solo notare.
+
+! Mi piacciono ancora le belle foto.
+
+Ma quando penso alla sensazione di casa in Italia, mi viene in mente una giornata in cui non succede niente di speciale. Esco a prendere un caffè, riconosco la strada e so già dove ripararmi se comincia a piovere. La casa è fatta di piccole conoscenze come queste. Da turista non le ottieni. Si accumulano solo con la ripetizione.
+
+> E se l’autobus mi passa di nuovo davanti, posso comunque arrabbiarmi ed essere felice di vivere proprio qui.

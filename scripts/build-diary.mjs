@@ -20,7 +20,7 @@ const ui = {
     storyIntro: 'Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, відкриття і речі, яких я навчилася дорогою.',
     notesIntro: 'Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє.',
     support: 'Якщо мої тексти вам близькі, ви можете підтримати їх разовими чайовими.', supportCta: 'Підтримати на Ko-fi',
-    contact: 'Написати мені',
+    contact: 'Написати мені', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
@@ -31,7 +31,7 @@ const ui = {
     storyIntro: 'I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and the things I’ve learned along the way.',
     notesIntro: 'This is where I write about trying to understand and design my own life: what shapes our decisions, how our desires change, why money can mean freedom of choice and how technology is changing the future.',
     support: 'If my writing resonates with you, you can support it with a one-time tip.', supportCta: 'Support me on Ko-fi',
-    contact: 'Write to me',
+    contact: 'Write to me', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
@@ -42,7 +42,7 @@ const ui = {
     storyIntro: 'Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.',
     notesIntro: 'Qui scrivo di come cerco di capire e progettare la mia vita: che cosa guida le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia cambia il futuro.',
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia.', supportCta: 'Sostienimi su Ko-fi',
-    contact: 'Scrivimi',
+    contact: 'Scrivimi', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
@@ -53,8 +53,16 @@ const ui = {
     storyIntro: 'Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути.',
     notesIntro: 'Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее.',
     support: 'Если вам близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.', supportCta: 'Поддержать на Ko-fi',
-    contact: 'Написать мне',
+    contact: 'Написать мне', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
+};
+
+
+const themes = {
+  uk: { roots: 'Коріння', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
+  en: { roots: 'Roots', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
+  it: { roots: 'Radici', start: 'Il primo progetto', debt: 'Debiti', choice: 'Scelta', health: 'Corpo', voice: 'Voce', team: 'Team', burnout: 'Stanchezza', move: 'Trasferimento', home: 'Casa', letgo: 'Lasciare andare', next: 'Il nuovo', strategy: 'Strategia', money: 'Denaro', psychology: 'Psicologia', philosophy: 'Filosofia' },
+  ru: { roots: 'Корни', start: 'Первое дело', debt: 'Долги', choice: 'Выбор', health: 'Тело', voice: 'Голос', team: 'Команда', burnout: 'Усталость', move: 'Переезд', home: 'Дом', letgo: 'Отпустить', next: 'Новое', strategy: 'Стратегия', money: 'Деньги', psychology: 'Психология', philosophy: 'Философия' },
 };
 
 const esc = (v) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -101,7 +109,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${origin}/assets/images/rav-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/diary.css?v=1">
+<link rel="stylesheet" href="/diary.css?v=2">
 </head>
 <body>`;
 }
@@ -125,19 +133,28 @@ const languageLinks = (current, available, slug) => langs
     : `<a lang="${l}" hreflang="${l}" href="${path(l, slug)}">${switchLabel[l]}</a>`)
   .join('');
 
+const icons = {"instagram": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4.2\"/><circle cx=\"17.4\" cy=\"6.6\" r=\"1.1\" class=\"dot\"/></svg>", "threads": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17.2 11.2c-.3-3-2.2-4.6-5.1-4.6-3.2 0-5.3 2.3-5.3 5.6 0 3.4 2.1 5.7 5.4 5.7 2.6 0 4.6-1.4 4.6-3.6 0-2-1.6-3.1-4-3.1-1.9 0-3.1.9-3.1 2.2 0 1.2 1 2 2.4 2 2.2 0 3.3-1.6 3.3-4.4\"/></svg>", "linkedin": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16\"/></svg>", "mail": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"m4 7 8 6 8-6\"/></svg>"};
 function footer(lang) {
   const t = ui[lang];
+  const social = [
+    ['Instagram', 'https://www.instagram.com/marinaravvv/', icons.instagram],
+    ['Threads', 'https://www.threads.com/@marinaravvv', icons.threads],
+    ['LinkedIn', 'https://www.linkedin.com/in/marina-rav-609504b9/', icons.linkedin],
+    ['Email', 'mailto:info@marinaravliuk.com', icons.mail],
+  ].map(([name, href, svg]) => `<a href="${href}" aria-label="${name}" title="${name}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${svg}</a>`).join('');
   return `<footer class="sitefoot">
-  <a class="wordmark" href="${homePath[lang]}">MARINA <span>RAV</span></a>
-  <nav aria-label="Links">
-    <a href="${path(lang, 'journal')}">${esc(t.diary)}</a>
-    <a href="${homePath[lang]}#services">${esc(t.work)}</a>
-    <a href="https://www.instagram.com/marinaravvv/" rel="noopener">Instagram</a>
-    <a href="https://www.threads.com/@marinaravvv" rel="noopener">Threads</a>
-    <a href="https://www.linkedin.com/in/marina-rav-609504b9/" rel="noopener">LinkedIn</a>
-    <a href="mailto:info@marinaravliuk.com">${esc(t.contact)}</a>
-  </nav>
-  <p>© ${new Date().getFullYear()} Marina Ravliuk · Milano</p>
+  <div>
+    <a class="wordmark" href="${homePath[lang]}">MARINA <span>RAV</span></a>
+    <p class="signoff">${esc(t.signoff)}</p>
+  </div>
+  <div class="foot-actions">
+    <nav class="foot-nav" aria-label="Site">
+      <a href="${path(lang, 'journal')}">${esc(t.diary)}</a>
+      <a href="${homePath[lang]}#services">${esc(t.work)}</a>
+    </nav>
+    <nav class="social" aria-label="Social">${social}</nav>
+  </div>
+  <p class="copy">© ${new Date().getFullYear()} Marina Ravliuk</p>
 </footer>
 </body>
 </html>
@@ -185,13 +202,15 @@ for (const lang of langs) {
     alternates.push(['x-default', url(entry.available.includes('en') ? 'en' : 'uk', entry.slug)]);
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
-      : t.notes;
+      : t.notes + ' · ' + themes[lang][entry.theme];
     const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article' })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
+<div class="progress" aria-hidden="true"><span></span></div>
 <main class="essay">
   <header class="essay-head">
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
+    ${entry.section === 'story' ? `<p class="theme">${esc(themes[lang][entry.theme])}</p>` : ''}
     <h1>${esc(page.title)}</h1>
     <p class="byline">${esc(t.author)} · ${page.minutes} ${esc(t.minutes)}</p>
   </header>
@@ -205,16 +224,23 @@ for (const lang of langs) {
   ${supportBlock(lang)}
   <p class="back"><a href="${path(lang, 'journal')}">← ${esc(t.all)}</a></p>
 </main>
+<script>addEventListener('scroll',()=>{const d=document.documentElement;document.querySelector('.progress span').style.transform='scaleX('+Math.min(1,d.scrollTop/((d.scrollHeight-d.clientHeight)||1))+')'},{passive:true})</script>
 ` + footer(lang);
     await writeFile(`dist${prefix[lang]}/${entry.slug}.html`, html);
     sitemap.push(url(lang, entry.slug));
   }
 
-  const item = (e, i) => {
-    const l = e.versions[lang] ? lang : 'uk';
-    const badge = l === lang ? '' : ` <span class="badge" lang="uk">${esc(t.untranslated)}</span>`;
-    const num = i === undefined ? '' : `<span class="num">${String(i + 1).padStart(2, '0')}</span>`;
-    return `<li><a href="${path(l, e.slug)}">${num}<span class="t">${esc(e.versions[l].title)}${badge}</span><span class="m">${e.versions[l].minutes} ${esc(t.minutes)}</span></a></li>`;
+  const pick = (e) => (e.versions[lang] ? lang : 'uk');
+  const badge = (e) => (pick(e) === lang ? '' : ` <span class="badge" lang="uk">${esc(t.untranslated)}</span>`);
+  const chapter = (e, i) => {
+    const l = pick(e); const v = e.versions[l];
+    const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
+    return `<li><a href="${path(l, e.slug)}"><span class="ch-num">${String(i + 1).padStart(2, '0')}</span><span class="ch-body"><span class="ch-theme">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 120))}</span></span><span class="m">${v.minutes} ${esc(t.minutes)}</span></a></li>`;
+  };
+  const card = (e) => {
+    const l = pick(e); const v = e.versions[l];
+    const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
+    return `<li><a href="${path(l, e.slug)}"><span class="tag">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 140))}</span><span class="m">${v.minutes} ${esc(t.minutes)} →</span></a></li>`;
   };
   const alternates = langs.map((l) => [l, url(l, 'journal')]);
   alternates.push(['x-default', url('en', 'journal')]);
@@ -227,17 +253,18 @@ for (const lang of langs) {
       <p class="kicker">${esc(t.kicker)}</p>
       <h1>${esc(t.diary)}</h1>
       <p class="intro">${esc(t.intro)}</p>
+      <p class="stats">${story.length} ${esc(t.chapters)} · ${notes.length} ${esc(t.notesCount)} · UA · EN · IT · RU</p>
     </div>
     <img src="/assets/images/rav-collage.jpg" alt="Marina Ravliuk" width="600" height="745">
   </section>
   <section class="journal-section" id="story">
     <div class="section-head"><h2>${esc(t.story)}</h2><p>${esc(t.storyIntro)}</p>
       <a class="start" href="${path(story[0].versions[lang] ? lang : 'uk', story[0].slug)}">${esc(t.start)} <span aria-hidden="true">→</span></a></div>
-    <ol class="entries">${story.map((e, i) => item(e, i)).join('')}</ol>
+    <ol class="timeline">${story.map(chapter).join('')}</ol>
   </section>
   <section class="journal-section" id="notes">
     <div class="section-head"><h2>${esc(t.notes)}</h2><p>${esc(t.notesIntro)}</p></div>
-    <ul class="entries">${notes.map((e) => item(e)).join('')}</ul>
+    <ul class="cards">${notes.map(card).join('')}</ul>
   </section>
   ${supportBlock(lang)}
 </main>
