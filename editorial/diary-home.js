@@ -37,7 +37,7 @@
     em.textContent = accent;
     title.replaceChildren(name + " ", em);
     intro.textContent = description;
-    link.textContent = action + " ↗";
+    link.textContent = action + " →";
   }
 
   updateDiary();

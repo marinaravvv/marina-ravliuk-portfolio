@@ -1,31 +1,25 @@
-/* Shared site footer: postcard from Milan */
-.postcard-foot{position:relative;isolation:isolate;overflow:hidden;padding:clamp(48px,7vw,96px) clamp(20px,6.8vw,112px) 0;background:#302219;color:#f6f2ea;font-family:Manrope,Arial,sans-serif}
-.postcard-foot::before{content:"";position:absolute;inset:0;z-index:-1;background:url('/assets/images/footer-stars.webp') center/420px repeat;opacity:.07}
-.pf-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(32px,6vw,96px);align-items:start}
-.pf-card{position:relative;padding-right:120px}
-.pf-kicker{margin:0 0 14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#a9c5e2}
-.pf-signoff{margin:0;font:italic 400 clamp(30px,4.6vw,64px)/1.08 Playfair,Georgia,serif;letter-spacing:-.02em;color:#f6f2ea}
-.pf-signoff .pf-sign{display:block;color:#a9c5e2}
-.pf-signoff .pf-line{color:#f6f2ea}
-.pf-stamp{position:absolute;top:-6px;right:0;display:grid;place-items:center;width:104px;height:104px;border-radius:50%;border:1px dashed rgb(169 197 226 / 70%);transform:rotate(-12deg);text-align:center;font:500 9px/1.5 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a9c5e2}
-.pf-stamp b{display:block;font:800 15px/1 Montserrat,sans-serif;letter-spacing:.02em;color:#f6f2ea;margin:4px 0}
-.pf-side{display:grid;gap:26px;justify-items:end}
-.pf-nav{display:grid;gap:10px;justify-items:end;font-size:15px}
-.pf-nav a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
-.pf-nav a:hover{border-bottom-color:#a9c5e2}
-.pf-social{display:flex;gap:10px}
-.pf-social a{display:grid;place-items:center;width:48px;height:48px;border:1px solid rgb(246 242 234 / 30%);border-radius:50%;color:#f6f2ea;background:rgb(48 34 25 / 60%);transition:background .2s,color .2s,border-color .2s,transform .2s}
-.pf-social a:hover{background:#a9c5e2;border-color:#a9c5e2;color:#302219;transform:translateY(-2px)}
-.pf-social svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.pf-social svg .dot{fill:currentColor;stroke:none}
-.pf-mark{display:block;margin:clamp(40px,6vw,80px) 0 0;font:800 clamp(52px,13.2vw,228px)/.8 Montserrat,Arial,sans-serif;letter-spacing:-.075em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px rgb(169 197 226 / 55%);text-decoration:none;user-select:none}
-.pf-mark em{font:italic 400 1em/.8 Playfair,Georgia,serif;letter-spacing:-.04em;-webkit-text-stroke:0;color:#a9c5e2}
-.pf-bottom{position:relative;display:flex;margin-top:clamp(10px,2vw,24px)!important;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;margin:0 calc(-1 * clamp(20px,6.8vw,112px));padding:16px clamp(20px,6.8vw,112px) 18px;border-top:1px solid rgb(246 242 234 / 18%);font-size:12px;color:rgb(246 242 234 / 75%)}
-.pf-bottom a{color:#a9c5e2}
-.postcard-foot a:focus-visible{outline:2px solid #a9c5e2;outline-offset:4px}
-@media (max-width:760px){
-  .pf-top{grid-template-columns:1fr}
-  .pf-card{padding-right:0}
-  .pf-stamp{position:relative;top:0;margin-top:22px;width:92px;height:92px}
-  .pf-side,.pf-nav{justify-items:start}
-}
+/* Shared minimal footer */
+.mini-foot{max-width:none;padding:28px clamp(20px,6.8vw,112px) 22px;background:#f6f2ea;color:#302219;border-top:1px solid #d9cbbd;font-family:Manrope,Arial,sans-serif}
+.mf-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.mf-sign{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0}
+.mf-mark{font:800 15px/1 Montserrat,Arial,sans-serif;letter-spacing:.02em;color:#302219;text-decoration:none}
+.mf-mark em{font:italic 400 1.15em/1 Playfair,Georgia,serif;color:#365774}
+.mf-sign span{font:italic 400 15px/1.4 Playfair,Georgia,serif;color:#4a3428}
+.mf-nav{display:flex;gap:20px;font-size:13px}
+.mf-nav a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.mf-nav a:hover{border-bottom-color:#a9c5e2}
+.mf-social{display:flex;gap:6px}
+.mf-social a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:#302219;transition:background .2s}
+.mf-social a:hover{background:#a9c5e2}
+.mf-social svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mf-social svg .dot{fill:currentColor;stroke:none}
+.mf-copy{margin:14px 0 0;font-size:11px;color:#4a3428;opacity:.7}
+.mini-foot a:focus-visible{outline:2px solid #365774;outline-offset:3px}
+@media (max-width:760px){.mf-row{flex-direction:column;align-items:flex-start}}
+
+/* Floating support button (Ko-fi) */
+.float-support{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:30;display:inline-flex;align-items:center;gap:9px;padding:10px 16px 10px 12px;border:1px solid #302219;border-radius:999px;background:rgb(246 242 234 / 92%);backdrop-filter:blur(8px);color:#302219;font:500 13px/1 Manrope,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 10px 30px -16px rgb(48 34 25 / 50%);transition:background .2s,color .2s,transform .2s}
+.float-support:hover{background:#a9c5e2;transform:translateY(-2px)}
+.float-support svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){.float-support{padding:12px;border-radius:50%}.float-support span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media print{.float-support{display:none}}
