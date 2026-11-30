@@ -433,3 +433,9 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   .diary-stage{background:linear-gradient(180deg,rgb(246 242 234 / 0%) 45%,#f6f2ea 100%) center top/100% 440px no-repeat,url('assets/images/gallery/eyes-wide-bw.webp') center top/auto 440px no-repeat;padding-top:120px}
   .diary-stage::before{display:none}
 }
+
+/* Contact: email + WhatsApp */
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px}
+.whatsapp-button{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--chocolate);color:var(--chocolate);background:transparent}
+.whatsapp-button:hover{background:var(--milk)}
+.whatsapp-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
