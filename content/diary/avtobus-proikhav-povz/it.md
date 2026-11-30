@@ -8,7 +8,7 @@ Ad agosto ho caldo, e in risposta sento solo «Eh, fa caldo». E la stradina che
 
 Col tempo ho cominciato a notare cose difficili da far entrare in una foto. Il profumo di un piccolo bar al mattino. Qualcuno che si ferma per strada a fare due chiacchiere, e la conversazione dura venti minuti, anche se tutti sembravano dover andare via da un pezzo. Io che sto lì con il mio caffè, guardo il palazzo di fronte e all’improvviso penso: «Dio, sono qui».
 
-Non succede niente di speciale. Sono semplicemente qui. Forse è lo stato più raro per chi ha vissuto per anni in modalità «dopo»: la prossima rata, il prossimo trasloco, il prossimo piano. La presenza non si può programmare. Si può solo notare. Pascal scriveva che tutta l’infelicità degli uomini deriva dal non saper restare tranquilli in una stanza. A me ci sono voluti anni e un trasferimento per imparare a stare tranquilla per strada con un caffè.
+Non succede niente di speciale. Sono semplicemente qui. Per anni ho vissuto in modalità sopravvivenza, correndo come un criceto nella ruota: il prossimo pagamento, il prossimo trasloco, il prossimo piano. E qui ho sentito la calma. Semplicemente calma. Certo, mi preoccupo ancora di tutto. Ma non è più quella corsa. La presenza non si può pianificare. Si può solo notare. Pascal scriveva che tutta l’infelicità degli uomini deriva dal non saper stare tranquilli in una stanza. A me sono serviti anni e un trasloco per imparare a stare tranquilla in strada con un caffè.
 
 ! Mi piacciono ancora le belle foto.
 

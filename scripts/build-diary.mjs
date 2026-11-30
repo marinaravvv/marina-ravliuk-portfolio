@@ -92,7 +92,6 @@ function renderBody(blocks, lang) {
   const notes = blocks.filter((b) => b.kind === 'note');
   if (!notes.length) return body;
   return body + `
-    <p class="ornament" aria-hidden="true">✳ ✳ ✳</p>
     <aside class="margin-notes" aria-label="${esc(ui[lang].notesTitle)}">
       <p class="mn-title"><span aria-hidden="true">✎</span> ${esc(ui[lang].notesTitle)}</p>
       <ol>${notes.map((n, i) => `<li><span class="mn-num">${String(i + 1).padStart(2, '0')}</span><span>${esc(n.text)}</span></li>`).join('')}</ol>

@@ -8,7 +8,7 @@ In August I’m hot, and all I hear in reply is “Eh, fa caldo.” And the litt
 
 Over time I started noticing things that are hard to fit into a photo. How a small bar smells in the morning. How someone stops on the street for a chat, and the conversation lasts twenty minutes, even though everyone seems to have needed to leave long ago. How I stand with my coffee, looking at the building across the street, and suddenly think: “God, I’m here.”
 
-Nothing special happens. I’m just here. Perhaps that is the rarest state for someone who spent years living in “next” mode: the next payment, the next move, the next plan. Presence can’t be scheduled. It can only be noticed. Pascal wrote that all of humanity’s problems stem from our inability to sit quietly in a room alone. It took me years and a move abroad to learn to stand quietly in the street with a coffee.
+Nothing special happens. I’m just here. For years I lived in survival mode, running like a hamster in a wheel: the next payment, the next move, the next plan. And here I felt calm. Just calm. Of course I still worry about everything. But it’s not that race anymore. Presence can’t be planned. It can only be noticed. Pascal wrote that all of humanity’s problems come from our inability to sit quietly in a room alone. It took me years and a move to learn to stand quietly in the street with a coffee.
 
 ! I still like beautiful pictures.
 

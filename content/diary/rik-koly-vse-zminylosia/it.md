@@ -30,7 +30,11 @@ Ho pagato tutto da sola. Nessuno mi ha aiutata economicamente. Del sostegno mora
 
 Penso spesso a come sarebbe questa storia tra qualche anno. Forse un assistente medico basato sull’AI mi avrebbe spiegato tutto nella mia lingua, con calma, senza l’orrore notturno di un motore di ricerca. La tecnologia non avrebbe cancellato il dolore. Ma avrebbe potuto toglierne almeno uno strato: la solitudine di non capire.
 
-> Quando mi sono svegliata e ho sentito che erano riusciti a salvare l’utero, sono scoppiata a piangere. Una piccola vittoria. Ma vera.
+Quando mi sono svegliata e ho sentito che erano riusciti a salvare l’utero, sono scoppiata a piangere. Una piccola vittoria. Ma vera.
+
+Il corpo è guarito più in fretta della memoria. Col tempo è diventato più facile, ma a volte sogno ancora quegli incubi: la luce dell’ospedale e tantissimo sangue. Mi sveglio e per qualche secondo controllo dove sono.
+
+> Certe ferite non si dimenticano. Smettono solo di comandare le tue giornate.
 
 + Senza una lingua comune, nemmeno la cura degli altri riesce a raggiungerti
 

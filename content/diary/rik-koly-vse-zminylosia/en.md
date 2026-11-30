@@ -30,7 +30,11 @@ I paid for everything myself. No one helped me financially. I won’t even talk 
 
 I often think about how this story would look a few years from now. Perhaps a medical AI assistant would have explained everything to me in my own language, calmly, without the night-time horror of a search engine. Technology wouldn’t have cancelled the pain. But it could have removed at least one layer of it: the loneliness of not understanding.
 
-> When I woke up and heard that they had managed to save my uterus, I burst into tears. A small victory. But a real one.
+When I woke up and heard that they had managed to save my uterus, I burst into tears. A small victory. But a real one.
+
+The body healed faster than the memory. With time it got easier, but sometimes I still have those nightmares: hospital light and a lot of blood. I wake up and spend a few seconds checking where I am.
+
+> Wounds like these are not forgotten. They just stop running your day.
 
 + Without a shared language, even other people’s care can’t reach you
 

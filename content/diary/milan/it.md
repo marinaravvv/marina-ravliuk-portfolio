@@ -4,7 +4,9 @@
 
 Volevo svegliarmi senza chiedermi se oggi ci sarebbe stato un allarme aereo e come fare in tempo a sbrigare tutto entro sera. L’America, nella mia testa, non era tanto un paese quanto uno stato d’animo: una vita in cui puoi fare progetti oltre la settimana. I cambiamenti nelle politiche migratorie hanno fermato i miei piani. Io e mia figlia siamo rimaste a Milano.
 
-È curioso quante volte le decisioni più importanti della nostra vita non le prendiamo noi. Costruiamo un piano dettagliato, e poi una variabile esterna, su cui non abbiamo alcuna influenza, riscrive tutto il percorso. Gli stoici consigliavano di distinguere ciò che dipende da noi da ciò che non dipende da noi. La politica di un altro paese apparteneva di sicuro alla seconda categoria. La mia reazione, alla prima.
+Ma credetemi: anche prima dell’America sono comunque volata a Milano. Non so perché. Qualcosa mi attirava qui in modo strano, come se non fosse un caso. Perché proprio Milano? Non una città dove avevo un sacco di conoscenti. Non un altro paese. Nemmeno uno di lingua inglese, che almeno avrebbe avuto un po’ di logica (ah ah). Una risposta ancora non ce l’ho.
+
+È curioso quante volte le decisioni più importanti della nostra vita non le prendiamo noi. Costruiamo un piano dettagliato, e poi una variabile esterna, su cui non abbiamo alcuna influenza, riscrive tutto il percorso. La politica di un altro paese non dipendeva da me. Cosa farne, invece, dipendeva solo da me.
 
 ## La solitudine comincia dalla grammatica
 
@@ -14,7 +16,7 @@ Apprezzavo soprattutto le persone accanto a cui potevo stare in silenzio e senti
 
 ! Per me casa è qualcosa di più grande di un indirizzo o di una residenza.
 
-Cerco ancora la mia casa in un mondo grande, dove le persone cambiano di continuo, corrono da qualche parte e ricominciano da capo. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
+Dentro di me corro ancora. Probabilmente correrò ancora a lungo e continuerò a cercare la mia casa. Ma è proprio qui che per la prima volta ho trovato calma e libertà di agire. Buffo: nel posto dove non avevo mai pensato di vivere. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
 
 Credo che le persone del futuro chiederanno meno «di dove sei?» e più «dove stai bene adesso?». Il lavoro diventa da remoto, l’AI traduce le lingue, e molte persone hanno già non uno ma due o tre paesi. In un mondo così, casa non è tanto un luogo quanto un protocollo: un insieme di condizioni in cui puoi tirare il fiato. Il mio lo sto ancora configurando.
 
