@@ -398,3 +398,13 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .door-m{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
 .door:hover .door-t{color:#365774}
 @media(max-width:720px){.diary-doors{grid-template-columns:1fr}}
+
+/* Photo filmstrip in the diary block: mixed colour and black-and-white frames */
+.filmstrip{margin:clamp(26px,4vw,44px) calc(-1 * var(--pad)) 0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--pad),#000 calc(100% - 64px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--pad),#000 calc(100% - 64px),transparent 100%)}
+.filmstrip::-webkit-scrollbar{display:none}
+.filmstrip-track{display:flex;gap:10px;width:max-content;padding:0 var(--pad)}
+.filmstrip img{display:block;height:clamp(220px,26vw,360px);width:auto;scroll-snap-align:start;object-fit:cover;transition:transform .35s ease}
+.filmstrip img:hover{transform:translateY(-4px)}
+.filmstrip{--h:clamp(210px,21vw,300px)}
+.filmstrip img{height:var(--h)}
+.filmstrip img.wide{width:calc(var(--h) * 1.9)}
