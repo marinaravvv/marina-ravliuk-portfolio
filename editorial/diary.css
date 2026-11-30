@@ -1,0 +1,97 @@
+@font-face{font-family:Manrope;src:url('/assets/fonts/Manrope-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url('/assets/fonts/Manrope-Medium.ttf') format('truetype');font-weight:500 700;font-display:swap}
+@font-face{font-family:Montserrat;src:url('/assets/fonts/Montserrat-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:Playfair;src:url('/assets/fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+:root{--choc:#302219;--brown:#4a3428;--milk:#f6f2ea;--cream:#f0e9dd;--blue:#a9c5e2;--blue-ink:#365774;--caramel:#b28a62;--line:#d9cbbd;--gutter:clamp(20px,6vw,88px)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--milk);color:var(--choc);font:400 17px/1.75 Manrope,Arial,sans-serif}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+img{display:block;max-width:100%;height:auto}
+
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:clamp(14px,3vw,36px);padding:16px var(--gutter);background:rgb(246 242 234 / 94%);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wordmark{font:800 15px/1 Montserrat,sans-serif;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.wordmark span{color:var(--blue-ink)}
+.topnav{display:flex;gap:clamp(12px,2.5vw,28px);margin-left:auto;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.topnav a{text-decoration:none}
+.topnav a:hover{text-decoration:underline}
+.langs{display:flex;gap:2px;font-size:12px;font-weight:500}
+.langs a{padding:5px 7px;border-radius:99px;text-decoration:none}
+.langs a[aria-current=page]{background:var(--choc);color:var(--milk)}
+.langs a:not([aria-current]):hover{background:var(--cream)}
+
+.kicker{margin:0;font:500 12px/1.5 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--brown)}
+.kicker a{text-decoration:none;border-bottom:1px solid var(--caramel)}
+
+/* Essay */
+.essay{max-width:calc(720px + 2*var(--gutter));margin:auto;padding:clamp(40px,8vw,104px) var(--gutter) clamp(48px,8vw,96px)}
+.essay-head{padding-bottom:clamp(26px,4vw,40px);margin-bottom:clamp(30px,5vw,52px);border-bottom:2px solid var(--blue)}
+.essay-head h1{margin:18px 0 18px;font:800 clamp(34px,5.6vw,62px)/1.04 Montserrat,sans-serif;letter-spacing:-.045em;text-wrap:balance;overflow-wrap:anywhere}
+.byline{margin:0;font-size:14px;color:var(--brown)}
+.essay-body p{margin:0 0 1.45em;font-size:clamp(17px,1.9vw,19px);line-height:1.85;text-wrap:pretty}
+.essay-body p.essay-lead{font:italic 400 clamp(22px,2.9vw,29px)/1.5 Playfair,Georgia,serif;color:var(--brown);margin-bottom:1.3em}
+.essay-body p.essay-quote{margin:1.8em 0;padding:.2em 0 .2em clamp(18px,3vw,30px);border-left:4px solid var(--blue);font:italic 400 clamp(21px,2.6vw,26px)/1.5 Playfair,Georgia,serif}
+.essay-body p.essay-strong{font-weight:700}
+.essay-body p.essay-aside{font-style:italic;color:var(--brown)}
+.essay-body h2{margin:2.1em 0 .7em;padding-top:.6em;border-top:1px solid var(--line);font:800 clamp(21px,2.8vw,28px)/1.2 Montserrat,sans-serif;letter-spacing:-.03em}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:clamp(40px,6vw,64px) 0 0}
+.chapters a{display:block;padding:18px 20px;border-top:2px solid var(--blue);background:rgb(169 197 226 / 18%);text-decoration:none;transition:background .2s}
+.chapters a:hover{background:rgb(169 197 226 / 34%)}
+.chapters small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
+.chapters strong{display:block;margin-top:6px;font-size:16px;line-height:1.35}
+.chapter-next{text-align:right}
+
+.support{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;margin:clamp(36px,5vw,56px) 0 0;padding:22px 26px;background:var(--choc);color:var(--milk)}
+.support p{margin:0;max-width:34rem;font-size:15px;line-height:1.6}
+.support-cta{flex:none;padding:12px 18px;border:1px solid var(--caramel);color:var(--milk);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.support-cta:hover{background:var(--caramel);color:var(--choc)}
+.back{margin:28px 0 0;font-size:15px}
+
+/* Journal index */
+.journal{padding-bottom:clamp(48px,8vw,96px)}
+.journal-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,5vw,72px);align-items:end;padding:clamp(40px,7vw,96px) var(--gutter);background:var(--blue)}
+.journal-hero h1{margin:14px 0 18px;font:800 clamp(52px,10vw,132px)/.92 Montserrat,sans-serif;letter-spacing:-.06em}
+.journal-hero .intro{max-width:30rem;margin:0;font:italic 400 clamp(19px,2.2vw,24px)/1.5 Playfair,Georgia,serif}
+.journal-hero img{width:100%;max-width:420px;justify-self:end;aspect-ratio:4/5;object-fit:cover}
+.journal-section{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,80px);max-width:calc(1180px + 2*var(--gutter));margin:auto;padding:clamp(48px,7vw,88px) var(--gutter) 0}
+.section-head h2{margin:0 0 14px;font:800 clamp(28px,3.6vw,44px)/1.05 Montserrat,sans-serif;letter-spacing:-.04em}
+.section-head p{margin:0 0 18px;font-size:16px;line-height:1.7;color:var(--brown)}
+.start{display:inline-block;font-weight:700}
+.entries{list-style:none;margin:0;padding:0;border-top:1px solid var(--choc)}
+.entries li{border-bottom:1px solid var(--line)}
+.entries a{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:16px;padding:16px 4px;text-decoration:none;transition:background .2s,padding .2s}
+.entries a:hover{background:var(--cream);padding-inline:12px}
+.entries .num{font:500 12px/1 Manrope,sans-serif;color:var(--caramel);letter-spacing:.08em}
+.entries .t{font-size:clamp(16px,1.7vw,19px);line-height:1.4}
+ul.entries a{grid-template-columns:1fr auto}
+.entries .m{font-size:12px;color:var(--brown);white-space:nowrap}
+.badge{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid var(--line);border-radius:99px;font-size:11px;vertical-align:middle;color:var(--brown)}
+.journal .support{max-width:1180px;margin:clamp(48px,7vw,80px) var(--gutter) 0}
+@media (min-width:1340px){.journal .support{margin-inline:auto}}
+
+/* Footer */
+.sitefoot{display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:end;padding:clamp(40px,6vw,72px) var(--gutter);background:var(--choc);color:var(--milk)}
+.sitefoot .wordmark{font-size:clamp(34px,6vw,72px);letter-spacing:-.04em}
+.sitefoot .wordmark span{font:italic 400 1em/1 Playfair,serif;color:var(--blue)}
+.sitefoot nav{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:flex-end;font-size:14px}
+.sitefoot p{grid-column:1/-1;margin:0;padding-top:18px;border-top:1px solid rgb(246 242 234 / 20%);font-size:12px;opacity:.75}
+
+@media (max-width:760px){
+  .topbar{flex-wrap:wrap;row-gap:10px}
+  .topnav{order:3;width:100%;margin-left:0}
+  .langs{margin-left:auto}
+  .chapters{grid-template-columns:1fr}
+  .chapter-next{text-align:left}
+  .journal-hero{grid-template-columns:1fr}
+  .journal-hero img{justify-self:start;max-width:260px}
+  .journal-section{grid-template-columns:1fr}
+  .entries a{grid-template-columns:auto 1fr;gap:4px 12px}
+  .entries .m{grid-column:2}
+  ul.entries a{grid-template-columns:1fr}
+  ul.entries .m{grid-column:1}
+  .sitefoot{grid-template-columns:1fr}
+  .sitefoot nav{justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

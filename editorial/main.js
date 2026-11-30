@@ -309,9 +309,10 @@ function setLanguage(language) {
   });
   languageSelect.value = language;
   const storyEntry = document.querySelector("[data-story-entry]");
-  if (storyEntry) storyEntry.href = "perestaty-movchaty.html?lang=" + language;
-  document.querySelectorAll('a[href^="journal.html"]').forEach((link) => {
-    link.href = "journal.html?lang=" + language;
+  const diaryRoot = language === "uk" ? "" : "/" + language;
+  if (storyEntry) storyEntry.href = diaryRoot + "/perestaty-movchaty";
+  document.querySelectorAll("a[data-diary-path]").forEach((link) => {
+    link.href = diaryRoot + "/journal";
   });
   document.title = copy.pageTitle || translations.en.pageTitle;
   document.querySelector('meta[name="description"]').content = copy.metaDescription || translations.en.metaDescription;

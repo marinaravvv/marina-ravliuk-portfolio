@@ -207,7 +207,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   grid-template-columns: 62% 38%;
   align-items: center;
   min-height: min(690px, 78vh);
-  background: linear-gradient(90deg, #fffaf4 71%, #a9c5e2 71%);
+  background: linear-gradient(90deg, #fffaf4 62%, #a9c5e2 62%);
   color: #302219;
   overflow: hidden;
 }
@@ -231,18 +231,20 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   object-position: 28% center;
   mix-blend-mode: multiply;
 }
-.rav-cover-copy { position: relative; padding: 36px 7% 36px 0; }
-.rav-cover-copy p { max-width: 21em; margin: 0 0 14px; font-size: 13px; }
+.rav-cover-copy { position: relative; padding: 36px 8% 36px clamp(28px, 4vw, 64px); }
+.rav-cover-copy p { max-width: 24em; margin: 0 0 18px; font-size: 13px; letter-spacing: .02em; }
 .rav-cover-title {
-  display: inline-block;
+  margin: 0;
   color: inherit;
-  font: 800 clamp(34px, 6.3vw, 106px)/.97 var(--display);
-  letter-spacing: -.065em;
-  text-decoration: none;
+  font: 800 clamp(32px, 3.9vw, 62px)/1 var(--display);
+  letter-spacing: -.055em;
+  text-wrap: balance;
 }
-.rav-cover-title:hover { text-decoration: underline; }
-.rav-cover-links { display:flex; flex-wrap:wrap; gap: 10px 20px; margin-top: 32px; }
+.rav-cover-title em { display: block; margin-top: .14em; font: italic 400 .86em/1.08 var(--serif); letter-spacing: -.03em; color: #365774; }
+.rav-cover-links { display:flex; flex-wrap:wrap; align-items:center; gap: 14px 24px; margin-top: 34px; }
 .rav-cover-links a { color: inherit; font-weight: bold; text-underline-offset: 4px; }
+.rav-cover-links .rav-cover-primary { padding: 14px 20px; background: #302219; color: #f6f2ea; text-decoration: none; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.rav-cover-links .rav-cover-primary:hover { background: #4a3428; }
 .rav-about {display:grid;grid-template-columns: minmax(0,.75fr) minmax(0,1fr);gap:clamp(22px,5vw,84px);align-items:center;margin:32px 0;}
 .rav-about img {display:block;width:100%;max-height:650px;object-fit:cover;object-position:center 28%;}
 .rav-about .intro-grid {display:block;margin:0;}
