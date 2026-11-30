@@ -22,3 +22,7 @@
 .float-support svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:760px){.float-support{padding:12px;border-radius:50%}.float-support span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 @media print{.float-support{display:none}}
+.mf-sign > span{text-transform:lowercase;quotes:"«" "»"}
+:lang(en) .mf-sign > span{quotes:"“" "”"}
+.mf-sign > span::before{content:open-quote}
+.mf-sign > span::after{content:close-quote}
