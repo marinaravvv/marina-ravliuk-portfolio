@@ -305,6 +305,13 @@ Object.assign(translations.ru, {
   aboutText: "Я Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
   metaDescription: "Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю AI-агентов и цифровые системы, автоматизирую бизнес-процессы."
 });
+// Headings never end with a period.
+["aboutTitle","approachTitle","contactTitle","heroLine1","heroLine2","lifeHeadline","serviceOneTitle","serviceTwoTitle","serviceThreeTitle","servicesTitle","stepOneTitle","stepTwoTitle","stepThreeTitle","stepFourTitle"].forEach((key) => {
+  for (const lang of Object.keys(translations)) {
+    const value = translations[lang][key];
+    if (typeof value === "string") translations[lang][key] = value.replace(/\.(\s*<\/em>)?\s*$/, "$1");
+  }
+});
 
 Object.assign(translations.ru, {personalJournal: "Читать дневник ↗"});
 

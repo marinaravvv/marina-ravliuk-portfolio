@@ -109,7 +109,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${origin}/assets/images/rav-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/diary.css?v=2">
+<link rel="stylesheet" href="/diary.css?v=3">
 </head>
 <body>`;
 }
@@ -212,7 +212,7 @@ for (const lang of langs) {
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
     ${entry.section === 'story' ? `<p class="theme">${esc(themes[lang][entry.theme])}</p>` : ''}
     <h1>${esc(page.title)}</h1>
-    <p class="byline">${esc(t.author)} · ${page.minutes} ${esc(t.minutes)}</p>
+    <p class="byline">${esc(t.author)}</p>
   </header>
   <article class="essay-body">
     ${page.blocks.map(renderBlock).join('\n    ')}
@@ -235,12 +235,12 @@ for (const lang of langs) {
   const chapter = (e, i) => {
     const l = pick(e); const v = e.versions[l];
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
-    return `<li><a href="${path(l, e.slug)}"><span class="ch-num">${String(i + 1).padStart(2, '0')}</span><span class="ch-body"><span class="ch-theme">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 120))}</span></span><span class="m">${v.minutes} ${esc(t.minutes)}</span></a></li>`;
+    return `<li><a href="${path(l, e.slug)}"><span class="ch-num">${String(i + 1).padStart(2, '0')}</span><span class="ch-body"><span class="ch-theme">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 120))}</span></span></a></li>`;
   };
   const card = (e) => {
     const l = pick(e); const v = e.versions[l];
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
-    return `<li><a href="${path(l, e.slug)}"><span class="tag">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 140))}</span><span class="m">${v.minutes} ${esc(t.minutes)} →</span></a></li>`;
+    return `<li><a href="${path(l, e.slug)}"><span class="tag">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 140))}</span><span class="m">→</span></a></li>`;
   };
   const alternates = langs.map((l) => [l, url(l, 'journal')]);
   alternates.push(['x-default', url('en', 'journal')]);

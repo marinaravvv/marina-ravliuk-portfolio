@@ -1,4 +1,4 @@
-# Nove piani al buio. Perché ho bisogno di comfort?
+# Nove piani al buio: perché ho bisogno di comfort?
 
 ^ Bene, il passaporto blu è tornato in Italia.
 

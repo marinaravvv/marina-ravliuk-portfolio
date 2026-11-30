@@ -1,25 +1,25 @@
 (() => {
   const copy = {
   "uk": [
-    "інженерії власного життя.",
+    "інженерії власного життя",
     "Щоденник",
     "Я хотіла познайомитися з вами ближче й поділитися історіями свого життя. Тут є і складні повороти, і мрії, перемоги та відкриття. А ще я пишу про AI, психологію, філософію, гроші й те, як ми змінюємося.",
     "Відкрити щоденник"
   ],
   "en": [
-    "of engineering my own life.",
+    "of engineering my own life",
     "Diary",
     "I’ve wanted to let you get to know me better and share the stories that make up my life: the difficult turns, the dreams, the small wins and discoveries. I also write about AI, psychology, philosophy, money and the ways we change.",
     "Open the diary"
   ],
   "it": [
-    "per progettare la mia vita.",
+    "per progettare la mia vita",
     "Diario",
     "Da tempo volevo farmi conoscere meglio e condividere le storie che compongono la mia vita: i momenti difficili, i sogni, le piccole vittorie e le scoperte. Scrivo anche di IA, psicologia, filosofia, denaro e di come cambiamo.",
     "Apri il diario"
   ],
   "ru": [
-    "инженерии собственной жизни.",
+    "инженерии собственной жизни",
     "Дневник",
     "Мне давно хотелось познакомиться с вами поближе и поделиться историями своей жизни: непростыми поворотами, мечтами, маленькими победами и открытиями. Ещё я пишу об ИИ, психологии, философии, деньгах и о том, как мы меняемся.",
     "Открыть дневник"

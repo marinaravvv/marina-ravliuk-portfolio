@@ -1,4 +1,4 @@
-# Nine floors in the dark. Why do I need comfort?
+# Nine floors in the dark: why do I need comfort?
 
 ^ Well then, the blue passport is back in Italy.
 
