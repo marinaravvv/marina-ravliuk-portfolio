@@ -285,23 +285,23 @@ Object.assign(translations.it, {personalJournal: "Leggi il diario ↗"});
 // Final copy layer: no fixed city in role lines, no long dashes, Milan only in the sign-off.
 Object.assign(translations.uk, {
   eyebrow: "Незалежна розробниця AI-агентів та автоматизацій",
-  footerLine: "З Мілана з любов’ю. Ваша Марина",
+  footerLine: "З Мілана з любов’ю,", footerSign: "ваша Марина", footerKicker: "Листівка",
   aboutText: "Я Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
   metaDescription: "Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи."
 });
 Object.assign(translations.en, {
   eyebrow: "Independent AI Agents & Automation Developer",
-  footerLine: "From Milan, with love. Marina",
+  footerLine: "From Milan, with love,", footerSign: "Marina", footerKicker: "A postcard",
   metaDescription: "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer working with teams internationally."
 });
 Object.assign(translations.it, {
   eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni",
-  footerLine: "Da Milano, con amore. Marina",
+  footerLine: "Da Milano, con amore,", footerSign: "Marina", footerKicker: "Una cartolina",
   metaDescription: "Marina Ravliuk, sviluppatrice indipendente. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali."
 });
 Object.assign(translations.ru, {
   eyebrow: "Независимая разработчица AI-агентов и автоматизаций",
-  footerLine: "Из Милана с любовью. Ваша Марина",
+  footerLine: "Из Милана с любовью,", footerSign: "ваша Марина", footerKicker: "Открытка",
   aboutText: "Я Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
   metaDescription: "Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю AI-агентов и цифровые системы, автоматизирую бизнес-процессы."
 });
@@ -323,6 +323,11 @@ Object.assign(translations.uk, {"lifeKicker":"Моя історія","lifeHeadli
 Object.assign(translations.en, {"lifeKicker":"My story","lifeHeadline":"From a kitchen table to a life I once dreamed of","lifeIntro":"I started out teaching at my kitchen table. Over time, I began earning more, studying and visiting places I had once only dreamed of. My story also holds a harder truth I learned along the way: health matters deeply when all you want is the strength to get out of bed and live your life.","lifeCta":"Get to know me","footerSupport":"Support the diary","footerTop":"Back to top"});
 Object.assign(translations.it, {"lifeKicker":"La mia storia","lifeHeadline":"Dalla cucina a una vita che sognavo","lifeIntro":"Ho cominciato dando lezioni al tavolo della cucina. Col tempo ho iniziato a guadagnare di più, a studiare e a visitare luoghi che prima sognavo soltanto. La mia storia custodisce anche una lezione più dura: la salute conta davvero quando desideri solo avere la forza di alzarti dal letto e vivere la tua vita.","lifeCta":"Conosciamoci meglio","footerSupport":"Sostieni il diario","footerTop":"Torna all’inizio"});
 Object.assign(translations.ru, {"lifeKicker":"Моя история","lifeHeadline":"От кухонного стола к жизни, о которой я мечтала","lifeIntro":"Я начинала с уроков за кухонным столом. Со временем стала больше зарабатывать, учиться и бывать в местах, о которых раньше только мечтала. Но моя история и о более трудном понимании: здоровье бесценно, когда больше всего хочется просто найти силы встать с постели и жить.","lifeCta":"Познакомиться ближе","footerSupport":"Поддержать дневник","footerTop":"Наверх"});
+// Story card: clearer action and a split heading (bold + italic), same as other headings.
+Object.assign(translations.uk, { lifeCta: "Читати історію", lifeHeadline: "Шлях від кухні <em>до життя, про яке я мріяла</em>" });
+Object.assign(translations.en, { lifeCta: "Read my story", lifeHeadline: "From a kitchen table <em>to a life I once dreamed of</em>" });
+Object.assign(translations.it, { lifeCta: "Leggi la mia storia", lifeHeadline: "Dalla cucina <em>a una vita che sognavo</em>" });
+Object.assign(translations.ru, { lifeCta: "Читать историю", lifeHeadline: "От кухонного стола <em>к жизни, о которой я мечтала</em>" });
 const languageSelect = document.querySelector("#language-select");
 const mobileMenu = document.querySelector("#mobile-menu");
 const menuToggle = document.querySelector(".menu-toggle");
@@ -367,6 +372,7 @@ mobileMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click"
   mobileMenu.hidden = true;
   menuToggle.setAttribute("aria-expanded", "false");
 }));
+
 
 
 

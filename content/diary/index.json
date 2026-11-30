@@ -2,86 +2,103 @@
  {
   "slug": "perestaty-movchaty",
   "section": "story",
-  "theme": "roots"
+  "theme": "roots",
+  "image": "perestaty-movchaty"
  },
  {
   "slug": "moya-istoriia",
   "section": "story",
-  "theme": "start"
+  "theme": "start",
+  "image": "moya-istoriia"
  },
  {
   "slug": "mriia-v-kredyt",
   "section": "story",
-  "theme": "debt"
+  "theme": "debt",
+  "image": "mriia-v-kredyt"
  },
  {
   "slug": "rozluchennia-i-viina",
   "section": "story",
-  "theme": "choice"
+  "theme": "choice",
+  "image": "rozluchennia-i-viina"
  },
  {
   "slug": "rik-koly-vse-zminylosia",
   "section": "story",
-  "theme": "health"
+  "theme": "health",
+  "image": "rik-koly-vse-zminylosia"
  },
  {
   "slug": "koly-kamera-vymknulasia",
   "section": "story",
-  "theme": "voice"
+  "theme": "voice",
+  "image": "koly-kamera-vymknulasia"
  },
  {
   "slug": "dvi-shkoly",
   "section": "story",
-  "theme": "team"
+  "theme": "team",
+  "image": "dvi-shkoly"
  },
  {
   "slug": "bankrutstvo",
   "section": "story",
-  "theme": "burnout"
+  "theme": "burnout",
+  "image": "bankrutstvo"
  },
  {
   "slug": "milan",
   "section": "story",
-  "theme": "move"
+  "theme": "move",
+  "image": "milan"
  },
  {
   "slug": "avtobus-proikhav-povz",
   "section": "story",
-  "theme": "home"
+  "theme": "home",
+  "image": "avtobus-proikhav-povz"
  },
  {
   "slug": "yakshcho-vzhe-ne-poklykannia",
   "section": "story",
-  "theme": "letgo"
+  "theme": "letgo",
+  "image": "yakshcho-vzhe-ne-poklykannia"
  },
  {
   "slug": "vid-podorozhei-do-ai",
   "section": "story",
-  "theme": "next"
+  "theme": "next",
+  "image": "vid-podorozhei-do-ai"
  },
  {
   "slug": "hraty-v-dovhu",
   "section": "notes",
-  "theme": "strategy"
+  "theme": "strategy",
+  "image": "hraty-v-dovhu"
  },
  {
   "slug": "sim-dniv",
   "section": "notes",
-  "theme": "money"
+  "theme": "money",
+  "image": "sim-dniv"
  },
  {
   "slug": "tsina-moho-chasu",
   "section": "notes",
-  "theme": "money"
+  "theme": "money",
+  "image": "tsina-moho-chasu"
  },
  {
   "slug": "shcho-iak-vona-vtomylasia",
   "section": "notes",
-  "theme": "psychology"
+  "theme": "psychology",
+  "image": "shcho-iak-vona-vtomylasia"
  },
  {
   "slug": "zminy-bazhan",
   "section": "notes",
-  "theme": "philosophy"
+  "theme": "philosophy",
+  "image": "zminy-bazhan"
  }
 ]

@@ -20,7 +20,7 @@ const ui = {
     storyIntro: 'Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, відкриття і речі, яких я навчилася дорогою.',
     notesIntro: 'Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє.',
     support: 'Якщо мої тексти вам близькі, ви можете підтримати їх разовими чайовими.', supportCta: 'Підтримати на Ko-fi',
-    contact: 'Написати мені', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
+    contact: 'Написати мені', pfKicker: 'Листівка', pfLine: 'З Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
@@ -31,7 +31,7 @@ const ui = {
     storyIntro: 'I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and the things I’ve learned along the way.',
     notesIntro: 'This is where I write about trying to understand and design my own life: what shapes our decisions, how our desires change, why money can mean freedom of choice and how technology is changing the future.',
     support: 'If my writing resonates with you, you can support it with a one-time tip.', supportCta: 'Support me on Ko-fi',
-    contact: 'Write to me', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
+    contact: 'Write to me', pfKicker: 'A postcard', pfLine: 'From Milan, with love,', pfSign: 'Marina', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
@@ -42,7 +42,7 @@ const ui = {
     storyIntro: 'Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.',
     notesIntro: 'Qui scrivo di come cerco di capire e progettare la mia vita: che cosa guida le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia cambia il futuro.',
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia.', supportCta: 'Sostienimi su Ko-fi',
-    contact: 'Scrivimi', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
+    contact: 'Scrivimi', pfKicker: 'Una cartolina', pfLine: 'Da Milano, con amore,', pfSign: 'Marina', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
@@ -53,7 +53,7 @@ const ui = {
     storyIntro: 'Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути.',
     notesIntro: 'Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее.',
     support: 'Если вам близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.', supportCta: 'Поддержать на Ko-fi',
-    contact: 'Написать мне', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
+    contact: 'Написать мне', pfKicker: 'Открытка', pfLine: 'Из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
@@ -92,6 +92,7 @@ function renderBody(blocks, lang) {
   const notes = blocks.filter((b) => b.kind === 'note');
   if (!notes.length) return body;
   return body + `
+    <p class="ornament" aria-hidden="true">✳ ✳ ✳</p>
     <aside class="margin-notes" aria-label="${esc(ui[lang].notesTitle)}">
       <p class="mn-title"><span aria-hidden="true">✎</span> ${esc(ui[lang].notesTitle)}</p>
       <ol>${notes.map((n, i) => `<li><span class="mn-num">${String(i + 1).padStart(2, '0')}</span><span>${esc(n.text)}</span></li>`).join('')}</ol>
@@ -100,7 +101,7 @@ function renderBody(blocks, lang) {
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
-function head({ lang, title, description, canonical, alternates, type }) {
+function head({ lang, title, description, canonical, alternates, type, image = origin + '/assets/images/rav-cover.jpg' }) {
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -118,10 +119,11 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${origin}/assets/images/rav-cover.jpg">
+<meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/diary.css?v=4">
+<link rel="stylesheet" href="/footer.css?v=2">
+<link rel="stylesheet" href="/diary.css?v=6">
 </head>
 <body>`;
 }
@@ -154,19 +156,24 @@ function footer(lang) {
     ['LinkedIn', 'https://www.linkedin.com/in/marina-rav-609504b9/', icons.linkedin],
     ['Email', 'mailto:info@marinaravliuk.com', icons.mail],
   ].map(([name, href, svg]) => `<a href="${href}" aria-label="${name}" title="${name}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${svg}</a>`).join('');
-  return `<footer class="sitefoot">
-  <div>
-    <a class="wordmark" href="${homePath[lang]}">MARINA <span>RAV</span></a>
-    <p class="signoff">${esc(t.signoff)}</p>
+  return `<footer class="postcard-foot">
+  <div class="pf-top">
+    <div class="pf-card">
+      <p class="pf-kicker">${esc(t.pfKicker)}</p>
+      <p class="pf-signoff"><span class="pf-line">${esc(t.pfLine)}</span> <span class="pf-sign">${esc(t.pfSign)}</span></p>
+      <span class="pf-stamp" aria-hidden="true"><span>Milano<b>45.46° N</b>9.19° E</span></span>
+    </div>
+    <div class="pf-side">
+      <nav class="pf-nav" aria-label="Site">
+        <a href="${path(lang, 'journal')}">${esc(t.diary)}</a>
+        <a href="${homePath[lang]}#services">${esc(t.work)}</a>
+        <a href="mailto:info@marinaravliuk.com">${esc(t.contact)}</a>
+      </nav>
+      <nav class="pf-social" aria-label="Social">${social}</nav>
+    </div>
   </div>
-  <div class="foot-actions">
-    <nav class="foot-nav" aria-label="Site">
-      <a href="${path(lang, 'journal')}">${esc(t.diary)}</a>
-      <a href="${homePath[lang]}#services">${esc(t.work)}</a>
-    </nav>
-    <nav class="social" aria-label="Social">${social}</nav>
-  </div>
-  <p class="copy">© ${new Date().getFullYear()} Marina Ravliuk</p>
+  <a class="pf-mark" href="${homePath[lang]}" aria-label="Marina Rav">MARINA <em>Rav</em></a>
+  <div class="pf-bottom"><small>© ${new Date().getFullYear()} Marina Ravliuk</small><a href="#">↑</a></div>
 </footer>
 </body>
 </html>
@@ -205,7 +212,7 @@ for (const lang of langs) {
       const e = list[i];
       if (!e) return null;
       const l = e.versions[lang] ? lang : 'uk';
-      return { href: path(l, e.slug), title: e.versions[l].title };
+      return { href: path(l, e.slug), title: e.versions[l].title, num: String(i + 1).padStart(2, '0'), theme: themes[lang][e.theme] };
     };
     const prev = entry.section === 'story' ? near(position - 1) : null;
     const next = entry.section === 'story' ? near(position + 1) : null;
@@ -214,24 +221,28 @@ for (const lang of langs) {
     alternates.push(['x-default', url(entry.available.includes('en') ? 'en' : 'uk', entry.slug)]);
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
-      : t.notes + ' · ' + themes[lang][entry.theme];
-    const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article' })
+      : t.notes;
+    const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg` })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
 <div class="progress" aria-hidden="true"><span></span></div>
-<main class="essay">
-  <header class="essay-head">
+<header class="essay-hero essay-hero--${entry.section}">
+  <div class="hero-text">
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
-    ${entry.section === 'story' ? `<p class="theme">${esc(themes[lang][entry.theme])}</p>` : ''}
+    <p class="theme">${esc(themes[lang][entry.theme])}</p>
     <h1>${esc(page.title)}</h1>
     <p class="byline">${esc(t.author)}</p>
-  </header>
+  </div>
+  <figure class="hero-media"><img src="/assets/images/diary/${entry.image}.webp" alt="" width="800" height="1000" fetchpriority="high"></figure>
+  ${entry.section === 'story' ? `<span class="hero-num" aria-hidden="true">${String(position + 1).padStart(2, '0')}</span>` : ''}
+</header>
+<main class="essay essay--${entry.section}">
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
   </article>
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
-    ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
-    ${next ? `<a class="chapter-next" href="${next.href}"><small>${esc(t.next)} →</small><strong>${esc(next.title)}</strong></a>` : '<span></span>'}
+    ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)} · ${prev.num}</small><em>${esc(prev.theme)}</em><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
+    ${next ? `<a class="chapter-next" href="${next.href}"><small>${next.num} · ${esc(t.next)} →</small><em>${esc(next.theme)}</em><strong>${esc(next.title)}</strong></a>` : '<span></span>'}
   </nav>` : ''}
   ${supportBlock(lang)}
   <p class="back"><a href="${path(lang, 'journal')}">← ${esc(t.all)}</a></p>

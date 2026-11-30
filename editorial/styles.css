@@ -370,3 +370,19 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
   .rav-footer-nav { justify-content: flex-start; }
   .rav-footer-bottom { margin-top: 18px; }
 }
+
+/* Diary block: chocolate band so blue sections no longer run together */
+#journal.journal-section{background:var(--chocolate);color:var(--milk)}
+#journal .section-kicker,#journal .section-kicker>span:first-child{color:var(--caramel)}
+#journal .diary-home-title{color:var(--milk)}
+#journal .diary-home-title em{color:var(--powder)}
+#journal .diary-home-copy p{color:#e8dccd}
+#journal .diary-home-copy .button-primary{background:var(--powder);color:var(--chocolate)}
+#journal .diary-home-copy .button-primary:hover{background:var(--milk)}
+#journal .journal-lead-photo{box-shadow:0 30px 60px -32px rgb(0 0 0 / 60%)}
+/* Story card in the same type system as every other heading */
+.life-feature{background:var(--milk);border:0;box-shadow:0 30px 70px -40px rgb(0 0 0 / 55%)}
+.life-feature-photo{background:var(--cream)}
+.life-feature-label{color:var(--caramel);border-bottom-color:rgb(48 34 25 / 25%)}
+.life-feature-copy h2{font:800 clamp(30px,3.8vw,54px)/1.06 var(--display);letter-spacing:-.05em}
+.life-feature-copy h2 em{display:block;font:italic 400 .9em/1.1 var(--serif);letter-spacing:-.03em;color:#365774}
