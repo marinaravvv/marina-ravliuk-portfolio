@@ -12,7 +12,7 @@ Ho iniziato ad affittare un’aula a ore. Nel frattempo gestivo un negozio onlin
 
 Ogni piccolo progetto mi mostrava la stessa cosa: posso creare qualcosa con le risorse che ho, anche se sono poche. Per una persona abituata a essere comoda, è stata una scoperta inattesa. Avevo non solo diligenza, ma anche una volontà mia.
 
-! Tre mesi prima dell’invasione su larga scala sono rimasta sola con mia figlia e ho aperto una scuola d’inglese con soldi presi in prestito.
+! Tre mesi prima dell’invasione su larga scala sono rimasta sola con mia figlia e ho aperto una scuola d’inglese con soldi presi in prestito da società di microcredito.
 
 Non sapevo come sarebbe andata. Sapevo solo che volevo provarci. La psicologia delle decisioni dice che sopravvalutiamo sistematicamente il nostro controllo sul futuro, e forse senza questo errore quasi nessuno comincerebbe mai qualcosa. Il mio ottimismo era al tempo stesso carburante e punto cieco.
 

@@ -1,6 +1,6 @@
 # Il debito tecnico della mia vita
 
-^ All’inizio era una piccola somma per pochi giorni. Giusto per tappare un buco. Da un momento all’altro sarebbe arrivato un pagamento, una vendita, un cliente, e tutto si sarebbe sistemato.
+^ All’inizio era un piccolo prestito di una società di microcredito, per pochi giorni. Giusto per tappare un buco. Da un momento all’altro sarebbe arrivato un pagamento, una vendita, un cliente, e tutto si sarebbe sistemato.
 
 Ogni prestito arrivava con una breve storia a cui era facile credere. È temporaneo. Solo fino a fine mese. L’ultima volta. Il cervello adora storie così, perché ti permettono di non guardare il sistema nel suo insieme. Risolvi il problema di oggi e non ti accorgi che, insieme, stai creando quello di domani.
 

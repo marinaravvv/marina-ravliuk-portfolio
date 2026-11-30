@@ -12,7 +12,7 @@ I began renting a classroom by the hour. At the same time I ran an online textil
 
 Every small project showed me the same thing: I can create something from the resources I have, even if they are few. For someone used to being convenient, that was an unexpected discovery. It turned out I had not only diligence, but a will of my own.
 
-! Three months before the full-scale invasion, I found myself alone with my daughter and opened an English school with borrowed money.
+! Three months before the full-scale invasion, I found myself alone with my daughter and opened an English school with money borrowed from microfinance lenders.
 
 I didn’t know how it would turn out. I only knew I wanted to try. Decision psychology says we systematically overestimate our control over the future, and without that error very few people would ever start anything. My optimism was both fuel and a blind spot.
 

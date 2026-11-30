@@ -1,6 +1,6 @@
 # The technical debt of my life
 
-^ At first it was a small amount for a few days. Just to plug one hole. Any moment now a payment would come in, a sale would close, a client would arrive, and everything would even out.
+^ At first it was a small microfinance loan for a few days. Just to plug one hole. Any moment now a payment would come in, a sale would close, a client would arrive, and everything would even out.
 
 Every loan came with a short story that was easy to believe. Temporary. Just until the end of the month. The last time. The brain loves stories like these, because they let you avoid looking at the system as a whole. You solve today’s problem and don’t notice that you are creating tomorrow’s problem along with it.
 
