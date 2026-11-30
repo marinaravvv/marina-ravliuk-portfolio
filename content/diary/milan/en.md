@@ -17,3 +17,9 @@ I especially valued people with whom I could be silent and still feel understood
 I’m still looking for my home in a big world where people keep changing, rushing somewhere and starting over. Home, for me, is the possibility to relax, exhale and be myself. Not a point on a map, but a state of the nervous system in which it finally stops scanning the room for threats.
 
 > I don’t know where I’ll live next. I know what feeling I’m looking for.
+
++ Distinguish what is in your power from what isn’t, and invest energy only in the first
+
++ In a new country, language is the interface to your own adulthood
+
++ Home is a state of the nervous system, not a point on a map

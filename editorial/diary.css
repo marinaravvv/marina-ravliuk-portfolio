@@ -72,6 +72,14 @@ ul.entries a{grid-template-columns:1fr auto}
 @media (min-width:1340px){.journal .support{margin-inline:auto}}
 
 
+/* Margin notes */
+.margin-notes{margin:clamp(40px,6vw,60px) 0 0;padding:24px clamp(18px,3vw,30px) 22px;border:1px solid var(--blue-ink);background-color:#f9f6f0;background-image:linear-gradient(rgb(54 87 116 / 9%) 1px,transparent 1px),linear-gradient(90deg,rgb(54 87 116 / 9%) 1px,transparent 1px);background-size:22px 22px;position:relative}
+.margin-notes::before{content:"";position:absolute;inset:6px;border:1px dashed rgb(54 87 116 / 35%);pointer-events:none}
+.mn-title{margin:0 0 14px;font:500 12px/1.4 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink)}
+.margin-notes ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.margin-notes li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:baseline;font:italic 400 clamp(17px,1.9vw,20px)/1.45 Playfair,Georgia,serif;color:var(--choc)}
+.mn-num{font:800 12px/1 Montserrat,sans-serif;font-style:normal;color:var(--caramel);letter-spacing:.06em}
+
 /* Reading progress */
 .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:10;pointer-events:none}
 .progress span{display:block;height:100%;background:var(--blue-ink);transform:scaleX(0);transform-origin:left;transition:transform .08s linear}

@@ -8,10 +8,16 @@ In August I’m hot, and all I hear in reply is “Eh, fa caldo.” And the litt
 
 Over time I started noticing things that are hard to fit into a photo. How a small bar smells in the morning. How someone stops on the street for a chat, and the conversation lasts twenty minutes, even though everyone seems to have needed to leave long ago. How I stand with my coffee, looking at the building across the street, and suddenly think: “God, I’m here.”
 
-Nothing special happens. I’m just here. Perhaps that is the rarest state for someone who spent years living in “next” mode: the next payment, the next move, the next plan. Presence can’t be scheduled. It can only be noticed.
+Nothing special happens. I’m just here. Perhaps that is the rarest state for someone who spent years living in “next” mode: the next payment, the next move, the next plan. Presence can’t be scheduled. It can only be noticed. Pascal wrote that all of humanity’s problems stem from our inability to sit quietly in a room alone. It took me years and a move abroad to learn to stand quietly in the street with a coffee.
 
 ! I still like beautiful pictures.
 
 But when I think about feeling at home in Italy, I remember a day when nothing special happens. I go out for coffee, I recognise the street, and I already know where to duck in if it starts to rain. Home is made of small pieces of knowledge like these. You can’t get them as a tourist. They only build up through repetition.
 
 > And if the bus drives past me again, I can still be annoyed and glad that this is exactly where I live.
+
++ We compare our ordinary lives with other people’s highlight reels
+
++ Presence can’t be scheduled. It can only be noticed
+
++ The feeling of home builds up through repetition, like any skill

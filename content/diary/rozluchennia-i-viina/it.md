@@ -21,3 +21,9 @@ Ricordo che mi accusavano di non aver salvato il matrimonio. Ma per quanto tempo
 In quel periodo ho visto il mio paese in un modo nuovo. Persone che erano esse stesse allo stremo sostenevano chi il giorno prima nemmeno conoscevano. C’era chi cuciva, chi raccoglieva il necessario, chi semplicemente restava vicino. Ho visto i missili sopra i tetti, e ho visto le persone trovare la forza di aiutarsi a vicenda. Nessun piano coordinava quell’aiuto reciproco. Nasceva da solo, come una rete in cui ogni nodo decide di sostenere quello accanto.
 
 > Allora non sapevo ancora se volessi vivere in Ucraina per sempre. Sentivo un legame forte con il mio paese e con le persone che lo tenevano unito. Allo stesso tempo, per me era importante conservare la possibilità di scegliere. Mi sento una cittadina del mondo. Non mi importa tanto in quale paese vivere. Mi importa sentirmi in pace.
+
++ «Si deve» spesso significa che qualcun altro ha scelto al posto tuo
+
++ Una crisi non crea le crepe. Mostra dove c’erano già
+
++ Il silenzio si paga sempre, solo in una valuta differita

@@ -17,3 +17,9 @@ Apprezzavo soprattutto le persone accanto a cui potevo stare in silenzio e senti
 Cerco ancora la mia casa in un mondo grande, dove le persone cambiano di continuo, corrono da qualche parte e ricominciano da capo. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
 
 > Non so dove vivrò in futuro. So quale sensazione sto cercando.
+
++ Distingui ciò che dipende da te da ciò che non dipende da te, e investi energia solo nel primo
+
++ In un paese nuovo la lingua è l’interfaccia verso la tua stessa età adulta
+
++ Casa è uno stato del sistema nervoso, non un punto sulla mappa

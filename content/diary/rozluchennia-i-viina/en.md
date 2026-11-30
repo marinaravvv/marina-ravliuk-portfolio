@@ -21,3 +21,9 @@ I remember being blamed for not saving the marriage. But how long can you carry 
 At the same time I saw my country in a new way. People who were at their own limit supported those they hadn’t known the day before. Someone sewed, someone gathered supplies, someone simply stayed close. I saw missiles over the rooftops, and I saw how people found the strength to help one another. No plan coordinated that mutual help. It emerged on its own, like a network in which every node decides to support the one next to it.
 
 > Back then I didn’t yet know whether I wanted to live in Ukraine for good. I felt a strong bond with my country and with the people who were holding it together. At the same time, it mattered to me to keep the ability to choose. I feel like a citizen of the world. It matters less to me which country I live in. What matters is that I feel at peace there.
+
++ “Have to” often means someone else made the choice for you
+
++ A crisis doesn’t create cracks. It shows where they already were
+
++ Silence is always paid for, just in a deferred currency

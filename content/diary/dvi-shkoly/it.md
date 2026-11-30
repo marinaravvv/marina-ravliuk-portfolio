@@ -12,6 +12,12 @@ Eppure le ore le contavo ancora io. È un dettaglio che dice molto. Nella proget
 
 ! Volevo che le persone accanto a me potessero diventare più brave di me nel loro lavoro.
 
-Si è rivelato più difficile di qualsiasi bel report. Dovevo lasciare loro spazio per le proprie decisioni e accettare che avrebbero fatto alcune cose in modo diverso. Diverso non vuol dire peggiore. Mi chiedevo che tipo di leader sarei stata quando qualcosa non fosse andato secondo i piani, e la risposta dipendeva proprio dalla mia capacità di lasciar andare.
+Si è rivelato più difficile di qualsiasi bel report. Dovevo lasciare loro spazio per le proprie decisioni e accettare che avrebbero fatto alcune cose in modo diverso. Diverso non vuol dire peggiore. Nel Tao Te Ching si dice che il miglior capo è quello di cui le persone sanno appena che esiste, e quando il lavoro è fatto dicono: «L’abbiamo fatto da soli». Allora ero molto lontana da tutto questo. Mi chiedevo che tipo di leader sarei stata quando qualcosa non fosse andato secondo i piani, e la risposta dipendeva proprio dalla mia capacità di lasciar andare.
 
 > È allora che ho capito che l’esperienza di guidare un’attività puoi portarla con te, anche se un giorno l’attività smetterà di essere tua.
+
++ Un sistema che si regge su una sola persona ha un unico punto di rottura
+
++ Il controllo che un tempo ti ha salvata va spento consapevolmente quando il pericolo è passato
+
++ Delegare significa accettare che diverso non vuol dire peggiore

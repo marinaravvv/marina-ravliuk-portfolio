@@ -17,3 +17,9 @@ Every small project showed me the same thing: I can create something from the re
 I didn’t know how it would turn out. I only knew I wanted to try. Decision psychology says we systematically overestimate our control over the future, and without that error very few people would ever start anything. My optimism was both fuel and a blind spot.
 
 > That decision gave my dream a concrete shape. And it began a complicated relationship with debt that I still had to understand.
+
++ Start with the smallest version: a kitchen and an old laptop are infrastructure too, if they let you test a hypothesis
+
++ Redundancy lowers risk but scatters attention. It has a price as well
+
++ Optimism is what gets you started, but plan the budget as if there were none

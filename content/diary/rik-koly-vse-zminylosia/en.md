@@ -29,3 +29,9 @@ I waited for the anaesthesia and thought about my daughter. I was twenty-nine. I
 I paid for everything myself. No one helped me financially. I won’t even talk about emotional support. Medicine counts tests and operations, but there is another kind of accounting too: the hours you stand in front of your students feeling sick, and the money you pay for treatment you never chose.
 
 > When I woke up and heard that they had managed to save my uterus, I burst into tears. A small victory. But a real one.
+
++ Without a shared language, even other people’s care can’t reach you
+
++ Anxiety always finds the worst-case scenario, so read the data with someone who knows how to read it
+
++ When what matters most is under threat, your list of priorities becomes short and honest

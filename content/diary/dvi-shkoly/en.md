@@ -12,6 +12,12 @@ And yet I was still counting the hours myself. It’s a telling detail. In syste
 
 ! I wanted the people around me to become better than me at their own work.
 
-That turned out to be harder than any beautiful report. I had to give them room for their own decisions and accept that they would do some things differently. Differently doesn’t mean worse. I was curious what kind of leader I would be when something didn’t go to plan, and the answer depended on whether I could let go.
+That turned out to be harder than any beautiful report. I had to give them room for their own decisions and accept that they would do some things differently. Differently doesn’t mean worse. The Tao Te Ching says that the best leader is one people barely know exists, and when the work is done, they say: “We did it ourselves.” Back then I was very far from that. I was curious what kind of leader I would be when something didn’t go to plan, and the answer depended on whether I could let go.
 
 > That’s when I saw that the experience of running a business is something you can take with you, even if the business itself one day stops being yours.
+
++ A system that depends on one person has a single point of failure
+
++ Control that once saved you has to be switched off deliberately once the threat has passed
+
++ Delegating means accepting that different doesn’t mean worse

@@ -31,3 +31,9 @@ Per questo voglio studiare psicologia, intelligenza umana e artificiale, economi
 > Chissà quale versione di me incontrerò tra dieci anni?
 
 ~ L’importante è che, per allora, quella versione di me abbia imparato ad andare in palestra con regolarità.
+
++ I grandi piani si rompono sulle piccole decisioni ripetute, quindi pianifica quelle
+
++ Il cambiamento avviene per iterazioni: la direzione conta più della velocità
+
++ Un sistema protegge il suo stato attuale perché è prevedibile. La resistenza al cambiamento è normale, non una condanna

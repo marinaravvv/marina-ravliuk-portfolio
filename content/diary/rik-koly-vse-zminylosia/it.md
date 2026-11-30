@@ -29,3 +29,9 @@ Aspettavo l’anestesia e pensavo a mia figlia. Avevo ventinove anni. Volevo anc
 Ho pagato tutto da sola. Nessuno mi ha aiutata economicamente. Del sostegno morale non parlo nemmeno. La medicina conta analisi e interventi, ma esiste anche un’altra contabilità: le ore in cui stai davanti ai tuoi studenti con la nausea, e i soldi che spendi per cure che non hai mai scelto.
 
 > Quando mi sono svegliata e ho sentito che erano riusciti a salvare l’utero, sono scoppiata a piangere. Una piccola vittoria. Ma vera.
+
++ Senza una lingua comune, nemmeno la cura degli altri riesce a raggiungerti
+
++ L’ansia trova sempre lo scenario peggiore, per questo i dati vanno letti con chi sa leggerli
+
++ Quando è in pericolo ciò che conta di più, la lista delle priorità diventa breve e sincera

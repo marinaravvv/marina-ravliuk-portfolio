@@ -19,3 +19,9 @@ I counted the days until I could go back to Italy. And at the same time it was h
 These seven days reminded me why I want to keep learning and working more. I want to be able to choose where to live, in what conditions to work, and how to take care of myself and my child.
 
 > For me, money equals freedom of choice.
+
++ Comfort isn’t a luxury. It’s the condition that gives the brain resources for growth
+
++ You stop seeing what is familiar, so sometimes it helps to be where it’s missing
+
++ Money doesn’t buy things. It buys freedom of choice

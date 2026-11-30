@@ -21,3 +21,9 @@ Per questo mi piace rivedere ogni tanto i miei desideri e chiedermi se voglio da
 > Puoi cambiare direzione non solo quando qualcosa non è andato, ma anche quando hai semplicemente smesso di volerlo.
 
 Un altro sguardo. Altri desideri.
+
++ I desideri hanno una data di scadenza, ed è normale
+
++ Una parte dei nostri «voglio» è presa in prestito dall’ambiente. Verifica da dove viene
+
++ Un audit regolare degli obiettivi ti salva dal lavorare per una meta che non esiste più

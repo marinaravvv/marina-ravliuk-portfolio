@@ -23,3 +23,9 @@ Per me può essere un tono brusco che dimenticherò dopo un’ora. Un’altra pe
 > Mentre bevevo il tè, ho pensato che forse la prossima volta potrei semplicemente vedere che anche chi mi sta accanto è una persona stanca.
 
 Oggi mi è facile pensarla così. Domani forse mi irriterò di nuovo in fila per una sciocchezza. Non credo nelle illuminazioni una volta per tutte. Ma voglio ricordarmi di quella panchina, del tè caldo e del momento in cui ho smesso di dimostrare a me stessa che quella donna aveva torto e ho cominciato a pensare a quante cose non so di lei.
+
++ Giudichiamo gli altri da un singolo fotogramma e noi stessi dall’intero film
+
++ La tensione senza sfogo trova il punto più debole, non la causa
+
++ Prima di trarre conclusioni su qualcuno, chiediti quante cose non sai di lui

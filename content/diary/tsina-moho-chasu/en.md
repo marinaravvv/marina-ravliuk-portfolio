@@ -17,3 +17,9 @@ I know where this fear comes from. I lived in a mode where you cover one loan wi
 Now, when I name my price, I’m not thinking about one project. I’m thinking about hours of my life. Time doesn’t scale. You can’t buy more of it, restart it or roll it back to a previous version. So price has become my way of deciding where those hours go. I no longer want to give them away just because I’m afraid someone will leave.
 
 > Sometimes there is silence after I name the price. I used to rush to fill it. Now I let it be.
+
++ A discount before anyone asks builds your anxiety into the price
+
++ A “no” is data, not a verdict
+
++ Price decides where the hours of your life will go

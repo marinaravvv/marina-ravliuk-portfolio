@@ -21,3 +21,9 @@ That’s why I like to review my desires from time to time and ask myself whethe
 > You can change direction not only when something didn’t work out, but also when you simply stopped wanting it.
 
 A different view. Different desires.
+
++ Desires have an expiry date, and that’s normal
+
++ Some of our “I want” is borrowed from our surroundings. Check where it came from
+
++ A regular audit of your goals saves you from working towards one that no longer exists

@@ -19,3 +19,9 @@ Il lancio di un prodotto raramente conferma del tutto l’idea iniziale. Più sp
 Oggi lavoro con l’AI, gli agenti e l’automazione. Mi attira ancora la stessa domanda da cui tutto è cominciato: cosa posso costruire con quello che ho a portata di mano, per vivere e lavorare in modo diverso? Sono cambiati solo i materiali. Un tempo erano persone, spazi e orari. Ora ci sono anche modelli, dati e strumenti che possono svolgere una parte del lavoro al posto delle persone.
 
 > Questo diario mi dà un posto per pensarci ad alta voce. Osservo le persone, la tecnologia e come cambiano i miei desideri. Una sorta di ingegneria della mia vita. Non solo dei sistemi tecnologici, ma anche di me stessa.
+
++ Un primo lancio risponde alla domanda «è possibile?», non «è giusto?»
+
++ Il valore spesso non sta nell’evento in sé, ma nei legami che restano dopo
+
++ Cambiare idea dopo un lancio significa che l’esperimento ha funzionato

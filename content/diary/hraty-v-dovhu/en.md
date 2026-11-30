@@ -31,3 +31,9 @@ That’s why I want to study psychology, human and artificial intelligence, econ
 > I wonder which version of myself I’ll meet in ten years?
 
 ~ As long as, by then, that version of me has learned to go to the gym regularly.
+
++ Big plans break on small repeated decisions, so plan those
+
++ Change happens in iterations: direction matters more than speed
+
++ A system protects its current state because it is predictable. Resistance to change is normal, not a verdict

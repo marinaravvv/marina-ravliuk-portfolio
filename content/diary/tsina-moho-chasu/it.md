@@ -17,3 +17,9 @@ So da dove viene questa paura. Ho vissuto in una modalità in cui copri un prest
 Oggi, quando dico il mio prezzo, non penso a un singolo progetto, ma alle ore della mia vita. Il tempo non scala. Non puoi comprarne altro, riavviarlo o riportarlo a una versione precedente. Per questo il prezzo è diventato il mio modo di decidere dove vanno quelle ore. Non voglio più regalarle solo perché ho paura che qualcuno se ne vada.
 
 > A volte, dopo aver detto il prezzo, cala il silenzio. Una volta mi affrettavo a riempirlo. Ora lo lascio stare.
+
++ Uno sconto prima della richiesta incorpora la tua ansia nel prezzo
+
++ Un «no» è un dato, non una sentenza
+
++ Il prezzo decide dove andranno le ore della tua vita

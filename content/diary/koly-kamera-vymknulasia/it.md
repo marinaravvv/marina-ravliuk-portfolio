@@ -12,6 +12,12 @@ Mi metteva a disagio ammetterlo accanto a conversazioni sulla sincerità. Come s
 
 ! Dopo le registrazioni tornavo a casa sfinita.
 
-Ascoltare davvero richiede moltissima energia. Non ricevi solo le parole. Costruisci di continuo un modello dell’altra persona: cosa intende, cosa non dice, dove le fa male. La telecamera mi ha aiutata a vedere quanto le persone nascondono dietro una risposta allegra. E per quanto tempo avevo fatto lo stesso anch’io.
+Ascoltare davvero richiede moltissima energia. Non ricevi solo le parole. Costruisci di continuo un modello dell’altra persona: cosa intende, cosa non dice, dove le fa male. Simone Weil scriveva che l’attenzione è la forma più rara e più pura di generosità. Ora capisco perché è così rara: non puoi darla senza spendere te stessa. La telecamera mi ha aiutata a vedere quanto le persone nascondono dietro una risposta allegra. E per quanto tempo avevo fatto lo stesso anch’io.
 
 > Alcuni ospiti sono rimasti nella mia vita proprio grazie a ciò che in onda non ci siamo mai detti.
+
++ Una pausa nella conversazione non è vuoto. È elaborazione dei dati
+
++ Voler guadagnare non cancella la sincerità. Due verità possono funzionare insieme
+
++ Ascoltare significa costruire un modello dell’altra persona, e richiede energia da mettere in conto

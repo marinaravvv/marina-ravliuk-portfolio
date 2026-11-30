@@ -19,3 +19,9 @@ Contavo i giorni che mi separavano dal ritorno in Italia. E allo stesso tempo mi
 Questi sette giorni mi hanno ricordato perché voglio studiare e lavorare di più. Voglio poter scegliere dove vivere, in quali condizioni lavorare e come prendermi cura di me e di mia figlia.
 
 > Per me il denaro è uguale alla libertà di scelta.
+
++ Il comfort non è un lusso. È la condizione che dà al cervello le risorse per crescere
+
++ Smetti di vedere ciò che è abituale, per questo a volte serve trovarsi dove manca
+
++ Il denaro non compra cose. Compra libertà di scelta

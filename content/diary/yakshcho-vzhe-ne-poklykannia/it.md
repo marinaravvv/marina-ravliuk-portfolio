@@ -17,3 +17,9 @@ Raramente ci accorgiamo che stiamo mantenendo promesse fatte da un’altra versi
 A settembre 2025 ho venduto la mia attività nel settore dell’istruzione a Kyiv. Mi spaventava che, dopo tanti anni, una parte della risposta alla domanda «chi sei?» sarebbe semplicemente scomparsa. Un’identità che per tanto tempo si è retta su una professione non lascia andare senza opporre resistenza.
 
 > Ma ho portato con me la capacità di partire in piccolo, riunire le persone e portare un’idea fino al primo lancio. Col tempo, tutto questo mi è servito in un lavoro completamente diverso.
+
++ Gli anni investiti sono esperienza, non un obbligo a continuare
+
++ Controlla di chi sono le promesse che mantieni: tue di oggi o di una versione passata di te
+
++ L’identità sopravvive al cambio di professione se porti con te le competenze, non il titolo

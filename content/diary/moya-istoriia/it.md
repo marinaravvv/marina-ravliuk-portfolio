@@ -17,3 +17,9 @@ Ogni piccolo progetto mi mostrava la stessa cosa: posso creare qualcosa con le r
 Non sapevo come sarebbe andata. Sapevo solo che volevo provarci. La psicologia delle decisioni dice che sopravvalutiamo sistematicamente il nostro controllo sul futuro, e forse senza questo errore quasi nessuno comincerebbe mai qualcosa. Il mio ottimismo era al tempo stesso carburante e punto cieco.
 
 > Quella decisione ha dato al mio sogno una forma concreta. E ha dato inizio a un rapporto difficile con i debiti, che dovevo ancora capire.
+
++ Parti dalla versione minima: anche una cucina e un vecchio portatile sono infrastruttura, se ti permettono di verificare un’ipotesi
+
++ La ridondanza riduce il rischio ma disperde l’attenzione. Anche lei ha un prezzo
+
++ L’ottimismo serve per partire, ma il budget va calcolato come se non ci fosse

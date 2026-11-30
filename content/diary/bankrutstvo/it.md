@@ -8,7 +8,7 @@ Ricordo quanto significasse per me vedere due centri didattici funzionare, ciasc
 
 ## La routine come sostegno e come trappola
 
-La routine ha una proprietà strana. Ti tiene in piedi quando tutto il resto crolla, e poi può toglierti senza che te ne accorga la possibilità di fermarti. Ciò che ti ha salvata comincia a sfruttarti. Ogni meccanismo di sopravvivenza ha questa doppia natura: si accende nella crisi, ma non sa quando la crisi è finita.
+La routine ha una proprietà strana. Ti tiene in piedi quando tutto il resto crolla, e poi può toglierti senza che te ne accorga la possibilità di fermarti. Ciò che ti ha salvata comincia a sfruttarti. Ogni meccanismo di sopravvivenza ha questa doppia natura: si accende nella crisi, ma non sa quando la crisi è finita. Il filosofo Byung-Chul Han descrive l’individuo contemporaneo come qualcuno che sfrutta se stesso e lo chiama libertà. Mi ci sono voluti anni per riconoscermi in quella descrizione.
 
 Ricordo il caffè del mattino senza sapore e i pensieri che continuavano a girare in tondo. È uno dei sintomi più onesti dell’esaurimento: non il dolore, ma la scomparsa del gusto. Fai tutto nel modo giusto, eppure è come se qualcuno avesse cancellato le sensazioni dalla tua giornata.
 
@@ -17,3 +17,9 @@ Ricordo il caffè del mattino senza sapore e i pensieri che continuavano a girar
 Mi ci è voluto tempo per capire che essere sempre necessaria agli altri non significa stare bene. È facile confondere l’essere necessari con l’avere valore. Ma l’essere necessari misura quanto dai, non quanto ti rimane.
 
 > Dopo le cure sono tornata poco a poco alla vita e ho imparato a notare cosa volevo da una giornata normale. Una delle risposte è stata la tranquillità. È proprio quella che sono partita a cercare.
+
++ Un meccanismo di sopravvivenza non sa che la crisi è finita. Va spento a mano
+
++ Perdere il gusto per le cose abituali è un segnale precoce di esaurimento, non un capriccio
+
++ Essere necessari misura quanto dai, non quanto ti rimane

@@ -17,3 +17,9 @@ We rarely notice that we are keeping promises made by a different version of our
 In September 2025 I sold my education business in Kyiv. It scared me that after so many years, part of the answer to the question “who are you?” would simply disappear. An identity that has rested on a profession for a long time doesn’t let go without resistance.
 
 > But I took with me the ability to start small, bring people together and see an idea through to its first launch. Later, all of it turned out to be useful in a completely different line of work.
+
++ Years invested are experience, not an obligation to continue
+
++ Check whose promises you are keeping: your own today, or those of a past version of you
+
++ Identity survives a change of profession if you take the skills with you, not the job title

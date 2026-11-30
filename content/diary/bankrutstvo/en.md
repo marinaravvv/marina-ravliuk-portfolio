@@ -8,7 +8,7 @@ I remember how much it meant to me to see two learning centres running, each wit
 
 ## Routine as support and as a trap
 
-Routine has a strange property. It holds you up when everything else is falling apart, and then it can quietly take away your ability to stop. What once saved you starts to exploit you. Every survival mechanism has this double nature: it switches on in a crisis, but it doesn’t know when the crisis is over.
+Routine has a strange property. It holds you up when everything else is falling apart, and then it can quietly take away your ability to stop. What once saved you starts to exploit you. Every survival mechanism has this double nature: it switches on in a crisis, but it doesn’t know when the crisis is over. The philosopher Byung-Chul Han describes the modern person as someone who exploits herself and calls it freedom. It took me years to recognise myself in that description.
 
 I remember morning coffee that had no taste and thoughts that kept going round in circles. It is one of the most honest symptoms of exhaustion: not pain, but the disappearance of taste. You do everything right, and yet it’s as if someone has deleted the feeling from your day.
 
@@ -17,3 +17,9 @@ I remember morning coffee that had no taste and thoughts that kept going round i
 It took me time to understand that being needed by others all the time doesn’t mean I’m doing well. It’s easy to confuse being needed with being valued. But being needed measures how much you give, not how much you have left.
 
 > After my treatment I slowly came back to life and learned to notice what I wanted from an ordinary day. One of the answers turned out to be peace. That is what I set out to find next.
+
++ A survival mechanism doesn’t know the crisis is over. You have to switch it off by hand
+
++ Losing the taste for familiar things is an early signal of exhaustion, not a whim
+
++ Being needed measures how much you give, not how much you have left

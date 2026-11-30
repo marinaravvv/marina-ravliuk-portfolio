@@ -25,3 +25,9 @@ Kierkegaard scriveva che la vita si può capire solo all’indietro, ma va vissu
 Per questo scrivo questa storia prima di tutto per me. Ho bisogno di vedere cause e conseguenze, non solo singoli episodi. Adesso mi incuriosisce tornare da quella bambina e vedere cosa sapeva già fare: osservare, ascoltare e notare ciò di cui tutti tacevano.
 
 E la lascio qui per chi conosce la sensazione che la propria vita stia passando mentre cerchi di accontentare tutti. Forse ci ritroverai qualcosa di tuo.
+
++ Le regole più forti non si trasmettono con le parole, ma con ciò per cui vieni lodata
+
++ Il codice legacy va riletto: ciò che un tempo ti proteggeva oggi può costarti la libertà
+
++ Il senso arriva con la distanza. Finché sei dentro gli eventi, raccogli solo i dati

@@ -25,3 +25,9 @@ Kierkegaard wrote that life can only be understood backwards, but it must be liv
 So I write this story first of all for myself. I need to see causes and consequences, not just separate episodes. Now I’m curious to go back to that girl and see what she already knew how to do: observe, listen and notice what everyone else stayed silent about.
 
 And I leave this story here for anyone who knows the feeling that your own life is passing you by while you try to please everyone. Maybe you’ll recognise something of yourself in it.
+
++ The strongest rules are passed on not through words, but through what you get praised for
+
++ Legacy code needs rereading: what once kept you safe may now cost you your freedom
+
++ Meaning comes with distance. While you are inside events, just collect the data

@@ -20,7 +20,7 @@ const ui = {
     storyIntro: 'Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, відкриття і речі, яких я навчилася дорогою.',
     notesIntro: 'Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє.',
     support: 'Якщо мої тексти вам близькі, ви можете підтримати їх разовими чайовими.', supportCta: 'Підтримати на Ko-fi',
-    contact: 'Написати мені', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
+    contact: 'Написати мені', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
@@ -31,7 +31,7 @@ const ui = {
     storyIntro: 'I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and the things I’ve learned along the way.',
     notesIntro: 'This is where I write about trying to understand and design my own life: what shapes our decisions, how our desires change, why money can mean freedom of choice and how technology is changing the future.',
     support: 'If my writing resonates with you, you can support it with a one-time tip.', supportCta: 'Support me on Ko-fi',
-    contact: 'Write to me', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
+    contact: 'Write to me', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
@@ -42,7 +42,7 @@ const ui = {
     storyIntro: 'Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.',
     notesIntro: 'Qui scrivo di come cerco di capire e progettare la mia vita: che cosa guida le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia cambia il futuro.',
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenere il mio lavoro con una mancia.', supportCta: 'Sostienimi su Ko-fi',
-    contact: 'Scrivimi', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
+    contact: 'Scrivimi', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
@@ -53,7 +53,7 @@ const ui = {
     storyIntro: 'Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути.',
     notesIntro: 'Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее.',
     support: 'Если вам близко то, о чём я пишу, можно поддержать мои тексты разовыми чаевыми.', supportCta: 'Поддержать на Ko-fi',
-    contact: 'Написать мне', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
+    contact: 'Написать мне', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
@@ -73,7 +73,7 @@ const path = (lang, slug) => prefix[lang] + '/' + slug;
 function parse(md) {
   const lines = md.split(/\r?\n\s*\r?\n/).map((l) => l.trim()).filter(Boolean);
   const title = lines.shift().replace(/^#\s+/, '');
-  const kinds = [['## ', 'h2'], ['^ ', 'lead'], ['> ', 'quote'], ['! ', 'strong'], ['~ ', 'aside']];
+  const kinds = [['## ', 'h2'], ['^ ', 'lead'], ['> ', 'quote'], ['! ', 'strong'], ['~ ', 'aside'], ['+ ', 'note']];
   const blocks = lines.map((line) => {
     const hit = kinds.find(([m]) => line.startsWith(m));
     return hit ? { kind: hit[1], text: line.slice(hit[0].length).trim() } : { kind: 'p', text: line };
@@ -85,6 +85,18 @@ function parse(md) {
 const renderBlock = ({ kind, text }) => kind === 'h2'
   ? '<h2>' + esc(text) + '</h2>'
   : '<p' + (kind === 'p' ? '' : ' class="essay-' + kind + '"') + '>' + esc(text) + '</p>';
+
+
+function renderBody(blocks, lang) {
+  const body = blocks.filter((b) => b.kind !== 'note').map(renderBlock).join('\n    ');
+  const notes = blocks.filter((b) => b.kind === 'note');
+  if (!notes.length) return body;
+  return body + `
+    <aside class="margin-notes" aria-label="${esc(ui[lang].notesTitle)}">
+      <p class="mn-title"><span aria-hidden="true">✎</span> ${esc(ui[lang].notesTitle)}</p>
+      <ol>${notes.map((n, i) => `<li><span class="mn-num">${String(i + 1).padStart(2, '0')}</span><span>${esc(n.text)}</span></li>`).join('')}</ol>
+    </aside>`;
+}
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
@@ -109,7 +121,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${origin}/assets/images/rav-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/diary.css?v=3">
+<link rel="stylesheet" href="/diary.css?v=4">
 </head>
 <body>`;
 }
@@ -215,7 +227,7 @@ for (const lang of langs) {
     <p class="byline">${esc(t.author)}</p>
   </header>
   <article class="essay-body">
-    ${page.blocks.map(renderBlock).join('\n    ')}
+    ${renderBody(page.blocks, lang)}
   </article>
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
     ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
