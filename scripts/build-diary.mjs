@@ -111,7 +111,7 @@ function head({ lang, title, description, canonical, alternates, type, image = o
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${href}">`).join('\n')}
-<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <meta name="theme-color" content="#a9c5e2">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="Marina Ravliuk">
