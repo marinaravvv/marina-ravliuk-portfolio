@@ -24,7 +24,7 @@ const translations = {
     journalSupportText: "If my writing or independent work is useful to you, you can support it with a voluntary tip.", journalSupportCta: "Support my work",
     contactKicker: "A GOOD PLACE TO START", contactTitle: "What is taking<br />too much <em>human time?</em>",
     contactText: "Tell me what your team is trying to improve. We can start with the process and decide together whether AI or automation belongs in the answer.",
-    contactCta: "Tell me about the challenge", footerLine: "Independent AI Agents & Automation Developer · Milano, Italy", footerCredit: "Created in Milan with care."
+    contactCta: "Tell me about the challenge", footerLine: "independent AI Agents & Automation Developer · Milano, Italy", footerCredit: "Created in Milan with care."
   },
   it: {
     navServices: "Servizi", navApproach: "Metodo", navJournal: "Diario", navCta: "Parliamo del progetto",
@@ -51,7 +51,7 @@ const translations = {
     journalSupportText: "Se i miei testi o il mio lavoro indipendente ti sono utili, puoi sostenerli con una mancia facoltativa.", journalSupportCta: "Sostieni il mio lavoro",
     contactKicker: "UN BUON PUNTO DI PARTENZA", contactTitle: "Quale attività<br />ti ruba troppo <em>tempo?</em>",
     contactText: "Raccontami cosa vuole migliorare il tuo team. Possiamo partire dal processo e capire insieme se AI o automazione fanno davvero al caso tuo.",
-    contactCta: "Parliamo della sfida", footerLine: "Sviluppatrice indipendente di agenti AI e automazioni · Milano, Italia", footerCredit: "Creato a Milano con cura."
+    contactCta: "Parliamo della sfida", footerLine: "sviluppatrice indipendente di agenti AI e automazioni · Milano, Italia", footerCredit: "Creato a Milano con cura."
   }
 };
 
@@ -68,7 +68,7 @@ translations.uk = {
   journalTopicTwoLabel: "ЛЮДИ · СИСТЕМИ", journalTopicTwoTitle: "Людський бік змін у роботі.", journalTopicTwoText: "Спостереження про увагу, психологію та щоденні рішення, які визначають, як нові технології входять у наше життя.",
   journalTopicThreeLabel: "НАВЧАННЯ · ЗМІНИ", journalTopicThreeTitle: "Робочий зошит для ідей у процесі.", journalTopicThreeText: "Особисті нотатки про навчання, стратегію, переосмислення себе й розуміння світу, який ми створюємо.",
   journalSupportText: "Якщо мої тексти чи незалежна робота стали тобі в пригоді, можна підтримати їх добровільною чайовою.", journalSupportCta: "Підтримати мою роботу",
-  contactKicker: "З ЧОГО ПОЧАТИ", contactTitle: "На що йде забагато<br /><em>людського часу?</em>", contactText: "Розкажіть, що ваша команда хоче покращити. Почнемо з процесу й разом з’ясуємо, чи допоможуть тут AI або автоматизація.", contactCta: "Розкажіть про задачу", footerLine: "Independent AI Agents & Automation Developer · Мілан, Італія", footerCredit: "Створено в Мілані з увагою до деталей."
+  contactKicker: "З ЧОГО ПОЧАТИ", contactTitle: "На що йде забагато<br /><em>людського часу?</em>", contactText: "Розкажіть, що ваша команда хоче покращити. Почнемо з процесу й разом з’ясуємо, чи допоможуть тут AI або автоматизація.", contactCta: "Розкажіть про задачу", footerLine: "independent AI Agents & Automation Developer · Мілан, Італія", footerCredit: "Створено в Мілані з увагою до деталей."
 };
 
 translations.ru = {
@@ -84,7 +84,7 @@ translations.ru = {
   journalTopicTwoLabel: "ЛЮДИ · СИСТЕМЫ", journalTopicTwoTitle: "Человеческая сторона перемен в работе.", journalTopicTwoText: "Наблюдения о внимании, психологии и повседневных решениях, которые определяют, как новые технологии входят в нашу жизнь.",
   journalTopicThreeLabel: "ОБУЧЕНИЕ · ИЗМЕНЕНИЯ", journalTopicThreeTitle: "Рабочая тетрадь для идей в процессе.", journalTopicThreeText: "Личные заметки об обучении, стратегии, переосмыслении себя и понимании мира, который мы создаём.",
   journalSupportText: "Если мои тексты или независимая работа оказались полезны, их можно поддержать добровольными чаевыми.", journalSupportCta: "Поддержать мою работу",
-  contactKicker: "С ЧЕГО НАЧАТЬ", contactTitle: "На что уходит слишком<br /><em>много времени людей?</em>", contactText: "Расскажите, что ваша команда хочет улучшить. Начнём с процесса и вместе решим, помогут ли здесь AI или автоматизация.", contactCta: "Расскажите о задаче", footerLine: "Independent AI Agents & Automation Developer · Милан, Италия", footerCredit: "Создано в Милане с вниманием к деталям."
+  contactKicker: "С ЧЕГО НАЧАТЬ", contactTitle: "На что уходит слишком<br /><em>много времени людей?</em>", contactText: "Расскажите, что ваша команда хочет улучшить. Начнём с процесса и вместе решим, помогут ли здесь AI или автоматизация.", contactCta: "Расскажите о задаче", footerLine: "independent AI Agents & Automation Developer · Милан, Италия", footerCredit: "Создано в Милане с вниманием к деталям."
 };
 
 translations.en.languageLabel = "Language";
@@ -150,7 +150,7 @@ Object.assign(translations.uk, {
   quote: "Для мене важливо не просто створити AI-рішення, а зрозуміти, чи справді воно допомагає людям у щоденній роботі.",
   contactTitle: "Що у вашій команді<br />забирає забагато <em>часу?</em>",
   contactText: "Розкажіть, яка задача повторюється або гальмує роботу команди. Разом з’ясуємо, чи допоможуть тут AI, автоматизація або інтеграції.",
-  contactCta: "Обговорити задачу", footerLine: "Незалежна розробниця AI-агентів та автоматизацій · Мілан, Італія"
+  contactCta: "Обговорити задачу", footerLine: "незалежна розробниця AI-агентів та автоматизацій · Мілан, Італія"
 });
 
 Object.assign(translations.ru, {
@@ -176,7 +176,7 @@ Object.assign(translations.ru, {
   quote: "Для меня важно не просто создать AI-решение, а понять, действительно ли оно помогает людям в повседневной работе.",
   contactTitle: "Что в работе команды<br />отнимает слишком много <em>времени?</em>",
   contactText: "Расскажите, какие задачи повторяются или замедляют команду. Вместе определим, помогут ли здесь AI, автоматизация или интеграции.",
-  contactCta: "Обсудить задачу", footerLine: "Независимая разработчица AI-агентов и автоматизаций · Милан, Италия"
+  contactCta: "Обсудить задачу", footerLine: "независимая разработчица AI-агентов и автоматизаций · Милан, Италия"
 });
 
 Object.assign(translations.en, {
@@ -285,23 +285,23 @@ Object.assign(translations.it, {personalJournal: "Leggi il diario ↗"});
 // Final copy layer: no fixed city in role lines, no long dashes, Milan only in the sign-off.
 Object.assign(translations.uk, {
   eyebrow: "Незалежна розробниця AI-агентів та автоматизацій",
-  footerLine: "З Мілана з любов’ю,", footerSign: "ваша Марина", footerKicker: "Листівка",
+  footerLine: "з Мілана з любов’ю,", footerSign: "ваша Марина", footerKicker: "Листівка",
   aboutText: "Я Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
   metaDescription: "Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи."
 });
 Object.assign(translations.en, {
   eyebrow: "Independent AI Agents & Automation Developer",
-  footerLine: "From Milan, with love,", footerSign: "yours, Marina", footerKicker: "A postcard",
+  footerLine: "from Milan, with love,", footerSign: "yours, Marina", footerKicker: "A postcard",
   metaDescription: "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer working with teams internationally."
 });
 Object.assign(translations.it, {
   eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni",
-  footerLine: "Da Milano, con amore,", footerSign: "la vostra Marina", footerKicker: "Una cartolina",
+  footerLine: "da Milano, con amore,", footerSign: "la vostra Marina", footerKicker: "Una cartolina",
   metaDescription: "Marina Ravliuk, sviluppatrice indipendente. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali."
 });
 Object.assign(translations.ru, {
   eyebrow: "Независимая разработчица AI-агентов и автоматизаций",
-  footerLine: "Из Милана с любовью,", footerSign: "ваша Марина", footerKicker: "Открытка",
+  footerLine: "из Милана с любовью,", footerSign: "ваша Марина", footerKicker: "Открытка",
   aboutText: "Я Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
   metaDescription: "Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. Создаю AI-агентов и цифровые системы, автоматизирую бизнес-процессы."
 });

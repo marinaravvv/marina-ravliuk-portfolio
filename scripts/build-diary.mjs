@@ -20,7 +20,7 @@ const ui = {
     storyIntro: 'Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, відкриття і речі, яких я навчилася дорогою.',
     notesIntro: 'Тут я записую, як намагаюся зрозуміти й спроєктувати власне життя: що формує наші рішення, як змінюються бажання, чому гроші дають свободу вибору і як технології впливають на майбутнє.',
     support: 'Якщо мої тексти вам близькі, можете пригостити мене кавою.', supportCta: 'Пригостити кавою',
-    contact: 'Написати мені', floatSupport: 'Пригостити кавою', pfKicker: 'Листівка', pfLine: 'З Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
+    contact: 'Написати мені', floatSupport: 'Пригостити кавою', pfKicker: 'Листівка', pfLine: 'з Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Інженерні нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
@@ -31,7 +31,7 @@ const ui = {
     storyIntro: 'I’ve wanted to let you get to know me a little better and share the stories that make up my life. There are difficult turns, of course, but also dreams, small wins, discoveries and the things I’ve learned along the way.',
     notesIntro: 'This is where I write about trying to understand and design my own life: what shapes our decisions, how our desires change, why money can mean freedom of choice and how technology is changing the future.',
     support: 'If my writing resonates with you, you can buy me a coffee.', supportCta: 'Buy me a coffee',
-    contact: 'Write to me', floatSupport: 'Buy me a coffee', pfKicker: 'A postcard', pfLine: 'From Milan, with love,', pfSign: 'yours, Marina', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
+    contact: 'Write to me', floatSupport: 'Buy me a coffee', pfKicker: 'A postcard', pfLine: 'from Milan, with love,', pfSign: 'yours, Marina', notesTitle: 'Engineering notes from the margin', chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
@@ -42,7 +42,7 @@ const ui = {
     storyIntro: 'Da tempo volevo farmi conoscere un po’ meglio e condividere le storie che compongono la mia vita. Ci sono momenti difficili, certo, ma anche sogni, piccole vittorie, scoperte e tutto quello che ho imparato lungo la strada.',
     notesIntro: 'Qui scrivo di come cerco di capire e progettare la mia vita: che cosa guida le nostre decisioni, come cambiano i desideri, perché il denaro può dare libertà di scelta e in che modo la tecnologia cambia il futuro.',
     support: 'Se ti ritrovi in quello che scrivo, puoi offrirmi un caffè.', supportCta: 'Offrimi un caffè',
-    contact: 'Scrivimi', floatSupport: 'Offrimi un caffè', pfKicker: 'Una cartolina', pfLine: 'Da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
+    contact: 'Scrivimi', floatSupport: 'Offrimi un caffè', pfKicker: 'Una cartolina', pfLine: 'da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: 'Note di progetto a margine', chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
@@ -53,7 +53,7 @@ const ui = {
     storyIntro: 'Мне давно хотелось познакомиться с вами поближе и поделиться историями, из которых складывается моя жизнь. Здесь есть непростые повороты, но также мечты, маленькие победы, открытия и то, чему я научилась в пути.',
     notesIntro: 'Здесь я пишу о том, как пытаюсь понять и выстроить собственную жизнь: что влияет на наши решения, как меняются желания, почему деньги дают свободу выбора и как технологии меняют будущее.',
     support: 'Если вам близко то, о чём я пишу, можете угостить меня кофе.', supportCta: 'Угостить кофе',
-    contact: 'Написать мне', floatSupport: 'Угостить кофе', pfKicker: 'Открытка', pfLine: 'Из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
+    contact: 'Написать мне', floatSupport: 'Угостить кофе', pfKicker: 'Открытка', pfLine: 'из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: 'Инженерные заметки на полях', chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
@@ -121,7 +121,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/footer.css?v=9">
+<link rel="stylesheet" href="/footer.css?v=10">
 <link rel="stylesheet" href="/diary.css?v=8">
 </head>
 <body>`;
