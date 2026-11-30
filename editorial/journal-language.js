@@ -220,7 +220,8 @@ if (index < 0) {
   const sections = {uk:["Познайомимося ближче?","Мої спостереження"],en:["Shall we get to know each other?","Things I notice"],it:["Ci conosciamo meglio?","Quello che noto"],ru:["Давайте познакомимся ближе?","Мои наблюдения"]};
   document.querySelector("[data-story-section]").textContent = sections[lang][0];
   document.querySelector("[data-notes-section]").textContent = sections[lang][1];
-  document.querySelector("#write-essay").textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
+  const writeEssay = document.querySelector("#write-essay");
+  if (writeEssay) writeEssay.textContent = {uk:"Написати статтю ↗",en:"Write an essay ↗",it:"Scrivi un articolo ↗",ru:"Написать статью ↗"}[lang];
   heading.nextElementSibling.textContent = intro;
   const storyIntro = {
     uk: "Я давно хотіла познайомитися з вами ближче й поділитися історіями, з яких складається моє життя. Тут є не лише складні повороти, а й мрії, маленькі перемоги, цікаві відкриття та речі, яких я навчилася дорогою.",
