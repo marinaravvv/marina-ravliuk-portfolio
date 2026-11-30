@@ -291,12 +291,12 @@ Object.assign(translations.uk, {
 });
 Object.assign(translations.en, {
   eyebrow: "Independent AI Agents & Automation Developer",
-  footerLine: "From Milan, with love,", footerSign: "Marina", footerKicker: "A postcard",
+  footerLine: "From Milan, with love,", footerSign: "yours, Marina", footerKicker: "A postcard",
   metaDescription: "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer working with teams internationally."
 });
 Object.assign(translations.it, {
   eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni",
-  footerLine: "Da Milano, con amore,", footerSign: "Marina", footerKicker: "Una cartolina",
+  footerLine: "Da Milano, con amore,", footerSign: "la vostra Marina", footerKicker: "Una cartolina",
   metaDescription: "Marina Ravliuk, sviluppatrice indipendente. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali."
 });
 Object.assign(translations.ru, {
