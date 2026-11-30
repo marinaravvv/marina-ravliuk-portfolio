@@ -2,9 +2,9 @@
 .mini-foot{padding:clamp(36px,5vw,56px) clamp(20px,6.8vw,112px) 22px;background:#f6f2ea;color:#302219;border-top:1px solid #d9cbbd;font-family:Manrope,Arial,sans-serif;text-align:center}
 .mf-row{display:flex;flex-direction:column;align-items:center;gap:18px}
 .mf-sign{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0}
-.mf-mark{font:800 13px/1 Montserrat,Arial,sans-serif;letter-spacing:.18em;color:#302219;text-decoration:none}
-.mf-mark em{font:italic 400 1.2em/1 Playfair,Georgia,serif;letter-spacing:0;color:#365774}
-.mf-sign > span{font:italic 400 clamp(20px,2.2vw,26px)/1.3 Playfair,Georgia,serif;color:#302219}
+.mf-mark{font:800 clamp(26px,3.2vw,38px)/1 Montserrat,Arial,sans-serif;letter-spacing:-.03em;color:#302219;text-decoration:none}
+.mf-mark em{font:italic 400 1.08em/1 Playfair,Georgia,serif;letter-spacing:-.02em;color:#365774}
+.mf-sign > span{font:italic 400 clamp(15px,1.5vw,17px)/1.4 Playfair,Georgia,serif;color:#4a3428}
 .mf-nav{display:flex;gap:22px;font-size:13px;letter-spacing:.04em}
 .mf-nav a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
 .mf-nav a:hover{border-bottom-color:#a9c5e2}

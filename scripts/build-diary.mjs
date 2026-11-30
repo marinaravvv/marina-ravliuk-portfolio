@@ -122,7 +122,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/footer.css?v=6">
+<link rel="stylesheet" href="/footer.css?v=7">
 <link rel="stylesheet" href="/diary.css?v=8">
 </head>
 <body>`;
