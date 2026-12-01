@@ -465,3 +465,4 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .cf-wa{font:500 13px/1.4 Manrope,Arial,sans-serif;color:#302219;text-decoration:underline;text-decoration-color:rgba(48,34,25,.4);text-underline-offset:4px}
 .cf-status{grid-column:1/-1;margin:0;font:500 14px/1.5 Manrope,Arial,sans-serif;color:#302219;min-height:1em}
 @media(max-width:760px){.contact-form{grid-template-columns:1fr}}
+.case-head h3 a{color:inherit;text-decoration:none}.case-head h3 a:hover{color:#365774}
