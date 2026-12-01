@@ -450,3 +450,6 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .case-body dt{font:600 10px/1.9 Manrope,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4a3428;opacity:.75}
 .case-body dd{margin:0;font-size:13px;line-height:1.6;color:#302219}
 @media(max-width:760px){.case-item{grid-template-columns:1fr;gap:16px}.case-item .service-index{display:none}.case-body{grid-template-columns:1fr;gap:4px}.case-body dd{margin-bottom:8px}}
+.approach-grid .step-offer{border-top:2px solid #365774}
+.approach-grid .step-offer>span{color:#365774}
+.step-cta{display:inline-block;margin-top:14px;font:600 12px/1.4 Manrope,Arial,sans-serif;color:#365774;text-decoration:underline;text-underline-offset:3px}
