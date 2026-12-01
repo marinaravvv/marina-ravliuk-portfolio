@@ -328,13 +328,13 @@ Object.assign(translations.uk, { lifeCta: "Читати історію", lifeHea
 Object.assign(translations.en, { lifeCta: "Read my story", lifeHeadline: "From a kitchen table <em>to a life I once dreamed of</em>" });
 Object.assign(translations.it, { lifeCta: "Leggi la mia storia", lifeHeadline: "Dalla cucina <em>a una vita che sognavo</em>" });
 Object.assign(translations.ru, { lifeCta: "Читать историю", lifeHeadline: "От кухонного стола <em>к жизни, о которой я мечтала</em>" });
-Object.assign(translations.uk, { doorStoryMeta: "12 розділів", doorNotesKicker: "Нотатки", doorNotesTitle: "Думки про AI, психологію, <em>гроші й зміни</em>", doorNotesMeta: "5 нотаток", floatSupport: "Пригостити кавою" });
+Object.assign(translations.uk, { doorStoryMeta: "12 розділів", doorNotesKicker: "Нотатки", doorNotesTitle: "Думки про AI, психологію, <em>гроші й зміни</em>", doorNotesMeta: "5 нотаток", floatSupport: "Підтримати авторку" });
 Object.assign(translations.uk, { contactWhatsapp: "Написати в WhatsApp" });
-Object.assign(translations.en, { doorStoryMeta: "12 chapters", doorNotesKicker: "Notes", doorNotesTitle: "Thoughts on AI, psychology, <em>money and change</em>", doorNotesMeta: "5 notes", floatSupport: "Buy me a coffee" });
+Object.assign(translations.en, { doorStoryMeta: "12 chapters", doorNotesKicker: "Notes", doorNotesTitle: "Thoughts on AI, psychology, <em>money and change</em>", doorNotesMeta: "5 notes", floatSupport: "Support the author" });
 Object.assign(translations.en, { contactWhatsapp: "Message on WhatsApp" });
-Object.assign(translations.it, { doorStoryMeta: "12 capitoli", doorNotesKicker: "Appunti", doorNotesTitle: "Pensieri su AI, psicologia, <em>denaro e cambiamento</em>", doorNotesMeta: "5 appunti", floatSupport: "Offrimi un caffè" });
+Object.assign(translations.it, { doorStoryMeta: "12 capitoli", doorNotesKicker: "Appunti", doorNotesTitle: "Pensieri su AI, psicologia, <em>denaro e cambiamento</em>", doorNotesMeta: "5 appunti", floatSupport: "Sostieni l’autrice" });
 Object.assign(translations.it, { contactWhatsapp: "Scrivimi su WhatsApp" });
-Object.assign(translations.ru, { doorStoryMeta: "12 глав", doorNotesKicker: "Заметки", doorNotesTitle: "Мысли об AI, психологии, <em>деньгах и переменах</em>", doorNotesMeta: "5 заметок", floatSupport: "Угостить кофе" });
+Object.assign(translations.ru, { doorStoryMeta: "12 глав", doorNotesKicker: "Заметки", doorNotesTitle: "Мысли об AI, психологии, <em>деньгах и переменах</em>", doorNotesMeta: "5 заметок", floatSupport: "Поддержать автора" });
 Object.assign(translations.ru, { contactWhatsapp: "Написать в WhatsApp" });
 const languageSelect = document.querySelector("#language-select");
 const mobileMenu = document.querySelector("#mobile-menu");
