@@ -33,7 +33,7 @@ for (const route of ['', ...Object.keys(pages)]) {
         name: lang === 'uk' || lang === 'ru' ? 'Марина Равлюк' : 'Marina Ravliuk',
         alternateName: ['Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
         url: origin + '/',
-        sameAs: ['https://www.instagram.com/marinaravvv/', 'https://www.threads.com/@marinaravvv', 'https://www.linkedin.com/in/marina-rav-609504b9/', 'https://ko-fi.com/marinaravvv'],
+        sameAs: ['https://www.instagram.com/marinaravvv/', 'https://www.threads.com/@marinaravvv', 'https://www.linkedin.com/in/marina-rav-609504b9/'],
         jobTitle: 'AI Agents & Automation Developer',
         description,
       },

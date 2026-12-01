@@ -16,7 +16,7 @@
 .mf-copy{margin:22px 0 0;font-size:11px;color:#4a3428;opacity:.7}
 .mini-foot a:focus-visible{outline:2px solid #365774;outline-offset:3px}
 
-/* Floating support button (Ko-fi) */
+/* Floating support button (Stripe) */
 .float-support{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:30;display:inline-flex;align-items:center;gap:9px;padding:10px 16px 10px 12px;border:1px solid #302219;border-radius:999px;background:rgb(246 242 234 / 92%);backdrop-filter:blur(8px);color:#302219;font:500 13px/1 Manrope,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 10px 30px -16px rgb(48 34 25 / 50%);transition:background .2s,color .2s,transform .2s}
 .float-support:hover{background:#a9c5e2;transform:translateY(-2px)}
 .float-support svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}

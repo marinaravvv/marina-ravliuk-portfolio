@@ -156,7 +156,7 @@ function footer(lang) {
     ['WhatsApp', 'https://wa.me/393514635461', icons.whatsapp],
     ['Email', 'mailto:info@marinaravliuk.com', icons.mail],
   ].map(([name, href, svg]) => `<a href="${href}" aria-label="${name}" title="${name}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${svg}</a>`).join('');
-  return `<a class="float-support" href="https://ko-fi.com/marinaravvv" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.6 0 2.5M12 3.5c-.6.8.6 1.6 0 2.5"/></svg><span>${esc(t.floatSupport)}</span></a>
+  return `<a class="float-support" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.6 0 2.5M12 3.5c-.6.8.6 1.6 0 2.5"/></svg><span>${esc(t.floatSupport)}</span></a>
 <footer class="mini-foot">
   <div class="mf-row">
     <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARINA <em>Rav</em></a><span>${esc(t.pfLine)} ${esc(t.pfSign)}</span></p>
@@ -172,7 +172,7 @@ function footer(lang) {
 
 const supportBlock = (lang) => `<aside class="support">
   <p>${esc(ui[lang].support)}</p>
-  <a class="support-cta" href="https://ko-fi.com/marinaravvv" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.6 0 2.5M12 3.5c-.6.8.6 1.6 0 2.5"/></svg>${esc(ui[lang].supportCta)}</a>
+  <a class="support-cta" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.6 0 2.5M12 3.5c-.6.8.6 1.6 0 2.5"/></svg>${esc(ui[lang].supportCta)}</a>
 </aside>`;
 
 const index = JSON.parse(await readFile('content/diary/index.json', 'utf8'));

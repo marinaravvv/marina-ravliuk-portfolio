@@ -7,7 +7,7 @@
   };
   const link = document.createElement("a");
   link.className = "author-support";
-  link.href = "https://ko-fi.com/marinaravvv";
+  link.href = "https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05";
   const icon = document.createElement("span");
   icon.setAttribute("aria-hidden", "true");
   icon.textContent = "↗";
