@@ -22,8 +22,6 @@ That’s why I like to review my desires from time to time and ask myself whethe
 
 I wonder how people’s desires will change when a large part of routine passes to machines. Perhaps we’ll want less speed and more depth, fewer things and more time. Or perhaps the opposite: new desires will appear that we can’t even put into words today. I don’t know. But I like being among those who are watching.
 
-A different view. Different desires.
-
 + Desires have an expiry date, and that’s normal
 
 + Some of our “I want” is borrowed from our surroundings. Check where it came from
