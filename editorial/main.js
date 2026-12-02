@@ -384,6 +384,15 @@ Object.assign(translations.it, {"heroLine1": "Sviluppo sistemi AI", "heroLine2":
 
 Object.assign(translations.ru, {"heroLine1": "Создаю системы с ИИ", "heroLine2": "и веду дневник", "aboutTitle": "Я пришла в ИИ<br /><em>из своего бизнеса</em>", "quote": "Прежде чем предложить ИИ-агента, я хочу понять, как команда работает без него. Иногда нужна сложная автоматизация. А иногда достаточно наладить один плохо организованный процесс.", "contactText": "Расскажите об одной задаче, которая регулярно отнимает время у вашей команды. Обсудим, что можно упростить.", "doorNotesTitle": "О деньгах, привычках<br />и <em>собственных решениях</em>"});
 
+translations.uk.casesLabel = "Кейси";
+translations.en.casesLabel = "Case studies";
+translations.it.casesLabel = "Progetti";
+translations.ru.casesLabel = "Кейсы";
+translations.uk.doorNotesKicker = "Колонка";
+translations.en.doorNotesKicker = "Column";
+translations.it.doorNotesKicker = "Rubrica";
+translations.ru.doorNotesKicker = "Колонка";
+
 function setLanguage(language) {
   const copy = translations[language] || translations.en;
   document.documentElement.lang = language;
@@ -404,6 +413,9 @@ function setLanguage(language) {
   });
   document.querySelectorAll("a[data-diary-notes]").forEach((link) => {
     link.href = diaryRoot + "/journal#notes";
+  });
+  document.querySelectorAll("a[data-cases-path]").forEach((link) => {
+    link.href = diaryRoot + "/cases";
   });
   document.title = copy.pageTitle || translations.en.pageTitle;
   document.querySelector('meta[name="description"]').content = copy.metaDescription || translations.en.metaDescription;

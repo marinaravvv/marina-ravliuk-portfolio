@@ -1,8 +1,3 @@
-@font-face{font-family:Manrope;src:url('assets/fonts/Manrope-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:Manrope;src:url('assets/fonts/Manrope-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
-@font-face{font-family:Montserrat;src:url('assets/fonts/Montserrat-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
-@font-face{font-family:Playfair;src:url('assets/fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
-:root{--chocolate:#302219;--brown:#4a3428;--milk:#f6f2ea;--cream:#f0e9dd;--powder:#a9c5e2;--caramel:#b28a62;--serif:Playfair,Georgia,serif;--sans:Manrope,Arial,sans-serif;--display:Montserrat,Arial,sans-serif;--pad:clamp(24px,6.8vw,112px);--max:1440px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--milk);color:var(--chocolate);font:400 15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
@@ -465,3 +460,16 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .cf-wa{font:500 13px/1.4 Manrope,Arial,sans-serif;color:#302219;text-decoration:underline;text-decoration-color:rgba(48,34,25,.4);text-underline-offset:4px}
 .cf-status{grid-column:1/-1;margin:0;font:500 14px/1.5 Manrope,Arial,sans-serif;color:#302219;min-height:1em}
 @media(max-width:760px){.contact-form{grid-template-columns:1fr}}
+
+/* Editorial details shared with the diary. */
+.door-k{color:var(--blue-ink)}
+.door{border-color:var(--line)}
+.door:hover,.door:focus-visible{border-top-color:var(--blue-ink)}
+.work-cases-link{
+  display:inline-flex;align-items:center;gap:14px;min-height:44px;
+  padding:8px 16px;border:1px solid currentColor;border-radius:999px;
+  color:var(--chocolate);font:500 13px/1.3 var(--sans);text-decoration:none;
+}
+.work-cases-link:hover{background:var(--milk)}
+.work-cases-link:focus-visible{outline:2px solid var(--blue-ink);outline-offset:3px}
+.services-footnote{flex-wrap:wrap}

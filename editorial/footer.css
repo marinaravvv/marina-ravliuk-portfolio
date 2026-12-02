@@ -1,5 +1,5 @@
 /* Shared minimal footer, centred */
-.mini-foot{padding:clamp(36px,5vw,56px) clamp(20px,6.8vw,112px) 22px;background:#f6f2ea;color:#302219;border-top:1px solid #d9cbbd;font-family:Manrope,Arial,sans-serif;text-align:center}
+.mini-foot{padding:clamp(36px,5vw,56px) clamp(20px,6.8vw,112px) 22px;background:var(--milk);color:var(--chocolate);border-top:1px solid var(--line);font-family:var(--sans);text-align:center}
 .mf-row{display:flex;flex-direction:column;align-items:center;gap:18px}
 .mf-sign{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0}
 .mf-mark{font:800 clamp(26px,3.2vw,38px)/1 Montserrat,Arial,sans-serif;letter-spacing:-.03em;color:#302219;text-decoration:none}
@@ -16,11 +16,19 @@
 .mf-copy{margin:22px 0 0;font-size:11px;color:#4a3428;opacity:.7}
 .mini-foot a:focus-visible{outline:2px solid #365774;outline-offset:3px}
 
-/* Floating support button (Stripe) */
-.float-support{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:30;display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid #302219;border-radius:999px;background:rgb(246 242 234 / 92%);backdrop-filter:blur(8px);color:#302219;font:500 13px/1 Manrope,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 10px 30px -16px rgb(48 34 25 / 50%);transition:background .2s,color .2s,transform .2s}
-.float-support:hover{background:#a9c5e2;transform:translateY(-2px)}
-.float-support svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-@media (max-width:760px){.float-support{padding:10px 15px;font-size:12px}}
+/* Keep the same support link available throughout the visit. */
+.float-support{
+  position:fixed;inset:auto max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) auto;
+  z-index:30;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:calc(100vw - 28px);
+  padding:10px 18px;border:1px solid var(--chocolate);border-radius:999px;
+  background:var(--chocolate);color:var(--milk);font:500 13px/1.25 var(--sans);
+  text-align:center;text-decoration:none;box-shadow:0 6px 20px rgb(48 34 25 / 22%);
+  transition:background .2s,color .2s,box-shadow .2s;
+}
+.float-support:hover{background:var(--powder);color:var(--chocolate)}
+.float-support:focus-visible{outline:2px solid var(--blue-ink);outline-offset:3px}
+body:has(.float-support) .mini-foot{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+@media (max-width:760px){.float-support{padding-inline:14px;font-size:12px}}
 @media print{.float-support{display:none}}
 .mf-sign > span{quotes:"«" "»"}
 :lang(en) .mf-sign > span{quotes:"“" "”"}

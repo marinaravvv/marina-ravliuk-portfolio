@@ -52,3 +52,4 @@ for (const route of ['', ...Object.keys(pages)]) {
   await writeFile(route ? 'dist/' + route + '/index.html' : 'dist/index.html', localized);
 }
 
+await import('./build-cases-preview.mjs');

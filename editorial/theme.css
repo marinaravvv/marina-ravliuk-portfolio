@@ -1,0 +1,20 @@
+@font-face{font-family:Manrope;src:url('/assets/fonts/Manrope-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url('/assets/fonts/Manrope-Medium.ttf') format('truetype');font-weight:500 700;font-display:swap}
+@font-face{font-family:Montserrat;src:url('/assets/fonts/Montserrat-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:Playfair;src:url('/assets/fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+
+:root {
+  --chocolate:#302219;
+  --brown:#4a3428;
+  --milk:#f6f2ea;
+  --cream:#f0e9dd;
+  --powder:#a9c5e2;
+  --blue-ink:#365774;
+  --caramel:#b28a62;
+  --line:#d9cbbd;
+  --serif:Playfair,Georgia,serif;
+  --sans:Manrope,Arial,sans-serif;
+  --display:Montserrat,Arial,sans-serif;
+  --pad:clamp(20px,6.8vw,112px);
+  --max:1440px;
+}

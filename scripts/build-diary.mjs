@@ -58,6 +58,13 @@ const ui = {
 };
 
 
+const column = {
+  uk: { name: 'Колонка', featured: 'З чого почати', read: 'Читати', archive: 'Усі тексти колонки' },
+  en: { name: 'Column', featured: 'Start here', read: 'Read', archive: 'All column pieces' },
+  it: { name: 'Rubrica', featured: 'Da dove cominciare', read: 'Leggi', archive: 'Tutti i testi della rubrica' },
+  ru: { name: 'Колонка', featured: 'С чего начать', read: 'Читать', archive: 'Все тексты колонки' },
+};
+
 const themes = {
   uk: { roots: 'Коріння', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
   en: { roots: 'Roots', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
@@ -121,8 +128,9 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/footer.css?v=11">
-<link rel="stylesheet" href="/diary.css?v=9">
+<link rel="stylesheet" href="/theme.css?v=1">
+<link rel="stylesheet" href="/footer.css?v=12">
+<link rel="stylesheet" href="/diary.css?v=11">
 </head>
 <body>`;
 }
@@ -156,7 +164,7 @@ function footer(lang) {
     ['WhatsApp', 'https://wa.me/393514635461', icons.whatsapp],
     ['Email', 'mailto:info@marinaravliuk.com', icons.mail],
   ].map(([name, href, svg]) => `<a href="${href}" aria-label="${name}" title="${name}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${svg}</a>`).join('');
-  return `<a class="float-support" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" rel="noopener"><span>${esc(t.floatSupport)}</span></a>
+  return `<a class="float-support" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" target="_blank" rel="noopener noreferrer"><span>${esc(t.floatSupport)}</span></a>
 <footer class="mini-foot">
   <div class="mf-row">
     <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARINA <em>Rav</em></a><span>${esc(t.pfLine)} ${esc(t.pfSign)}</span></p>
@@ -187,11 +195,13 @@ for (const item of index) {
 }
 const story = entries.filter((e) => e.section === 'story');
 const notes = entries.filter((e) => e.section === 'notes');
+const featuredNote = notes.find((entry) => entry.slug === 'tsina-moho-chasu') ?? notes[0];
 const sitemap = [];
 
 for (const lang of langs) {
   await mkdir('dist' + prefix[lang], { recursive: true });
   const t = ui[lang];
+  const c = column[lang];
 
   for (const entry of entries) {
     const page = entry.versions[lang];
@@ -211,7 +221,7 @@ for (const lang of langs) {
     alternates.push(['x-default', url(entry.available.includes('en') ? 'en' : 'uk', entry.slug)]);
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
-      : t.notes;
+      : c.name;
     const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg` })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
@@ -221,7 +231,7 @@ for (const lang of langs) {
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
     <p class="theme">${esc(themes[lang][entry.theme])}</p>
     <h1>${esc(page.title)}</h1>
-    <p class="byline">${esc(t.author)}</p>
+    <p class="byline">${esc(t.author)} <span aria-hidden="true">·</span> ${page.minutes} ${esc(t.minutes)}</p>
   </header>
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
@@ -231,7 +241,7 @@ for (const lang of langs) {
     ${next ? `<a class="chapter-next" href="${next.href}"><small>${next.num} · ${esc(t.next)} →</small><em>${esc(next.theme)}</em><strong>${esc(next.title)}</strong></a>` : '<span></span>'}
   </nav>` : ''}
   ${supportBlock(lang)}
-  <p class="back"><a href="${path(lang, 'journal')}">← ${esc(t.all)}</a></p>
+  <p class="back"><a href="${path(lang, 'journal')}${entry.section === 'notes' ? '#notes' : '#story'}">← ${esc(entry.section === 'notes' ? c.archive : t.all)}</a></p>
 </main>
 <script>addEventListener('scroll',()=>{const d=document.documentElement;document.querySelector('.progress span').style.transform='scaleX('+Math.min(1,d.scrollTop/((d.scrollHeight-d.clientHeight)||1))+')'},{passive:true})</script>
 ` + footer(lang);
@@ -251,6 +261,9 @@ for (const lang of langs) {
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
     return `<li><a href="${path(l, e.slug)}"><span class="tag">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 140))}</span><span class="m">→</span></a></li>`;
   };
+  const featured = featuredNote.versions[pick(featuredNote)];
+  const featuredLead = featured.blocks.find((block) => block.kind === 'lead') ?? featured.blocks[0];
+  const featuredPath = path(pick(featuredNote), featuredNote.slug);
   const alternates = langs.map((l) => [l, url(l, 'journal')]);
   alternates.push(['x-default', url('en', 'journal')]);
   const journal = head({ lang, title: t.title, description: clip(t.intro + ' ' + t.storyIntro), canonical: url(lang, 'journal'), alternates, type: 'website' })
@@ -262,18 +275,24 @@ for (const lang of langs) {
     <h1>${esc(t.diary)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
+  <section class="column-section" id="notes" aria-labelledby="column-title">
+    <div class="column-heading">
+      <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
+      <p class="shelf-intro">${esc(t.notesIntro)}</p>
+    </div>
+    <a class="column-feature" href="${featuredPath}">
+      <span class="kicker">${esc(c.featured)} · ${esc(themes[lang][featuredNote.theme])}</span>
+      <h3>${esc(featured.title)}</h3>
+      <p>${esc(clip(featuredLead.text, 175))}</p>
+      <span class="column-action">${esc(c.read)} <span aria-hidden="true">→</span></span>
+    </a>
+    <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>
+  </section>
   <details class="shelf" id="story">
     <summary><span class="shelf-title">${esc(t.story)}</span><span class="shelf-count">${story.length} ${esc(t.chapters)}</span><span class="shelf-icon" aria-hidden="true"></span></summary>
     <div class="shelf-body">
       <p class="shelf-intro">${esc(t.storyIntro)}</p>
       <ol class="timeline">${story.map(chapter).join('')}</ol>
-    </div>
-  </details>
-  <details class="shelf" id="notes">
-    <summary><span class="shelf-title">${esc(t.notes)}</span><span class="shelf-count">${notes.length} ${esc(t.notesCount)}</span><span class="shelf-icon" aria-hidden="true"></span></summary>
-    <div class="shelf-body">
-      <p class="shelf-intro">${esc(t.notesIntro)}</p>
-      <ul class="cards">${notes.map(card).join('')}</ul>
     </div>
   </details>
 <script>if(location.hash){const d=document.querySelector(location.hash);if(d&&d.tagName==='DETAILS')d.open=true}</script>
