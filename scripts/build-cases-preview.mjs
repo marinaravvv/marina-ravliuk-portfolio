@@ -61,4 +61,3 @@ for (const [lang, page] of Object.entries(pages)) {
 `;
   await writeFile('dist' + page.path + '/cases.html', html);
 }
-
