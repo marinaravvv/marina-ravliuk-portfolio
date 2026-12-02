@@ -4,11 +4,11 @@
 
 In my head I’m a chess player who sees ten moves ahead. At seven in the morning the whole game comes down to one move: do I get up, or hit snooze?
 
-## What can change in ten years
+## What can I change about myself in ten years?
 
-> What could I really change about myself in ten years?
+I wonder if I can change the way I think and how I react to everyday things.
 
-Not just change a haircut, a country or a profession, but change the way they think, their habits, reactions, behaviour, surroundings and their very attitude to the world. I have already changed countries, and I can tell you: that’s the easy part. Suitcases move faster than reactions.
+I’ve already moved countries. That seems to be the easier part. Suitcases move faster than old reactions.
 
 We learn to manage businesses, money and teams, we create complex technologies, we teach artificial intelligence to perform all kinds of tasks. And yet sometimes we spend years unable to come to an agreement with our own brain.
 
@@ -18,10 +18,6 @@ We learn to manage businesses, money and teams, we create complex technologies, 
 
 So far, all I know about my habits is that a decision I make at night often doesn’t survive until morning. I wonder what would change if I could keep doing the little things long enough.
 
-That’s why I want to study psychology, human and artificial intelligence, economics, technology, history and strategic thinking. To understand why people do what they do, how our decisions are formed and how far we are actually able to steer our own future.
+Sometimes I think a personal AI agent would spot straight away how often I’ve put off a workout. I wonder if I’d listen to it.
 
-Sometimes I imagine having a personal AI agent that knows my habits better than I do. It’d definitely notice I’d put off exercising again. The question is whether I’d listen to it.
-
-> I wonder which version of myself I’ll meet in ten years?
-
-~ And hopefully by then I’ll be exercising regularly.
+For now, tomorrow’s plan is simple: get up when the alarm first goes off.
