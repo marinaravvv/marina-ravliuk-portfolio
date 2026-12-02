@@ -11,7 +11,7 @@
     <link rel="preload" href="assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/theme.css?v=1" />
     <link rel="stylesheet" href="footer.css?v=12" />
-    <link rel="stylesheet" href="styles.css?v=18" />
+    <link rel="stylesheet" href="styles.css?v=19" />
       </head>
   <body>
     <div class="page-shell">
@@ -29,7 +29,7 @@
               <option value="uk">UA</option><option value="ru">RU</option><option value="en" selected>EN</option><option value="it">IT</option>
             </select>
           </label>
-          <a class="header-cta" href="mailto:info@marinaravliuk.com?subject=Project%20enquiry" data-i18n="navCta">Start a conversation <span aria-hidden="true">↗</span></a>
+          <a class="header-cta" href="#project-form" data-i18n="navCta">Start a conversation <span aria-hidden="true">↗</span></a>
         </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n-aria="menuLabel" aria-label="Open menu"><span></span><span></span></button>
       </header>
@@ -38,7 +38,7 @@
         <a href="#about" data-i18n="navAbout">About</a>
         <a href="#approach" data-i18n="navApproach">Approach</a>
         <a href="#journal" data-i18n="navJournal">Diary</a>
-        <a href="mailto:info@marinaravliuk.com?subject=Project%20enquiry" data-i18n="navCta">Start a conversation</a>
+        <a href="#project-form" data-i18n="navCta">Start a conversation</a>
       </div>
 
       <main id="top">
@@ -49,7 +49,7 @@
             <p data-i18n="eyebrow">Independent AI Agents &amp; Automation Developer</p>
             <h2 class="rav-cover-title"><span data-i18n="heroLine1">I build AI systems</span> <em data-i18n="heroLine2">I follow questions further</em></h2>
             <div class="rav-cover-links">
-              <a class="rav-cover-primary" href="#services"><span data-i18n="heroCta">Discuss a project</span> <span aria-hidden="true">↗</span></a>
+              <a class="rav-cover-primary" href="#project-form"><span data-i18n="heroCta">Discuss a project</span> <span aria-hidden="true">↗</span></a>
               <a href="/journal" data-diary-path><span data-i18n="heroSecondary">Read the diary</span> <span aria-hidden="true">→</span></a>
             </div>
           </div>
@@ -92,7 +92,7 @@
               <span class="service-tags" data-i18n="serviceThreeTags">DESIGN · BUILD · SUPPORT</span>
             </article>
           </div>
-          <div class="services-footnote"><span class="blue-line"></span><p data-i18n="servicesFootnote">Every engagement starts with the problem, the people and the data already in place.</p><a class="arrow-link" href="mailto:info@marinaravliuk.com?subject=Project%20enquiry" data-i18n-aria="servicesCtaLabel" aria-label="Discuss your project">↗</a><a class="work-cases-link" href="/cases" data-cases-path hidden><span data-i18n="casesLabel">Case studies</span><span aria-hidden="true">↗</span></a></div>
+          <div class="services-footnote"><span class="blue-line"></span><p data-i18n="servicesFootnote">Every engagement starts with the problem, the people and the data already in place.</p><a class="arrow-link" href="#project-form" data-i18n-aria="servicesCtaLabel" aria-label="Discuss your project">↗</a><a class="work-cases-link" href="/cases" data-cases-path hidden><span data-i18n="casesLabel">Case studies</span><span aria-hidden="true">↗</span></a></div>
         </section>
 
         <section class="approach-section section-pad" id="approach">
@@ -142,7 +142,7 @@
             <div class="section-kicker"><span>05</span><span data-i18n="contactKicker">A GOOD PLACE TO START</span></div>
             <h2 data-i18n="contactTitle">What is taking<br />too much <em>human time?</em></h2>
             <p data-i18n="contactText">Tell me what your team is trying to improve. We can start with the process and decide together whether AI or automation belongs in the answer.</p>
-            <form class="contact-form" data-contact-form novalidate>
+            <form id="project-form" class="contact-form" data-contact-form tabindex="-1" novalidate>
               <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" required maxlength="120"></label>
               <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
               <label class="cf-wide"><span data-i18n="formMessage">What takes too much time?</span><textarea name="message" rows="4" required maxlength="4000"></textarea></label>
@@ -164,7 +164,7 @@
         <p class="mf-copy">© 2026 Marina Ravliuk</p>
       </footer>
     </div>
-    <script src="site-language.js?v=2" defer></script><script src="main.js?v=26" defer></script>
+    <script src="site-language.js?v=2" defer></script><script src="main.js?v=27" defer></script>
     <script src="diary-home.js?v=3" defer></script>
       <script src="contact-form.js?v=1" defer></script>
 </body>

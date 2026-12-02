@@ -417,6 +417,14 @@ function setLanguage(language) {
   document.querySelectorAll("a[data-cases-path]").forEach((link) => {
     link.href = diaryRoot + "/cases";
   });
+  const samePage = location.pathname + location.search;
+  document.querySelectorAll('a[href*="#"]').forEach((link) => {
+    const target = new URL(link.href);
+    const isSamePath = target.pathname.replace(/\/$/, "") === location.pathname.replace(/\/$/, "");
+    if (target.origin === location.origin && isSamePath && target.hash) {
+      link.href = samePage + target.hash;
+    }
+  });
   document.title = copy.pageTitle || translations.en.pageTitle;
   document.querySelector('meta[name="description"]').content = copy.metaDescription || translations.en.metaDescription;
 }
