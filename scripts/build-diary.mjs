@@ -14,44 +14,40 @@ const ui = {
   uk: {
     diary: 'Щоденник', story: 'Моя історія', notes: 'Нотатки', home: 'Головна', work: 'Працювати зі мною',
     prev: 'Попередня частина', next: 'Далі в історії', all: 'Усі тексти щоденника', author: 'Марина Равлюк',
-    minutes: 'хв читання', untranslated: 'укр.', start: 'Почати з першої частини',
+    untranslated: 'укр.', start: 'Почати з першої частини',
     title: 'Щоденник Марини Равлюк', kicker: 'Марина Равлюк',
     intro: 'Тут я пишу про події, які досі обдумую. Про роботу, гроші, переїзди й рішення, після яких життя змінилося.',
     storyIntro: 'Я зібрала дванадцять розділів про дитинство, свою справу, лікування й переїзд. Історія починається в Сокирянах.',
-    notesIntro: 'Тут можна читати в будь-якому порядку. Є текст про сварку в черзі, про ціну моєї роботи й про те, що стається з десятирічним планом о сьомій ранку.',
     support: 'Якщо мої тексти вам близькі, можете підтримати мене.', supportCta: 'Підтримати авторку',
     contact: 'Написати мені', floatSupport: 'Підтримати авторку', pfKicker: 'Листівка', pfLine: 'з Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Нотатки на полях', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
     diary: 'Diary', story: 'My story', notes: 'Notes', home: 'Home', work: 'Work with me',
     prev: 'Previous chapter', next: 'Next in the story', all: 'All diary entries', author: 'Marina Ravliuk',
-    minutes: 'min read', untranslated: 'UA', start: 'Start from the first chapter',
+    untranslated: 'UA', start: 'Start from the first chapter',
     title: 'Marina Ravliuk’s Diary', kicker: "Marina Ravliuk",
     intro: "I write here about things I’m still thinking through. Work, money, moving and the decisions that changed how I live.",
     storyIntro: "Twelve chapters about growing up, running my own business, going through treatment and moving abroad. The story starts in Sokyriany.",
-    notesIntro: "Read these in any order. There’s a piece about an argument in a queue, one about what I charge for my work and one about what happens to a ten-year plan at seven in the morning.",
     support: 'If my writing resonates with you, you can support it.', supportCta: 'Support the author',
     contact: 'Write to me', floatSupport: 'Support the author', pfKicker: 'A postcard', pfLine: 'from Milan, with love,', pfSign: 'yours, Marina', notesTitle: "Notes in the margin", chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
     diary: 'Diario', story: 'La mia storia', notes: 'Appunti', home: 'Home', work: 'Lavora con me',
     prev: 'Capitolo precedente', next: 'Continua la storia', all: 'Tutti i testi del diario', author: 'Marina Ravliuk',
-    minutes: 'min di lettura', untranslated: 'UA', start: 'Inizia dal primo capitolo',
+    untranslated: 'UA', start: 'Inizia dal primo capitolo',
     title: 'Il diario di Marina Ravliuk', kicker: "Marina Ravliuk",
     intro: "Qui scrivo delle cose a cui sto ancora pensando. Il lavoro, i soldi, i traslochi e le decisioni che mi hanno cambiato la vita.",
     storyIntro: "Ho raccolto dodici capitoli sull’infanzia, la mia attività, le cure e il trasferimento. La storia inizia a Sokyriany.",
-    notesIntro: "Puoi leggere questi testi nell’ordine che preferisci. Ce n’è uno su un litigio in fila, uno sul prezzo del mio lavoro e uno su che fine fa un piano decennale alle sette del mattino.",
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenermi.', supportCta: 'Sostieni l’autrice',
     contact: 'Scrivimi', floatSupport: 'Sostieni l’autrice', pfKicker: 'Una cartolina', pfLine: 'da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: "Appunti a margine", chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
     diary: 'Дневник', story: 'Моя история', notes: 'Заметки', home: 'Главная', work: 'Работать со мной',
     prev: 'Предыдущая часть', next: 'Дальше в истории', all: 'Все записи дневника', author: 'Марина Равлюк',
-    minutes: 'мин чтения', untranslated: 'укр.', start: 'Начать с первой части',
+    untranslated: 'укр.', start: 'Начать с первой части',
     title: 'Дневник Марины Равлюк', kicker: "Марина Равлюк",
     intro: "Здесь я пишу о событиях, которые до сих пор обдумываю. О работе, деньгах, переездах и решениях, после которых жизнь изменилась.",
     storyIntro: "Я собрала двенадцать глав о детстве, своём деле, лечении и переезде. История начинается в Сокирянах.",
-    notesIntro: "Эти тексты можно читать в любом порядке. Есть заметка о ссоре в очереди, о цене моей работы и о том, что происходит с десятилетним планом в семь утра.",
     support: 'Если вам близко то, о чём я пишу, можете поддержать меня.', supportCta: 'Поддержать автора',
     contact: 'Написать мне', floatSupport: 'Поддержать автора', pfKicker: 'Открытка', pfLine: 'из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: "Заметки на полях", chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
@@ -59,10 +55,10 @@ const ui = {
 
 
 const column = {
-  uk: { name: 'Колонка', featured: 'З чого почати', read: 'Читати', archive: 'Усі тексти колонки' },
-  en: { name: 'Column', featured: 'Start here', read: 'Read', archive: 'All column pieces' },
-  it: { name: 'Rubrica', featured: 'Da dove cominciare', read: 'Leggi', archive: 'Tutti i testi della rubrica' },
-  ru: { name: 'Колонка', featured: 'С чего начать', read: 'Читать', archive: 'Все тексты колонки' },
+  uk: { name: 'Колонка', featured: 'З колонки', read: 'Читати', archive: 'Усі тексти колонки' },
+  en: { name: 'Column', featured: 'From the column', read: 'Read', archive: 'All column pieces' },
+  it: { name: 'Rubrica', featured: 'Dalla rubrica', read: 'Leggi', archive: 'Tutti i testi della rubrica' },
+  ru: { name: 'Колонка', featured: 'Из колонки', read: 'Читать', archive: 'Все тексты колонки' },
 };
 
 const themes = {
@@ -85,8 +81,7 @@ function parse(md) {
     const hit = kinds.find(([m]) => line.startsWith(m));
     return hit ? { kind: hit[1], text: line.slice(hit[0].length).trim() } : { kind: 'p', text: line };
   });
-  const words = blocks.reduce((n, b) => n + b.text.split(/\s+/).length, title.split(/\s+/).length);
-  return { title, blocks, minutes: Math.max(1, Math.round(words / 200)) };
+  return { title, blocks };
 }
 
 const renderBlock = ({ kind, text }) => kind === 'h2'
@@ -104,6 +99,41 @@ function renderBody(blocks, lang) {
       <ol>${notes.map((n, i) => `<li><span class="mn-num">${String(i + 1).padStart(2, '0')}</span><span>${esc(n.text)}</span></li>`).join('')}</ol>
     </aside>`;
 }
+
+// Whole sentences selected from the entries for the column index.
+const excerpts = {
+  'tsina-moho-chasu': {
+    uk: 'Я назвала ціну за свою роботу й почула: «Ого, дорого».',
+    en: 'I named my price and heard: “Wow, that’s expensive.”',
+    it: 'Ho detto quanto chiedevo per il mio lavoro e mi sono sentita rispondere: «Caspita, è caro».',
+    ru: 'Я назвала цену за свою работу и услышала: «Ого, дорого».',
+  },
+  'hraty-v-dovhu': {
+    uk: 'О сьомій ранку вся партія залежить від одного ходу: встану я чи переставлю будильник.',
+    en: 'At seven in the morning the whole game comes down to one move: do I get up, or hit snooze?',
+    it: 'Alle sette del mattino tutta la partita dipende da una sola mossa: mi alzo o rimando la sveglia?',
+    ru: 'В семь утра вся партия зависит от одного хода: встану я или отложу будильник.',
+  },
+  'sim-dniv': {
+    uk: 'Ну що, синій паспорт повернувся до Італії.',
+    en: 'Well then, the blue passport is back in Italy.',
+    it: 'E niente, il passaporto blu è tornato in Italia.',
+    ru: 'Ну что, синий паспорт вернулся в Италию.',
+  },
+  'shcho-iak-vona-vtomylasia': {
+    uk: 'Конфлікт тривав хвилину, а в голові він крутився вже пів години.',
+    en: 'The argument had lasted a minute. I’d been replaying it for half an hour.',
+    it: 'Il litigio era durato un minuto. Nella mia testa andava avanti da mezz’ora.',
+    ru: 'Ссора длилась минуту, а в голове крутилась уже полчаса.',
+  },
+  'zminy-bazhan': {
+    uk: 'Колись мені хотілося весь час кудись виходити. Тепер іноді весь день чекаю вечора вдома.',
+    en: 'I used to want to go out all the time. Now I sometimes spend the whole day looking forward to an evening at home.',
+    it: 'Una volta volevo uscire in continuazione. Adesso a volte passo la giornata ad aspettare la sera a casa.',
+    ru: 'Раньше мне всё время хотелось куда-нибудь выходить. Теперь я иногда весь день жду вечера дома.',
+  },
+};
+const columnExcerpt = (lang, slug, lead) => excerpts[slug]?.[lang] ?? clip(lead, 145);
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
@@ -231,7 +261,7 @@ for (const lang of langs) {
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
     <p class="theme">${esc(themes[lang][entry.theme])}</p>
     <h1>${esc(page.title)}</h1>
-    <p class="byline">${esc(t.author)} <span aria-hidden="true">·</span> ${page.minutes} ${esc(t.minutes)}</p>
+    <p class="byline">${esc(t.author)}</p>
   </header>
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
@@ -259,7 +289,7 @@ for (const lang of langs) {
   const card = (e) => {
     const l = pick(e); const v = e.versions[l];
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
-    return `<li><a href="${path(l, e.slug)}"><span class="tag">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(clip(lead, 140))}</span><span class="m">→</span></a></li>`;
+    return `<li><a href="${path(l, e.slug)}"><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(columnExcerpt(l, e.slug, lead))}</span><span class="m">→</span></a></li>`;
   };
   const featured = featuredNote.versions[pick(featuredNote)];
   const featuredLead = featured.blocks.find((block) => block.kind === 'lead') ?? featured.blocks[0];
@@ -278,12 +308,11 @@ for (const lang of langs) {
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
-      <p class="shelf-intro">${esc(t.notesIntro)}</p>
     </div>
     <a class="column-feature" href="${featuredPath}">
-      <span class="kicker">${esc(c.featured)} · ${esc(themes[lang][featuredNote.theme])}</span>
+      <span class="kicker">${esc(c.featured)}</span>
       <h3>${esc(featured.title)}</h3>
-      <p>${esc(clip(featuredLead.text, 175))}</p>
+      <p>${esc(columnExcerpt(pick(featuredNote), featuredNote.slug, featuredLead.text))}</p>
       <span class="column-action">${esc(c.read)} <span aria-hidden="true">→</span></span>
     </a>
     <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>

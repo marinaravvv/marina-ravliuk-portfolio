@@ -14,9 +14,7 @@ Impariamo a gestire aziende, soldi e team, creiamo tecnologie complesse, insegni
 
 ! Voglio imparare non solo a reagire alle circostanze, ma a crearle.
 
-## Come impara un modello e come impariamo noi
-
-Mi interessa moltissimo il parallelo tra il modo in cui impara l’intelligenza artificiale e il modo in cui impariamo noi. Un modello non migliora grazie a un’idea geniale, ma grazie a migliaia di piccole correzioni: prova, sbaglia, riceve un segnale, si sposta di un passo. Nessun singolo aggiornamento decide qualcosa. Decidono la direzione e il numero di iterazioni.
+## La mattina dopo
 
 Per ora, delle mie abitudini so questo: una decisione presa la sera spesso non regge fino al mattino. Mi chiedo cosa cambierebbe se riuscissi a ripetere abbastanza a lungo le cose piccole.
 

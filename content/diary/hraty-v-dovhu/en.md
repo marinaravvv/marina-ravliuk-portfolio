@@ -14,9 +14,7 @@ We learn to manage businesses, money and teams, we create complex technologies, 
 
 ! I want to learn not just to react to circumstances, but to create them.
 
-## How a model learns and how we do
-
-I’m very interested in the parallel between how artificial intelligence learns and how we do. A model doesn’t get better from one brilliant idea, but from thousands of small corrections: it tries, gets it wrong, receives a signal, shifts by one step. No single update decides anything. What decides is the direction and the number of iterations.
+## By morning
 
 So far, all I know about my habits is that a decision I make at night often doesn’t survive until morning. I wonder what would change if I could keep doing the little things long enough.
 

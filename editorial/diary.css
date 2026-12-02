@@ -191,8 +191,8 @@ html{scroll-padding-top:7rem;scroll-padding-bottom:6rem}
 
 /* The journal foregrounds the column and keeps the story in reading order. */
 .column-section{margin:0 0 clamp(42px,8vw,78px)}
-.column-heading{display:grid;gap:12px;margin-bottom:24px}
-.column-heading h2,.column-heading p{margin:0}
+.column-heading{margin-bottom:20px}
+.column-heading h2{margin:0}
 .column-feature{
   display:grid;gap:14px;padding:clamp(22px,5vw,46px);
   background:var(--chocolate);color:var(--milk);text-decoration:none;
@@ -207,7 +207,6 @@ html{scroll-padding-top:7rem;scroll-padding-bottom:6rem}
 .column-cards{margin-top:18px;gap:12px}
 .column-cards .tag{letter-spacing:.1em}
 .column-cards .m{padding-top:12px}
-.byline span{margin-inline:4px}
 .essay-body{overflow-wrap:break-word}
 @media (max-width:760px){
   .column-feature{gap:10px}
