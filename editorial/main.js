@@ -11,7 +11,7 @@ const translations = {
     servicesKicker: "HOW I CAN HELP", servicesTitle: "Three ways to make<br />work flow better.", servicesIntro: "One independent partner, from mapping the process to supporting the system after launch.",
     serviceOne: "Purpose-built agents connected to relevant tools and data, with clear boundaries and human oversight.", serviceTwoTitle: "Business Automation<br />& API Integrations", serviceTwo: "Connect tools, reduce repetitive handoffs and make business processes easier to follow.",
     serviceThreeTitle: "AI Systems<br />Development & Care", serviceThree: "From system design and development to testing, launch and ongoing support by agreement.", servicesFootnote: "Every engagement starts with the problem, the people and the data already in place.",
-    approachKicker: "THE WAY I WORK", approachTitle: "From the first question<br />to <em>the day after launch.</em>",
+    approachKicker: "THE WAY I WORK", approachTitle: "From the first question<br />to <em>support after launch.</em>",
     stepOneTitle: "Understand", stepOne: "We start with the work as it happens today: people, steps, tools and friction points.",
     stepTwoTitle: "Map", stepTwo: "Together, we define the role for AI, the data it can use and where a person stays in control.",
     stepThreeTitle: "Build", stepThree: "I develop and test the agreed system, then prepare it for a considered handover or launch.",
@@ -38,7 +38,7 @@ const translations = {
     servicesKicker: "COME POSSO AIUTARTI", servicesTitle: "Tre modi per far<br />scorrere meglio il lavoro.", servicesIntro: "Una partner indipendente, dall’analisi del processo al supporto del sistema dopo il lancio.",
     serviceOne: "Agenti progettati per uno scopo preciso, collegati a strumenti e dati rilevanti, con limiti chiari e supervisione umana.", serviceTwoTitle: "Automazione aziendale<br />e integrazioni API", serviceTwo: "Collego strumenti, riduco i passaggi ripetitivi e rendo i processi più semplici da seguire.",
     serviceThreeTitle: "Sviluppo e cura<br />di sistemi AI", serviceThree: "Dalla progettazione e sviluppo ai test, al lancio e al supporto continuativo, con accordi chiari.", servicesFootnote: "Ogni collaborazione parte dal problema, dalle persone e dai dati già disponibili.",
-    approachKicker: "IL MIO METODO", approachTitle: "Dalla prima domanda<br />al <em>giorno dopo il lancio.</em>",
+    approachKicker: "IL MIO METODO", approachTitle: "Dalla prima domanda<br />all’<em>assistenza dopo il lancio.</em>",
     stepOneTitle: "Capire", stepOne: "Partiamo dal lavoro di oggi: persone, passaggi, strumenti e punti di attrito.",
     stepTwoTitle: "Dare struttura", stepTwo: "Definiamo insieme il ruolo dell’AI, i dati utilizzabili e i punti in cui il controllo resta umano.",
     stepThreeTitle: "Realizzare", stepThree: "Sviluppo e testo il sistema concordato, preparando il passaggio al team o il lancio.",
@@ -184,7 +184,7 @@ Object.assign(translations.en, {
   serviceThreeTitle: "AI Systems<br />Development & Support",
   serviceThree: "I design and build AI systems for a defined need, test them before launch and help support them as the work evolves.",
   servicesCtaLabel: "Discuss your project",
-  contactTitle: "What is taking<br />too much <em>time from your team?</em>",
+  contactTitle: "What takes up<br />too much of <em>your team’s time?</em>",
   contactText: "Tell me which tasks keep repeating or slow your team down. Together, we can see whether AI, automation or integrations can help."
 });
 Object.assign(translations.it, {
