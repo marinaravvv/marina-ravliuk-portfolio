@@ -3,7 +3,7 @@
   "uk": [
     "інженерії власного життя",
     "Щоденник",
-    "Я хотіла познайомитися з вами ближче й поділитися історіями свого життя. Тут є і складні повороти, і мрії, перемоги та відкриття. А ще я пишу про AI, психологію, філософію, гроші й те, як ми змінюємося.",
+    ["Я люблю писати. Іноді про те, що сталося зі мною багато років тому. Іноді про якусь випадкову розмову, після якої не можу перестати думати.", "Тут є історії про бізнес, переїзди, гроші, помилки та рішення, які давалися непросто. А ще мої роздуми про AI, технології, психологію і майбутнє.", "Не кожен текст має висновок. Деякі питання мені просто цікаво досліджувати."],
     "Відкрити щоденник"
   ],
   "en": [
@@ -36,7 +36,14 @@
     const em = document.createElement("em");
     em.textContent = accent;
     title.replaceChildren(name + " ", em);
-    intro.textContent = description;
+    if (Array.isArray(description)) {
+      intro.replaceChildren(description[0]);
+      for (const paragraph of description.slice(1)) {
+        intro.append(document.createElement("br"), document.createElement("br"), paragraph);
+      }
+    } else {
+      intro.textContent = description;
+    }
     link.textContent = action + " →";
   }
 
