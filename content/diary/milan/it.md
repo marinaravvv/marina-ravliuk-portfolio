@@ -2,28 +2,22 @@
 
 ^ Ho visto Milano per la prima volta nel 2022 e volevo tornarci da turista. Nell’estate del 2024 stavo già raccogliendo i documenti e mi preparavo a partire per gli Stati Uniti.
 
-Volevo svegliarmi senza chiedermi se oggi ci sarebbe stato un allarme aereo e come fare in tempo a sbrigare tutto entro sera. L’America, nella mia testa, non era tanto un paese quanto uno stato d’animo: una vita in cui puoi fare progetti oltre la settimana. I cambiamenti nelle politiche migratorie hanno fermato i miei piani. Io e mia figlia siamo rimaste a Milano.
+Volevo svegliarmi senza chiedermi se quel giorno ci sarebbe stato un allarme aereo e come avrei fatto a finire tutto entro sera. Pensando all’America, immaginavo di poter finalmente fare piani che andassero oltre una settimana. I cambiamenti nelle politiche sull’immigrazione hanno fermato quei progetti. Mia figlia e io siamo rimaste a Milano.
 
 Ma credetemi: anche prima dell’America sono comunque volata a Milano. Non so perché. Qualcosa mi attirava qui in modo strano, come se non fosse un caso. Perché proprio Milano? Non una città dove avevo un sacco di conoscenti. Non un altro paese. Nemmeno uno di lingua inglese, che almeno avrebbe avuto un po’ di logica (ah ah). Una risposta ancora non ce l’ho.
 
-È curioso quante volte le decisioni più importanti della nostra vita non le prendiamo noi. Costruiamo un piano dettagliato, e poi una variabile esterna, su cui non abbiamo alcuna influenza, riscrive tutto il percorso. La politica di un altro paese non dipendeva da me. Cosa farne, invece, dipendeva solo da me.
+Mi preparavo a una vita e mi sono ritrovata in un’altra. Sulle decisioni in materia di immigrazione non avevo voce in capitolo. Potevo però decidere cosa fare a Milano da quel momento in poi.
 
 ## La solitudine comincia dalla grammatica
 
-In una città straniera la solitudine a volte comincia da una conversazione qualunque: sai cosa vuoi dire, ma non trovi ancora le parole. Il pensiero è già formato, ma manca l’interfaccia per esprimerlo. Una donna adulta all’improvviso suona come una bambina, e questo colpisce l’autostima più di quanto sembri da fuori.
+In una città che non conosci, la solitudine può cominciare da una conversazione qualsiasi. Sai cosa vuoi dire, ma ti mancano ancora le parole. Mi spiazzava essere adulta e riuscire a malapena a dire le cose più semplici.
 
-Apprezzavo soprattutto le persone accanto a cui potevo stare in silenzio e sentirmi comunque capita. Un silenzio che non c’è bisogno di riempire si è rivelato uno dei test più precisi di vicinanza. È da momenti così che ha cominciato a formarsi la mia sensazione di casa.
+Apprezzavo soprattutto le persone con cui potevo stare in silenzio e sentirmi comunque capita. È da momenti così che Milano ha cominciato a sembrarmi casa.
 
 ! Per me casa è qualcosa di più grande di un indirizzo o di una residenza.
 
-Dentro di me corro ancora. Probabilmente correrò ancora a lungo e continuerò a cercare la mia casa. Ma è proprio qui che per la prima volta ho trovato calma e libertà di agire. Buffo: nel posto dove non avevo mai pensato di vivere. Casa, per me, è la possibilità di rilassarmi, respirare ed essere me stessa. Non un punto sulla mappa, ma uno stato del sistema nervoso in cui finalmente smette di scansionare l’ambiente in cerca di minacce.
+Dentro di me corro ancora. Forse continuerò a farlo e a cercare casa ancora a lungo. Eppure è qui che per la prima volta ho trovato un po’ di pace e la libertà di fare le cose a modo mio. Buffo: proprio dove non avevo mai pensato di vivere.
 
-Credo che le persone del futuro chiederanno meno «di dove sei?» e più «dove stai bene adesso?». Il lavoro diventa da remoto, l’AI traduce le lingue, e molte persone hanno già non uno ma due o tre paesi. In un mondo così, casa non è tanto un luogo quanto un protocollo: un insieme di condizioni in cui puoi tirare il fiato. Il mio lo sto ancora configurando.
+Quando penso a casa, adesso mi chiedo dove mi sento bene in questo momento. Per ora la risposta è quella che non mi sarei aspettata mentre preparavo le valigie per l’America.
 
 > Non so dove vivrò in futuro. So quale sensazione sto cercando.
-
-+ Distingui ciò che dipende da te da ciò che non dipende da te, e investi energia solo nel primo
-
-+ In un paese nuovo la lingua è l’interfaccia verso la tua stessa età adulta
-
-+ Casa è uno stato del sistema nervoso, non un punto sulla mappa

@@ -1,27 +1,21 @@
-# Coffee without taste and the word “stop”
+# When coffee stopped tasting like anything
 
 ^ Work remained the only part of my life I could keep in some kind of order. Children’s classes, camps, trips, celebrations. I even launched a YouTube podcast for educators.
 
-Every project had a day when you had to show up, open the door and begin. The schedule gave me what was missing everywhere else: predictability. My own state barely had a place in that schedule. I was a resource the system consumed but never maintained.
+Every project had a day when I had to show up, unlock the door and get started. It helped to know what came next. The schedule had room for classes and meetings, and very little room for figuring out how I was doing.
 
 I remember how much it meant to me to see two learning centres running, each with its own team. The franchise felt like proof that an idea could grow beyond a single room. But while the business was getting bigger, I was still living as if any pause could destroy everything I had built.
 
-## Routine as support and as a trap
+## When I stopped noticing how tired I was
 
-Routine has a strange property. It holds you up when everything else is falling apart, and then it can quietly take away your ability to stop. What once saved you starts to exploit you. Every survival mechanism has this double nature: it switches on in a crisis, but it doesn’t know when the crisis is over. The philosopher Byung-Chul Han describes the modern person as someone who exploits herself and calls it freedom. It took me years to recognise myself in that description.
+Work kept me going for a long time. Even as it piled up, I kept the same pace. If an hour opened up in my calendar, I found something to fill it with.
 
-I remember morning coffee that had no taste and thoughts that kept going round in circles. It is one of the most honest symptoms of exhaustion: not pain, but the disappearance of taste. You do everything right, and yet it’s as if someone has deleted the feeling from your day.
+I remember my morning coffee tasting of nothing, and my thoughts going round in circles again. The day went to plan. I got everything done and barely felt a thing.
 
 ! I finally allowed myself to say one word out loud: “Stop.”
 
-It took me time to understand that being needed by others all the time doesn’t mean I’m doing well. It’s easy to confuse being needed with being valued. But being needed measures how much you give, not how much you have left.
+It took me a while to realise that being needed all the time didn’t mean I was doing well. I’d spent so long judging my days by how much I got done for other people that I barely noticed how tired I was.
 
-To be honest, I’m still not sure I’ve learned to stop in time. My calendar sometimes looks like a server with no load limit. But now I at least monitor the metrics: sleep, the taste of coffee, wanting to see people. Maybe one day trackers will tell us “stop” on their own. Although I suspect we’ll learn to ignore those notifications too.
+Honestly, I’m still not sure I’ve learned to stop in time. At least now I notice whether I’ve slept enough, whether the coffee tastes good and whether I feel like seeing anyone.
 
-> After my treatment I slowly came back to life and learned to notice what I wanted from an ordinary day. One of the answers turned out to be peace. That is what I set out to find next.
-
-+ A survival mechanism doesn’t know the crisis is over. You have to switch it off by hand
-
-+ Losing the taste for familiar things is an early signal of exhaustion, not a whim
-
-+ Being needed measures how much you give, not how much you have left
+After treatment I slowly went back to my usual routines. And I caught myself wanting one thing above all from an ordinary day: some peace.

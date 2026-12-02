@@ -2,15 +2,11 @@
 
 ^ Sono sempre stata affascinata dalle persone che sanno pensare diverse mosse in avanti. Chi capisce la psicologia, nota gli schemi, calcola gli scenari e costruisce piani astuti.
 
-~ Il mio piano astuto, a volte, crolla già al suono della sveglia.
+Nella mia testa sono una scacchista che vede dieci mosse avanti. Alle sette del mattino tutta la partita dipende da una sola mossa: mi alzo o rimando la sveglia?
 
-Quella sveglia in realtà mostra con grande precisione dove finisce la strategia e comincia la realtà. Nella tua testa sei una scacchista che vede la partita dieci mosse avanti. E alle sette del mattino scopri che tutta la partita dipende da una sola mossa: alzarti o no. I grandi piani non si infrangono contro i grandi ostacoli. Si infrangono contro piccole decisioni ripetute, che sembrano troppo insignificanti per essere pianificate.
+## Che cosa può cambiare in dieci anni
 
-## Una persona come progetto a lungo termine
-
-Ultimamente mi incuriosisce esplorare una cosa.
-
-> Quanto può cambiare una persona, se affronta il cambiamento come un progetto a lungo termine?
+> Che cosa potrei davvero cambiare di me in dieci anni?
 
 Non solo cambiare taglio di capelli, paese o professione, ma cambiare modo di pensare, abitudini, reazioni, comportamento, ambiente e il proprio stesso rapporto con il mondo. Il paese l’ho già cambiato, e posso dirlo: è la parte più facile. Le valigie si spostano più in fretta delle reazioni.
 
@@ -22,20 +18,12 @@ Impariamo a gestire aziende, soldi e team, creiamo tecnologie complesse, insegni
 
 Mi interessa moltissimo il parallelo tra il modo in cui impara l’intelligenza artificiale e il modo in cui impariamo noi. Un modello non migliora grazie a un’idea geniale, ma grazie a migliaia di piccole correzioni: prova, sbaglia, riceve un segnale, si sposta di un passo. Nessun singolo aggiornamento decide qualcosa. Decidono la direzione e il numero di iterazioni.
 
-Probabilmente con le persone è lo stesso. Un’abitudine non cambia con una decisione, cambia con la ripetizione. E il cervello, come qualsiasi sistema, protegge lo stato attuale anche quando non è il migliore, perché lo stato attuale almeno è prevedibile.
+Per ora, delle mie abitudini so questo: una decisione presa la sera spesso non regge fino al mattino. Mi chiedo cosa cambierebbe se riuscissi a ripetere abbastanza a lungo le cose piccole.
 
 Per questo voglio studiare psicologia, intelligenza umana e artificiale, economia, tecnologia, storia e pensiero strategico. Capire perché le persone fanno quello che fanno, come si formano le nostre decisioni e fino a che punto siamo davvero in grado di guidare il nostro futuro.
 
-! E forse il progetto a lungo termine più interessante su cui posso lavorare sono io.
-
-A volte immagino che un giorno accanto a me lavorerà un agente AI personale che conosce le mie abitudini meglio di me. Noterà di sicuro che ho rimandato di nuovo la palestra. L’unica domanda è se lo ascolterò. La tecnologia può dare un feedback, ma la decisione di alzarsi dal letto resterà comunque umana.
+A volte immagino di avere al mio fianco un agente AI personale che conosca le mie abitudini meglio di me. Si accorgerebbe di sicuro che ho rimandato di nuovo l’allenamento. Il punto è: gli darei retta?
 
 > Chissà quale versione di me incontrerò tra dieci anni?
 
-~ L’importante è che, per allora, quella versione di me abbia imparato ad andare in palestra con regolarità.
-
-+ I grandi piani si rompono sulle piccole decisioni ripetute, quindi pianifica quelle
-
-+ Il cambiamento avviene per iterazioni: la direzione conta più della velocità
-
-+ Un sistema protegge il suo stato attuale perché è prevedibile. La resistenza al cambiamento è normale, non una condanna
+~ E speriamo che per allora io faccia già sport con regolarità.

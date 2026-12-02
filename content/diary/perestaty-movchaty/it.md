@@ -1,16 +1,16 @@
-# La ragazza di Sokyriany e la regola di essere comoda
+# La bambina di Sokyriany che aveva imparato a non dare fastidio
 
-^ Quando penso a Sokyriany, non mi tornano in mente prima i grandi eventi. Mi tornano la polvere, l’asfalto caldo e una bicicletta. Sono nata lì nel 1993, in una piccola città ucraina dove la gente si ricorda com’eri vestita il primo giorno di scuola, a volte meglio di te.
+^ Quando penso a Sokyriany, mi vengono in mente la polvere, l’asfalto caldo e una bicicletta. Sono nata lì nel 1993, in una cittadina dove a volte gli altri ricordano meglio di te com’eri vestita il primo giorno di scuola.
 
-Lì ho imparato presto una regola: essere comoda. Stare zitta, non fare troppe domande e non mostrare quello che fa davvero male. Nessuno l’aveva scritta alla lavagna. Si trasmetteva come si trasmettono sempre le regole più forti: attraverso gli sguardi, le pause e le cose per cui vieni lodata.
+Lì ho imparato presto una regola: non dare fastidio. Stare zitta, non fare troppe domande e non far vedere cosa mi faceva male. Nessuno me l’ha mai detto in faccia. Notavo per cosa mi lodavano e dopo quali parole gli adulti tacevano.
 
 Per molto tempo ho pensato che fosse giusto così. Fuori c’era una persona che camminava, lavorava, parlava e se la cavava. Dentro ne viveva un’altra, che desiderava libertà, amore e il diritto di sbagliare. L’ho tenuta per me così a lungo da credere quasi che non esistesse.
 
-## Un accordo che nessuno ha firmato
+## Come mi sono abituata a stare zitta
 
-Essere comodi sembra neutro solo in apparenza. In realtà è un accordo che fai con te stessa: i tuoi bisogni possono aspettare, purché nessuno si senta a disagio. Gli psicologi lo chiamano in modi diversi, ma il meccanismo è semplice. Una bambina impara in fretta quale comportamento la fa sentire al sicuro e lo ripete finché non diventa il suo carattere.
+Mi ero abituata a mettere da parte quello che volevo io pur di non mettere nessuno a disagio. Per molto tempo ho pensato che fosse giusto così.
 
-Il problema è che questo accordo non ha una scadenza. Con l’età non scompare. Migra in silenzio in nuovi sistemi: nelle relazioni, nel lavoro, nel modo in cui dici il tuo prezzo e in quanto ti permetti di essere stanca. In ingegneria lo chiameremmo codice legacy su cui gira ancora metà del programma. Nessuno lo rilegge, perché sembra funzionare.
+Quell’abitudine non è sparita con gli anni. La riconoscevo nei rapporti e al lavoro: quando avevo paura di dire quanto chiedevo o ammettevo di essere stanca solo quando non riuscivo più a lavorare.
 
 > Per me raccontare la mia storia significa smettere di tacere.
 
@@ -18,18 +18,10 @@ Nella mia vita ci sono stati tradimenti, solitudine, debiti e perdite. Ci sono s
 
 ! Sono ripartita da zero. Senza soldi, senza garanzie e senza sapere cosa sarebbe successo domani.
 
-## Perché mettere tutto in fila
+## Perché ne scrivo
 
-Kierkegaard scriveva che la vita si può capire solo all’indietro, ma va vissuta in avanti. Sento molto vicina questa idea, perché quando sei dentro gli eventi vedi solo frammenti. Un debito, un ospedale, una conversazione dopo la quale qualcosa si è rotto. I collegamenti emergono dopo, come uno schema nei dati quando finalmente hai raccolto abbastanza osservazioni.
+Mentre ci ero dentro, ogni cosa mi sembrava a sé. Un debito, un ospedale, una conversazione dopo la quale si era rotto qualcosa. Solo più tardi ho visto quante di quelle cose erano legate.
 
-Per questo scrivo questa storia prima di tutto per me. Ho bisogno di vedere cause e conseguenze, non solo singoli episodi. Adesso mi incuriosisce tornare da quella bambina e vedere cosa sapeva già fare: osservare, ascoltare e notare ciò di cui tutti tacevano.
-
-A volte penso che tra vent’anni le ragazze dei piccoli paesi impareranno dagli algoritmi come io ho imparato dagli adulti: cosa viene approvato e cosa no. Anche il feed dei social premia chi è comodo, solo che lo fa milioni di volte al giorno. Non so se riusciremo a riscrivere regole così più in fretta di quanto loro si scrivano dentro di noi. Ma so che il primo passo è lo stesso: notare la regola che nessuno ha detto ad alta voce.
+Perciò scrivo questa storia prima di tutto per me. Voglio tornare da quella bambina e vedere che cosa sapeva già fare: osservare, ascoltare e accorgersi di ciò di cui nessuno parlava.
 
 E la lascio qui per chi conosce la sensazione che la propria vita stia passando mentre cerchi di accontentare tutti. Forse ci ritroverai qualcosa di tuo.
-
-+ Le regole più forti non si trasmettono con le parole, ma con ciò per cui vieni lodata
-
-+ Il codice legacy va riletto: ciò che un tempo ti proteggeva oggi può costarti la libertà
-
-+ Il senso arriva con la distanza. Finché sei dentro gli eventi, raccogli solo i dati

@@ -7,21 +7,21 @@
     "Відкрити щоденник"
   ],
   "en": [
-    "of engineering my own life",
+    "",
     "Diary",
-    "I’ve wanted to let you get to know me better and share the stories that make up my life: the difficult turns, the dreams, the small wins and discoveries. I also write about AI, psychology, philosophy, money and the ways we change.",
+    ["Sometimes I write about something that happened years ago. Sometimes it’s a conversation I didn’t expect to be thinking about all day.", "The diary follows my story from Sokyriany to Milan. There are also notes on money, habits and decisions I found hard to make.", "I write about AI sometimes, too. It’s already part of my work, and I’m curious what that changes."],
     "Open the diary"
   ],
   "it": [
-    "per progettare la mia vita",
+    "",
     "Diario",
-    "Da tempo volevo farmi conoscere meglio e condividere le storie che compongono la mia vita: i momenti difficili, i sogni, le piccole vittorie e le scoperte. Scrivo anche di IA, psicologia, filosofia, denaro e di come cambiamo.",
+    ["A volte scrivo di una cosa successa molti anni fa. Altre volte di una conversazione casuale a cui continuo a pensare tutto il giorno.", "Nel diario racconto la mia storia, da Sokyriany a Milano. Ci sono anche appunti su soldi, abitudini e decisioni che mi sono costate fatica.", "Ogni tanto scrivo anche di AI. Fa già parte del mio lavoro e mi interessa capire che cosa cambia."],
     "Apri il diario"
   ],
   "ru": [
-    "инженерии собственной жизни",
+    "",
     "Дневник",
-    "Мне давно хотелось познакомиться с вами поближе и поделиться историями своей жизни: непростыми поворотами, мечтами, маленькими победами и открытиями. Ещё я пишу об ИИ, психологии, философии, деньгах и о том, как мы меняемся.",
+    ["Иногда я пишу о том, что случилось много лет назад. Иногда о случайном разговоре, о котором думаю весь день.", "В дневнике есть моя история от Сокирян до Милана и отдельные заметки о деньгах, привычках и решениях, которые дались мне непросто.", "Время от времени пишу и об ИИ. Он уже стал частью моей работы, и мне интересно, что от этого меняется."],
     "Открыть дневник"
   ]
 };

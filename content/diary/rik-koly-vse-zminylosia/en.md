@@ -4,40 +4,32 @@
 
 That year, 2022, I flew to Milan for the first time. I stayed only two days and then went on to France. That’s where I ended up in a hospital, in a country whose language I didn’t speak. I couldn’t properly explain what was happening to me. I couldn’t even say how scared I was. Then I found out I was having a miscarriage.
 
-There is a particular kind of loneliness when language stands between you and the people trying to help. You hear the intonation, you see the doctor’s face, but you have no access to the meaning. It’s like receiving a critical error message from a system, written in code you can’t read.
+At the hospital I could hear the doctor’s tone and see their face, but I couldn’t understand the words. People were trying to help, and I still felt just as alone.
 
 ## At what cost
 
-I went back to Kyiv. And my ex was there again. And again, two lines. This time it was frightening to be happy even before anything happened. The psyche learns fast: one painful experience, and it already switches its defences on in advance.
+I went back to Kyiv. There was my ex again. Two lines again. This time I was afraid to be happy before anything had even happened.
 
-For a long time it was hard for me to admit one thing honestly: I didn’t want children. Least of all with my ex. Sometimes I think that maybe this was a way to hold on to me. But at what cost? Someone else’s wish to hold on to you very easily becomes your body, your pain and your bills.
+For a long time it was hard to admit something to myself: I didn’t want children. Especially not with my ex. Sometimes I wonder if it was a way of trying to make me stay. But at what cost?
 
-## When the data contradicts hope
+## When I had to go back to the doctor
 
 And then another ultrasound, silence, and the words that there was no heartbeat. After the procedure I went to work. On the outside the day went on as usual. Inside I wanted to lie down and never go anywhere again.
 
 I started having blood tests. My hCG was supposed to go down, but it kept rising. I opened Google and came across the words “tumour” and “metastases.” A search engine doesn’t know who is asking or in what state. It simply puts the worst scenarios next to the most likely ones, and night-time anxiety can’t tell one from the other. I read and became afraid of something entirely different.
 
-Later I learned that I had a partial molar pregnancy. Ahead of me were methotrexate and five operations. I was nauseous and dizzy, and after the hospital I went to work, because I had to pay for life and take care of my daughter.
+Later I learned that I had a partial molar pregnancy. Ahead of me were methotrexate and five operations. I was nauseous and dizzy, and after the hospital I went to work, because I had bills to pay and a daughter to look after.
 
 ! Before my third operation, the doctor said that if there was bleeding, they might have to remove my uterus.
 
-I waited for the anaesthesia and thought about my daughter. I was twenty-nine. I still wanted so much. In moments like that, everything secondary disappears. No quarterly plans, no small grudges. What remains is a short list of what truly matters, and it turns out to be much shorter than you thought.
+I waited for the anaesthetic and thought about my daughter. I was twenty-nine. There was still so much I wanted to do.
 
 ## A bill I paid on my own
 
-I paid for everything myself. No one helped me financially. I won’t even talk about emotional support. Medicine counts tests and operations, but there is another kind of accounting too: the hours you stand in front of your students feeling sick, and the money you pay for treatment you never chose.
+I paid for everything myself. Nobody helped me with the cost. And that’s before we get to emotional support.
 
-I often think about how this story would look a few years from now. Perhaps a medical AI assistant would have explained everything to me in my own language, calmly, without the night-time horror of a search engine. Technology wouldn’t have cancelled the pain. But it could have removed at least one layer of it: the loneliness of not understanding.
+What I really needed then was to hear an explanation in my own language. In France I couldn’t properly explain what was happening to me. Once I was home, I tried to make sense of my test results by searching online.
 
-When I woke up and heard that they had managed to save my uterus, I burst into tears. A small victory. But a real one.
+When I woke up and heard they’d been able to save my uterus, I cried.
 
-The body healed faster than the memory. With time it got easier, but sometimes I still have those nightmares: hospital light and a lot of blood. I wake up and spend a few seconds checking where I am.
-
-> Wounds like these are not forgotten. They just stop running your day.
-
-+ Without a shared language, even other people’s care can’t reach you
-
-+ Anxiety always finds the worst-case scenario, so read the data with someone who knows how to read it
-
-+ When what matters most is under threat, your list of priorities becomes short and honest
+It got easier with time. Sometimes I still dream about the hospital lights and blood. I wake up and take a few seconds to check where I am.
