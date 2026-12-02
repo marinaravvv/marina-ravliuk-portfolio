@@ -160,7 +160,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=12">
-<link rel="stylesheet" href="/diary.css?v=11">
+<link rel="stylesheet" href="/diary.css?v=12">
 </head>
 <body>`;
 }

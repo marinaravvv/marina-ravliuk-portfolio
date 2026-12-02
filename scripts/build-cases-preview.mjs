@@ -41,7 +41,7 @@ for (const [lang, page] of Object.entries(pages)) {
   <link rel="icon" href="/favicon.svg?v=3">
   <link rel="stylesheet" href="/theme.css?v=1">
   <link rel="stylesheet" href="/footer.css?v=12">
-  <link rel="stylesheet" href="/diary.css?v=11">
+  <link rel="stylesheet" href="/diary.css?v=12">
 </head>
 <body>
   <header class="topbar">
