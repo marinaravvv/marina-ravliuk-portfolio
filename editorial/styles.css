@@ -473,3 +473,4 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .work-cases-link:hover{background:var(--milk)}
 .work-cases-link:focus-visible{outline:2px solid var(--blue-ink);outline-offset:3px}
 .services-footnote{flex-wrap:wrap}
+.work-cases-link[hidden]{display:none}
