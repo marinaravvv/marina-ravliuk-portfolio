@@ -8,7 +8,7 @@ Prima organizzavo campi per bambini e progetti educativi. A Milano ho iniziato a
 
 A settembre 2025 ho venduto la mia attività nel settore dell’istruzione a Kyiv. I viaggi condivisi, gli incontri e il lavoro con gli esperti mi hanno suggerito un’idea: e se riunissi in un unico posto chi sa creare eventi così e chi li cerca?
 
-A febbraio 2026 ho lanciato la prima versione di Mamma Mia Trips. Il primo lancio ha risposto a una domanda: sono davvero capace di costruire un posto del genere? Poi è arrivata quella più difficile: cosa faranno lì le persone quando il viaggio sarà finito? Insieme a esperti e organizzatori abbiamo tenuto sei incontri Mamma Mia Talks. Più di trecento persone si sono incontrate dal vivo, e la community è cresciuta fino a oltre mille. Per me è stato un indizio: le persone venivano per un evento preciso, ma tornavano perché trovavano i loro simili.
+A febbraio 2026 ho lanciato la prima versione di Mamma Mia Trips. Il primo lancio ha risposto a una domanda: sono davvero capace di costruire un posto del genere? Poi è arrivata quella più difficile: cosa faranno lì le persone quando il viaggio sarà finito? Insieme a esperti e organizzatori abbiamo tenuto sei incontri Mamma Mia Talks. Più di trecento persone si sono incontrate dal vivo, e la community è cresciuta fino a oltre mille. Per me è stato un indizio: le persone venivano per un evento preciso, ma tornavano perché trovavano persone con cui si sentivano a loro agio.
 
 Prima del lancio pensavo soprattutto a come riunire i viaggi in un unico posto. Dopo gli incontri di Mamma Mia Talks mi chiedevo perché le partecipanti avessero voglia di rivedersi. Non avrei potuto capirlo mentre lavoravo alla prima versione.
 

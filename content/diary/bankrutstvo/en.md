@@ -1,4 +1,4 @@
-# When coffee stopped tasting like anything
+# When coffee lost its taste and I said “stop”
 
 ^ Work remained the only part of my life I could keep in some kind of order. Children’s classes, camps, trips, celebrations. I even launched a YouTube podcast for educators.
 

@@ -18,7 +18,7 @@ E poi di nuovo un’ecografia, il silenzio e le parole: non c’è battito. Dopo
 
 Ho iniziato a fare le analisi. L’hCG doveva scendere, invece saliva. Ho aperto Google e mi sono imbattuta nelle parole «tumore» e «metastasi». Un motore di ricerca non sa chi sta chiedendo né in che stato è. Mette semplicemente gli scenari peggiori accanto a quelli più probabili, e l’ansia notturna non sa distinguerli. Leggevo e avevo paura di qualcosa di completamente diverso.
 
-Poi ho scoperto di avere una mola idatiforme parziale. Davanti a me c’erano il metotrexato e cinque interventi. Avevo nausea e giramenti di testa, e dopo l’ospedale andavo a lavorare, perché dovevo pagare la vita e occuparmi di mia figlia.
+Poi ho scoperto di avere una mola idatiforme parziale. Davanti a me c’erano il metotrexato e cinque interventi. Avevo nausea e giramenti di testa, e dopo l’ospedale andavo a lavorare, perché avevo le spese da pagare e una figlia di cui occuparmi.
 
 ! Prima del terzo intervento il medico mi ha detto che, in caso di emorragia, avrebbero potuto dover asportare l’utero.
 

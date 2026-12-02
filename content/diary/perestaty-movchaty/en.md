@@ -1,4 +1,4 @@
-# The girl from Sokyriany who learned to keep the peace
+# The girl from Sokyriany who learned not to make a fuss
 
 ^ When I think of Sokyriany, the first things I remember are dust, hot asphalt and a bicycle. I was born there in 1993, in a small town where people sometimes remember what you wore on your first day of school better than you do.
 
