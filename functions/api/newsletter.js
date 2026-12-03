@@ -11,7 +11,7 @@ const copy = {
 };
 const langOf = value => Object.hasOwn(copy, value) ? value : 'uk';
 const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const headers = {'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Referrer-Policy':'no-referrer','X-Robots-Tag':'noindex, nofollow','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"};
+const headers = {'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Referrer-Policy':'strict-origin','X-Robots-Tag':'noindex, nofollow','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"};
 const randomToken = () => Array.from(crypto.getRandomValues(new Uint8Array(32)), x=>x.toString(16).padStart(2,'0')).join('');
 async function hash(value){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),x=>x.toString(16).padStart(2,'0')).join('');}
 const validToken = v => typeof v==='string' && /^[a-f0-9]{64}$/.test(v);
@@ -33,9 +33,13 @@ export async function onRequestGet({request}){
 }
 export async function onRequestPost({request,env}){
   const url=new URL(request.url);const origin=request.headers.get('origin');
-  if(origin!==url.origin || request.headers.get('sec-fetch-site')==='cross-site')return new Response(null,{status:403});
+  const fetchSite=request.headers.get('sec-fetch-site');
+  if(fetchSite==='cross-site'||(origin&&origin!=='null'&&origin!==url.origin))return new Response(null,{status:403});
   let f;try{const body=await request.text();if(body.length>2048)return new Response(null,{status:413});f=new URLSearchParams(body);}catch{return new Response(null,{status:400});}
   const lang=langOf(f.get('lang'));const c=copy[lang];const action=f.get('action');
+  // Same-origin browser form navigation can serialize Origin as null under some
+  // privacy policies. Only capability-token actions can use that fallback.
+  if(origin!==url.origin&&!(fetchSite==='same-origin'&&['confirm','unsubscribe'].includes(action)&&validToken(f.get('token'))))return page(lang,c.invalid,'','',403);
   if(!LIVE.has(url.hostname)){return response(request,lang,'preview');}
   if(!env.NEWSLETTER)return response(request,lang,'error',503);
   const db=env.NEWSLETTER;

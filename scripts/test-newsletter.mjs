@@ -23,7 +23,11 @@ try {
   const url=new URL(messages[0].text.match(/https:\/\/\S+/)[0]);
   assert.equal((await onRequestGet({request:new Request(url)})).status,200);
   assert.equal(db.prepare('SELECT confirmed_at FROM newsletter_subscribers').get().confirmed_at,null);
-  assert.equal((await post({action:'confirm',lang:'it',token:url.searchParams.get('token')})).status,200);
+  const nav=(params,site='same-origin')=>onRequestPost({request:new Request(endpoint,{method:'POST',headers:{Origin:'null','Sec-Fetch-Site':site},body:new URLSearchParams(params)}),env});
+  assert.equal((await nav(data)).status,403);
+  const confirmation={action:'confirm',lang:'it',token:url.searchParams.get('token')};
+  assert.equal((await nav(confirmation,'cross-site')).status,403);
+  assert.equal((await nav(confirmation)).status,200);
   assert.ok(db.prepare('SELECT confirmed_at FROM newsletter_subscribers').get().confirmed_at);
   assert.equal((await post(data)).status,200);assert.equal(messages.length,1);
   assert.equal((await post({action:'confirm',lang:'it',token:url.searchParams.get('token')})).status,400);
