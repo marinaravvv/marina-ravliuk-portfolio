@@ -14,6 +14,7 @@ export async function onRequestPost({ request, env }) {
   try { data = JSON.parse(body); } catch { return new Response(null, { status: 400 }); }
   if (!data || !slugs.has(data.key) || !langs.has(data.lang) || !events.has(data.event) || !sources.has(data.source)) return new Response(null, { status: 400 });
   if (!env.READING_METRICS) return new Response(null, { status: 503 });
-  env.READING_METRICS.writeDataPoint({ indexes: [data.key], blobs: [data.key, data.lang, data.event, data.source], doubles: [1] });
+  const day = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' });
+  await env.READING_METRICS.prepare('INSERT INTO reading_counts(day,article,language,event,source,count) VALUES(?,?,?,?,?,1) ON CONFLICT(day,article,language,event,source) DO UPDATE SET count=count+1').bind(day, data.key, data.lang, data.event, data.source).run();
   return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
 }
