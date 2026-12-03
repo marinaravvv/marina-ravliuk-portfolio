@@ -529,3 +529,4 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .eight-caption{font-size:9px}
 @media(max-width:800px){.after-eight{grid-template-columns:1fr;gap:36px}.eight-visual{max-width:520px}.eight-brand h2{font-size:clamp(72px,17vw,122px)}.screen-clock{font-size:clamp(38px,11vw,82px)}}
 @media(max-width:360px){.eight-screen{padding:11%;border-width:3px}.screen-clock{font-size:36px}.screen-top,.screen-bottom{font-size:6px}.eight-signal,.eight-caption{font-size:8px}.eight-dates{gap:12px}}
+#journal .stage-text .diary-home-intro{margin-bottom:22px}
