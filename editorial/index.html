@@ -11,7 +11,7 @@
     <link rel="preload" href="assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/theme.css?v=1" />
     <link rel="stylesheet" href="footer.css?v=13" />
-    <link rel="stylesheet" href="styles.css?v=24" />
+    <link rel="stylesheet" href="styles.css?v=25" />
       </head>
   <body>
     <div class="page-shell">
@@ -152,9 +152,9 @@
             <a class="eight-link" href="https://www.youtube.com/@marinaravvv" target="_blank" rel="noopener noreferrer"><span data-i18n="eightUpdates">Visit my YouTube channel</span> <span aria-hidden="true">↗</span></a>
           </div>
           <div class="eight-visual" aria-hidden="true">
-            <div class="eight-signal"><span>ANALOG / DIGITAL</span><span>STANDBY <i></i></span></div>
+            <div class="eight-signal"><span data-eight-count>ANALOG / DIGITAL</span><span data-eight-state>STANDBY <i></i></span></div>
             <div class="eight-tv">
-              <div class="eight-screen"><span class="screen-corner screen-nw"></span><span class="screen-corner screen-ne"></span><span class="screen-corner screen-sw"></span><span class="screen-corner screen-se"></span><div class="screen-top"><span>AFTER EIGHT</span><span>CH 08</span></div><div class="screen-clock">20<span>:</span>00</div><div class="screen-bottom">YESTERDAY MEETS TOMORROW<span>90s → AI</span></div></div>
+              <div class="eight-screen"><span class="screen-corner screen-nw"></span><span class="screen-corner screen-ne"></span><span class="screen-corner screen-sw"></span><span class="screen-corner screen-se"></span><div class="screen-top"><span>AFTER EIGHT</span><span data-eight-ch>CH 08</span></div><div class="screen-clock">20<span>:</span>00</div><div class="screen-bottom">YESTERDAY MEETS TOMORROW<span>90s → AI</span></div></div>
               <div class="eight-panel"><span class="eight-dial"></span><span class="eight-dial small"></span><div class="eight-speaker"></div><span class="eight-power"></span></div>
             </div>
             <div class="eight-base"></div>
@@ -168,9 +168,10 @@
             <h2 data-i18n="contactTitle">What is taking<br />too much <em>human time?</em></h2>
             <p data-i18n="contactText">Tell me what your team is trying to improve. We can start with the process and decide together whether AI or automation belongs in the answer.</p>
             <form id="project-form" class="contact-form" data-contact-form tabindex="-1" novalidate>
+              <div class="cf-quick cf-wide"><p class="cf-quick-intro" data-i18n="qIntro">Quick review in three clicks</p><fieldset class="cf-q"><legend data-i18n="qTaskLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_task" value="messages"><span data-i18n="qTask1">Client messages</span></label><label class="cf-pill"><input type="radio" name="q_task" value="leads"><span data-i18n="qTask2">Leads and CRM</span></label><label class="cf-pill"><input type="radio" name="q_task" value="docs"><span data-i18n="qTask3">Documents and reports</span></label><label class="cf-pill"><input type="radio" name="q_task" value="data"><span data-i18n="qTask4">Copying data between tools</span></label><label class="cf-pill"><input type="radio" name="q_task" value="other"><span data-i18n="qTask5">Something else</span></label></div></fieldset><fieldset class="cf-q"><legend data-i18n="qPeopleLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_people" value="1"><span data-i18n="qPeople1">1</span></label><label class="cf-pill"><input type="radio" name="q_people" value="2-5"><span data-i18n="qPeople2">2–5</span></label><label class="cf-pill"><input type="radio" name="q_people" value="6+"><span data-i18n="qPeople3">6+</span></label></div></fieldset><fieldset class="cf-q"><legend data-i18n="qFreqLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_freq" value="daily"><span data-i18n="qFreq1">Every day</span></label><label class="cf-pill"><input type="radio" name="q_freq" value="weekly"><span data-i18n="qFreq2">Every week</span></label><label class="cf-pill"><input type="radio" name="q_freq" value="monthly"><span data-i18n="qFreq3">Every month</span></label></div></fieldset></div>
               <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" required maxlength="120"></label>
               <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-              <label class="cf-wide"><span data-i18n="formMessage">What takes too much time?</span><textarea name="message" rows="4" required maxlength="4000"></textarea></label>
+              <label class="cf-wide"><span data-i18n="formMessage">What takes too much time?</span><textarea name="message" rows="4" maxlength="4000"></textarea></label>
               <input class="cf-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="cf-row"><button class="button button-light" type="submit"><span data-i18n="formSend">Send</span><span aria-hidden="true">↗</span></button><a class="cf-wa" href="https://wa.me/393514635461" target="_blank" rel="noopener noreferrer" data-i18n="formOr">or write on WhatsApp</a></div>
               <p class="cf-status" role="status" aria-live="polite"></p>
@@ -183,17 +184,17 @@
       <footer class="mini-foot">
         <div class="mf-row">
           <p class="mf-sign"><a class="mf-mark" href="#top">MARINA <em>Rav</em></a><span><span data-i18n="footerLine">From Milan, with love,</span> <span data-i18n="footerSign">Marina</span></span></p>
-          <nav class="mf-nav" aria-label="Site"><a href="#services" data-i18n="navServices">Services</a><a href="/journal" data-diary-path data-i18n="journalTitle">Diary</a></nav>
+          <nav class="mf-nav" aria-label="Site"><a href="#services" data-i18n="navServices">Services</a><a href="/journal" data-diary-path data-i18n="journalTitle">Diary</a><a href="/now" data-now-path data-i18n="navNow">Now</a></nav>
           <nav class="mf-social" aria-label="Social"><a href="https://www.instagram.com/marinaravvv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg></a><a href="https://www.threads.com/@marinaravvv" target="_blank" rel="noopener noreferrer" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 11.2c-.3-3-2.2-4.6-5.1-4.6-3.2 0-5.3 2.3-5.3 5.6 0 3.4 2.1 5.7 5.4 5.7 2.6 0 4.6-1.4 4.6-3.6 0-2-1.6-3.1-4-3.1-1.9 0-3.1.9-3.1 2.2 0 1.2 1 2 2.4 2 2.2 0 3.3-1.6 3.3-4.4"/></svg></a><a href="https://www.linkedin.com/in/marina-rav-609504b9/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16"/></svg></a><a href="https://wa.me/393514635461" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.9A8 8 0 1 1 8.6 18.6l-4.1.9Z"/><path d="M9.2 8.6c.2-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .7-.5.9-.6.3-1.6.5-3.4-.4a9 9 0 0 1-3.6-3.6c-.9-1.8-.7-2.8-.4-3.3Z"/></svg></a><a href="mailto:info@marinaravliuk.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></nav>
         </div>
         <p class="mf-copy">© 2026 Marina Ravliuk</p>
       </footer>
     </div>
-    <script src="site-language.js?v=2" defer></script><script src="main.js?v=31" defer></script>
+    <script src="site-language.js?v=2" defer></script><script src="main.js?v=33" defer></script>
     <script src="column-latest.js" defer></script><script src="diary-home.js?v=4" defer></script>
-      <script src="contact-form.js?v=1" defer></script>
+      <script src="contact-form.js?v=2" defer></script>
       <audio id="site-theme" src="/assets/audio/marina-theme.mp3" preload="none" hidden></audio>
-      <script src="/site-sound.js" defer></script>
+      <script src="/site-sound.js" defer></script><script src="/eight-live.js?v=1" defer></script>
       <script src="/web-analytics.js" defer></script>
 </body>
 </html>

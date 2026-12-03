@@ -402,6 +402,20 @@ Object.assign(translations.en,{eightTagline:"Born in the 90s.<br>Built for the f
 Object.assign(translations.it,{eightTagline:"Cresciuta negli anni ’90.<br>Con lo sguardo al futuro.",eightIntro:"Sono cresciuta negli anni ’90. Allora vivevamo in un mondo analogico; oggi sviluppo sistemi di AI. In 8PM parlerò di tecnologia, scienza e cultura, e di come cambia il mondo intorno a noi.",eightTeaser:"Anteprima",eightDec:"25 dicembre 2026",eightEpisode:"Prima puntata",eightJan:"1 gennaio 2027",eightUpdates:"Il mio canale YouTube"});
 Object.assign(translations.ru,{eightTagline:"Из детства в 90-х<br>в мир ИИ.",eightIntro:"Я ребёнок 90-х. Тогда мы жили в аналоговом мире, а теперь я создаю системы с ИИ. В 8PM буду говорить о технологиях, науке и культуре, и о том, как меняется мир вокруг нас.",eightTeaser:"Превью",eightDec:"25 декабря 2026",eightEpisode:"Первый выпуск",eightJan:"1 января 2027",eightUpdates:"Мой YouTube-канал"});
 
+
+// Contact form: quick three-click review.
+Object.assign(translations.uk,{"qIntro": "Швидкий розбір у три кліки", "qTaskLabel": "Що забирає найбільше часу?", "qTask1": "Листи й повідомлення клієнтам", "qTask2": "Заявки й CRM", "qTask3": "Документи й звіти", "qTask4": "Перенесення даних між сервісами", "qTask5": "Інше", "qPeopleLabel": "Скільки людей цим займається?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "Як часто?", "qFreq1": "Щодня", "qFreq2": "Щотижня", "qFreq3": "Щомісяця", "formMessage": "Розкажіть трохи більше (необов’язково)", "formInvalid": "Вкажіть ім’я, email і оберіть задачу або опишіть її."});
+Object.assign(translations.en,{"qIntro": "Quick review in three clicks", "qTaskLabel": "What takes the most time?", "qTask1": "Client emails and messages", "qTask2": "Leads and CRM", "qTask3": "Documents and reports", "qTask4": "Copying data between tools", "qTask5": "Something else", "qPeopleLabel": "How many people do it?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "How often?", "qFreq1": "Every day", "qFreq2": "Every week", "qFreq3": "Every month", "formMessage": "Tell me a little more (optional)", "formInvalid": "Please add your name, email and pick a task or describe it."});
+Object.assign(translations.it,{"qIntro": "Analisi veloce in tre clic", "qTaskLabel": "Cosa porta via più tempo?", "qTask1": "Email e messaggi ai clienti", "qTask2": "Richieste e CRM", "qTask3": "Documenti e report", "qTask4": "Copiare dati tra strumenti", "qTask5": "Altro", "qPeopleLabel": "Quante persone se ne occupano?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "Quanto spesso?", "qFreq1": "Ogni giorno", "qFreq2": "Ogni settimana", "qFreq3": "Ogni mese", "formMessage": "Raccontami qualcosa in più (facoltativo)", "formInvalid": "Inserisci nome, email e scegli un’attività o descrivila."});
+Object.assign(translations.ru,{"qIntro": "Быстрый разбор в три клика", "qTaskLabel": "Что отнимает больше всего времени?", "qTask1": "Письма и сообщения клиентам", "qTask2": "Заявки и CRM", "qTask3": "Документы и отчёты", "qTask4": "Перенос данных между сервисами", "qTask5": "Другое", "qPeopleLabel": "Сколько людей этим занимается?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "Как часто?", "qFreq1": "Каждый день", "qFreq2": "Каждую неделю", "qFreq3": "Каждый месяц", "formMessage": "Расскажите чуть подробнее (необязательно)", "formInvalid": "Укажите имя, email и выберите задачу или опишите её."});
+
+// Contact: also for solo experts, not only teams.
+Object.assign(translations.uk,{navNow:"Зараз"});Object.assign(translations.en,{navNow:"Now"});Object.assign(translations.it,{navNow:"Adesso"});Object.assign(translations.ru,{navNow:"Сейчас"});
+Object.assign(translations.uk,{"contactTitle": "Що забирає у вас<br />забагато <em>часу?</em>", "contactText": "Опишіть одну задачу, яка регулярно забирає час у вас чи у вашої команди. Обговоримо, що можна спростити.", "qPeopleLabel": "Хто цим займається?", "qPeople1": "Тільки я", "qPeople2": "2–5 людей", "qPeople3": "6+ людей"});
+Object.assign(translations.en,{"contactTitle": "What takes up<br />too much of <em>your time?</em>", "contactText": "Tell me which tasks keep repeating or slow you or your team down. Together, we can see whether AI, automation or integrations can help.", "qPeopleLabel": "Who does it?", "qPeople1": "Just me", "qPeople2": "2–5 people", "qPeople3": "6+ people"});
+Object.assign(translations.it,{"contactTitle": "Quale attività ti porta via<br />troppo <em>tempo?</em>", "contactText": "Raccontami quali attività si ripetono o rallentano te o il tuo team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili.", "qPeopleLabel": "Chi se ne occupa?", "qPeople1": "Solo io", "qPeople2": "2–5 persone", "qPeople3": "6+ persone"});
+Object.assign(translations.ru,{"contactTitle": "Что отнимает у вас<br />слишком много <em>времени?</em>", "contactText": "Расскажите, какие задачи повторяются или замедляют вас или вашу команду. Вместе определим, помогут ли здесь AI, автоматизация или интеграции.", "qPeopleLabel": "Кто этим занимается?", "qPeople1": "Только я", "qPeople2": "2–5 человек", "qPeople3": "6+ человек"});
+
 function setLanguage(language) {
   const copy = translations[language] || translations.en;
   document.documentElement.lang = language;
@@ -419,6 +433,9 @@ function setLanguage(language) {
   if (storyEntry) storyEntry.href = diaryRoot + "/perestaty-movchaty";
   document.querySelectorAll("a[data-diary-path]").forEach((link) => {
     link.href = diaryRoot + "/journal";
+  });
+  document.querySelectorAll("a[data-now-path]").forEach((link) => {
+    link.href = diaryRoot + "/now";
   });
   document.querySelectorAll("a[data-diary-notes]").forEach((link) => {
     link.href = diaryRoot + "/journal#notes";
