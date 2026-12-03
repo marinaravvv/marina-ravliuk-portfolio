@@ -171,7 +171,7 @@ ${articleMeta}
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=13">
-<link rel="stylesheet" href="/diary.css?v=14">
+<link rel="stylesheet" href="/diary.css?v=15">
 <script src="/web-analytics.js" defer></script>
 <script src="/newsletter.js" defer></script>
 </head>
@@ -229,7 +229,7 @@ const supportBlock = (lang) => `<aside class="support">
 const formatDate = (lang, published) => new Intl.DateTimeFormat({ uk: 'uk-UA', en: 'en-GB', it: 'it-IT', ru: 'ru-RU' }[lang], { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(published + 'T00:00:00Z'));
 const dateMarkup = (lang, entry) => entry.published ? `<time datetime="${esc(entry.published)}">${esc(formatDate(lang, entry.published))}</time>` : '';
 const followBlock = (lang) => {const n = newsletter[lang];return `<aside class="column-follow"><h2>${esc(n.title)}</h2><p>${esc(n.intro)}</p><form class="newsletter-form" action="/api/newsletter" method="post" data-sent="${esc(n.sent)}" data-error="${esc(n.error)}" data-preview="${esc(n.preview)}"><label class="newsletter-email">${esc(n.email)}<input name="email" type="email" placeholder="you@example.com" required maxlength="254" autocomplete="email"></label><label class="newsletter-consent"><input type="checkbox" name="consent" required value="yes"><span>${esc(n.consent)}</span></label><input type="hidden" name="lang" value="${lang}"><input name="website" class="newsletter-trap" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">${esc(n.button)} <span aria-hidden="true">→</span></button><p class="newsletter-status" role="status" aria-live="polite"></p></form><details class="newsletter-privacy"><summary>${esc(n.privacy)}</summary><p>${esc(n.details)}</p></details><a class="newsletter-threads" href="https://www.threads.com/@marinaravvv" rel="noopener">${esc(n.threads)} ↗</a></aside>`;};
-const shareBlock = (lang, canonical) => `<section class="article-share" aria-label="${esc(column[lang].share)}"><button type="button" class="share-native" hidden>${esc(column[lang].share)} ↗</button><button type="button" class="share-copy" data-url="${esc(canonical)}" data-copied="${esc(column[lang].copied)}">${esc(column[lang].copy)} ↗</button><span role="status" class="share-status"></span><script src="/article-share.js" defer></script></section>`;
+const shareBlock = (lang, canonical) => `<section class="article-share" aria-label="${esc(column[lang].share)}"><button type="button" class="share-native" hidden>${esc(column[lang].share)}</button><button type="button" class="share-copy" data-url="${esc(canonical)}" data-copied="${esc(column[lang].copied)}">${esc(column[lang].copy)}</button><span role="status" class="share-status"></span><script src="/article-share.js" defer></script></section>`;
 
 const index = JSON.parse(await readFile('content/diary/index.json', 'utf8'));
 const entries = [];
