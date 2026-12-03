@@ -170,7 +170,7 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 ${articleMeta}
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=12">
+<link rel="stylesheet" href="/footer.css?v=13">
 <link rel="stylesheet" href="/diary.css?v=14">
 <script src="/web-analytics.js" defer></script>
 <script src="/newsletter.js" defer></script>

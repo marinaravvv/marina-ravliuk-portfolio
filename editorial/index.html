@@ -10,8 +10,8 @@
     <!-- localized-home-metadata -->
     <link rel="preload" href="assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/theme.css?v=1" />
-    <link rel="stylesheet" href="footer.css?v=12" />
-    <link rel="stylesheet" href="styles.css?v=20" />
+    <link rel="stylesheet" href="footer.css?v=13" />
+    <link rel="stylesheet" href="styles.css?v=21" />
       </head>
   <body>
     <div class="page-shell">
@@ -24,6 +24,7 @@
           <a href="#journal" data-i18n="navJournal">Diary</a>
         </nav>
         <div class="header-actions">
+          <button class="site-sound" type="button" data-site-sound aria-pressed="false" aria-label="Play music" title="Play music"><span class="sound-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9v6m4-9v12m5-15v18m5-15v12m4-9v6"/></svg></span><span class="sound-label">Sound</span></button>
           <label class="language-switch" for="language-select"><span class="sr-only" data-i18n="languageLabel">Language</span>
             <select id="language-select" name="language" data-i18n-aria="languageLabel" aria-label="Choose language">
               <option value="uk">UA</option><option value="ru">RU</option><option value="en" selected>EN</option><option value="it">IT</option>
@@ -168,6 +169,8 @@
     <script src="site-language.js?v=2" defer></script><script src="main.js?v=29" defer></script>
     <script src="column-latest.js" defer></script><script src="diary-home.js?v=4" defer></script>
       <script src="contact-form.js?v=1" defer></script>
+      <audio id="site-theme" src="/assets/audio/marina-theme.mp3" preload="none" hidden></audio>
+      <script src="/site-sound.js" defer></script>
       <script src="/web-analytics.js" defer></script>
 </body>
 </html>

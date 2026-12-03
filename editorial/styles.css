@@ -480,3 +480,13 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .services-footnote{flex-wrap:wrap}
 .work-cases-link[hidden]{display:none}
 #project-form:focus{outline:none}
+
+/* Optional soundtrack: quiet control in the masthead, never autoplay. */
+.site-sound{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--chocolate);font:600 11px/1 var(--sans);cursor:pointer;white-space:nowrap;flex:none}
+.sound-symbol{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--powder);color:var(--chocolate)}
+.sound-symbol svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.site-sound[aria-pressed="true"]{background:var(--chocolate);border-color:var(--chocolate);color:var(--milk)}
+.site-sound:hover{border-color:var(--chocolate)}
+.site-sound:focus-visible{outline:2px solid var(--blue-ink);outline-offset:3px}
+@media(max-width:1100px){.site-sound{width:44px;height:44px;justify-content:center;padding:0}.sound-label{display:none}}
+@media(max-width:720px){.site-header{gap:8px;padding-inline:16px}.header-actions{gap:5px}.site-sound{border-color:transparent}.site-sound[aria-pressed="true"]{border-color:var(--chocolate)} }
