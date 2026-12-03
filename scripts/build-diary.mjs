@@ -166,6 +166,7 @@ ${articleMeta}
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=12">
 <link rel="stylesheet" href="/diary.css?v=13">
+<script src="/web-analytics.js" defer></script>
 </head>
 <body>`;
 }
