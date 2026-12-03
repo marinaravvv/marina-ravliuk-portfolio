@@ -45,6 +45,14 @@
       intro.textContent = description;
     }
     link.textContent = action + " →";
+    const latest = document.querySelector('[data-latest-column]');
+    const issue = window.latestColumn?.[lang];
+    if (latest && issue) {
+      latest.href = issue.href;
+      latest.querySelector('[data-latest-label]').textContent = issue.label;
+      latest.querySelector('[data-latest-title]').textContent = issue.title;
+      latest.hidden = false;
+    }
   }
 
   updateDiary();

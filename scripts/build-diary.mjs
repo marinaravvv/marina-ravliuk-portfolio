@@ -55,11 +55,12 @@ const ui = {
 
 
 const column = {
-  uk: { name: 'Колонка', featured: 'З колонки', read: 'Читати', archive: 'Усі тексти колонки' },
-  en: { name: 'Column', featured: 'From the column', read: 'Read', archive: 'All column pieces' },
-  it: { name: 'Rubrica', featured: 'Dalla rubrica', read: 'Leggi', archive: 'Tutti i testi della rubrica' },
-  ru: { name: 'Колонка', featured: 'Из колонки', read: 'Читать', archive: 'Все тексты колонки' },
+  uk: { name: 'Колонка', featured: 'З колонки', latest: 'Останній випуск', weekly: 'Новий текст щотижня', read: 'Читати', archive: 'Усі тексти колонки', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
+  en: { name: 'Column', featured: 'From the column', latest: 'Latest issue', weekly: 'A new piece every week', read: 'Read', archive: 'All column pieces', earlier: 'More from the column', follow: 'Keep up with new writing', followText: 'I plan to write every week. Follow new pieces on Threads or in your RSS reader.', share: 'Share this piece', copy: 'Copy link', copied: 'Link copied', related: 'Read next' },
+  it: { name: 'Rubrica', featured: 'Dalla rubrica', latest: 'Ultimo articolo', weekly: 'Un nuovo testo ogni settimana', read: 'Leggi', archive: 'Tutti i testi della rubrica', earlier: 'Altri testi', follow: 'Non perdere i prossimi testi', followText: 'Ho intenzione di scrivere ogni settimana. Puoi seguire i nuovi testi su Threads o tramite RSS.', share: 'Condividi il testo', copy: 'Copia il link', copied: 'Link copiato', related: 'Continua a leggere' },
+  ru: { name: 'Колонка', featured: 'Из колонки', latest: 'Последний выпуск', weekly: 'Новый текст каждую неделю', read: 'Читать', archive: 'Все тексты колонки', earlier: 'Другие тексты', follow: 'Не пропустить новый текст', followText: 'Я планирую писать каждую неделю. Следите за новыми текстами в Threads или через RSS.', share: 'Поделиться текстом', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', related: 'Читать дальше' },
 };
+const metricsNotice = { uk: 'Для статистики читання рахую відкриття тексту, глибину прокручування та натискання кнопок без ідентифікаторів читачів чи cookies. Налаштування приватності браузера враховуються.', en: 'For reading statistics, I count article opens, scroll depth and button clicks without reader identifiers or cookies. Browser privacy signals are respected.', it: 'Per le statistiche di lettura conto le aperture dei testi, lo scorrimento e i clic sui pulsanti, senza identificativi dei lettori né cookie. Rispetto le impostazioni di privacy del browser.', ru: 'Для статистики чтения подсчитываю открытия текста, глубину прокрутки и нажатия кнопок без идентификаторов читателей и cookies. Настройки приватности браузера учитываются.' };
 
 const themes = {
   uk: { roots: 'Коріння', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
@@ -137,7 +138,9 @@ const columnExcerpt = (lang, slug, lead) => excerpts[slug]?.[lang] ?? clip(lead,
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
-function head({ lang, title, description, canonical, alternates, type, image = origin + '/assets/images/rav-cover.jpg' }) {
+function head({ lang, title, description, canonical, alternates, type, image = origin + '/assets/images/rav-cover.jpg', published }) {
+  const c = column[lang];
+  const articleMeta = type === 'article' ? `<meta property="article:author" content="${origin}/#marina-ravliuk">${published ? `\n<meta property="article:published_time" content="${published}">` : ''}\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title.replace(' · Marina Ravliuk', ''), description, image, inLanguage: lang, mainEntityOfPage: canonical, author: { '@type': 'Person', name: ui[lang].author, url: origin }, ...(published ? { datePublished: published } : {}) }).replaceAll('<', '\\u003c')}</script>` : '';
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -146,6 +149,7 @@ function head({ lang, title, description, canonical, alternates, type, image = o
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
+<link rel="alternate" type="application/rss+xml" title="${esc(c.name)} · Marina Ravliuk" href="${origin}${prefix[lang]}/column.xml">
 ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${href}">`).join('\n')}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <meta name="theme-color" content="#a9c5e2">
@@ -157,10 +161,11 @@ ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${h
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
+${articleMeta}
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=12">
-<link rel="stylesheet" href="/diary.css?v=12">
+<link rel="stylesheet" href="/diary.css?v=13">
 </head>
 <body>`;
 }
@@ -213,6 +218,11 @@ const supportBlock = (lang) => `<aside class="support">
   <a class="support-cta" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" rel="noopener">${esc(ui[lang].supportCta)}</a>
 </aside>`;
 
+const formatDate = (lang, published) => new Intl.DateTimeFormat({ uk: 'uk-UA', en: 'en-GB', it: 'it-IT', ru: 'ru-RU' }[lang], { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(published + 'T00:00:00Z'));
+const dateMarkup = (lang, entry) => entry.published ? `<time datetime="${esc(entry.published)}">${esc(formatDate(lang, entry.published))}</time>` : '';
+const followBlock = (lang) => `<aside class="column-follow"><h2>${esc(column[lang].follow)}</h2><p>${esc(column[lang].followText)}</p><div><a href="https://www.threads.com/@marinaravvv" rel="noopener">Threads ↗</a><a href="${prefix[lang]}/column.xml">RSS ↗</a></div></aside>`;
+const shareBlock = (lang, canonical) => `<section class="article-share" aria-label="${esc(column[lang].share)}"><button type="button" class="share-native" hidden>${esc(column[lang].share)} ↗</button><button type="button" class="share-copy" data-url="${esc(canonical)}" data-copied="${esc(column[lang].copied)}">${esc(column[lang].copy)} ↗</button><span role="status" class="share-status"></span><script src="/article-share.js" defer></script></section>`;
+
 const index = JSON.parse(await readFile('content/diary/index.json', 'utf8'));
 const entries = [];
 for (const item of index) {
@@ -224,8 +234,11 @@ for (const item of index) {
   entries.push({ ...item, versions, available: Object.keys(versions) });
 }
 const story = entries.filter((e) => e.section === 'story');
-const notes = entries.filter((e) => e.section === 'notes');
-const featuredNote = notes.find((entry) => entry.slug === 'tsina-moho-chasu') ?? notes[0];
+const notes = entries.filter((e) => e.section === 'notes').sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
+for (const entry of notes) if (entry.published && (!/^\d{4}-\d{2}-\d{2}$/.test(entry.published) || !Number.isFinite(Date.parse(entry.published)))) throw new Error(`Invalid publication date: ${entry.slug}`);
+for (const entry of notes) if (entry.published && entry.available.length !== langs.length) throw new Error(`Dated column requires all four translations: ${entry.slug}`);
+const featuredNote = notes.find((entry) => entry.published) ?? notes.find((entry) => entry.slug === 'tsina-moho-chasu') ?? notes[0];
+await writeFile('dist/column-latest.js', `window.latestColumn = ${JSON.stringify(Object.fromEntries(langs.filter(l => featuredNote.versions[l]).map(l => [l, { title: featuredNote.versions[l].title, href: path(l, featuredNote.slug), label: featuredNote.published ? column[l].latest + ' · ' + formatDate(l, featuredNote.published) : column[l].featured }])))};\n`);
 const sitemap = [];
 
 for (const lang of langs) {
@@ -252,27 +265,31 @@ for (const lang of langs) {
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
       : c.name;
-    const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg` })
+    const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg`, published: entry.published })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
 <div class="progress" aria-hidden="true"><span></span></div>
-<main class="essay essay--${entry.section}">
+<main class="essay essay--${entry.section}" data-article="${esc(entry.slug)}">
   <header class="essay-head">
     <p class="kicker"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a> · ${esc(label)}</p>
     <p class="theme">${esc(themes[lang][entry.theme])}</p>
     <h1>${esc(page.title)}</h1>
-    <p class="byline">${esc(t.author)}</p>
+    <p class="byline">${esc(t.author)}${entry.published ? ' · ' + dateMarkup(lang, entry) : ''}</p>
   </header>
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
   </article>
+  ${shareBlock(lang, url(lang, entry.slug))}
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
     ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)} · ${prev.num}</small><em>${esc(prev.theme)}</em><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
     ${next ? `<a class="chapter-next" href="${next.href}"><small>${next.num} · ${esc(t.next)} →</small><em>${esc(next.theme)}</em><strong>${esc(next.title)}</strong></a>` : '<span></span>'}
   </nav>` : ''}
+  ${entry.section === 'notes' ? `<nav class="read-next" aria-label="${esc(c.related)}"><h2>${esc(c.related)}</h2><ul>${notes.filter(e => e !== entry && e.versions[lang]).slice(0, 2).map(e => `<li><a href="${path(lang, e.slug)}">${esc(e.versions[lang].title)} <span aria-hidden="true">→</span></a></li>`).join('')}</ul></nav>${followBlock(lang)}` : ''}
   ${supportBlock(lang)}
   <p class="back"><a href="${path(lang, 'journal')}${entry.section === 'notes' ? '#notes' : '#story'}">← ${esc(entry.section === 'notes' ? c.archive : t.all)}</a></p>
+  <p class="reading-notice">${esc(metricsNotice[lang])}</p>
 </main>
+<script src="/reading-metrics.js" defer></script>
 <script>addEventListener('scroll',()=>{const d=document.documentElement;document.querySelector('.progress span').style.transform='scaleX('+Math.min(1,d.scrollTop/((d.scrollHeight-d.clientHeight)||1))+')'},{passive:true})</script>
 ` + footer(lang);
     await writeFile(`dist${prefix[lang]}/${entry.slug}.html`, html);
@@ -289,7 +306,7 @@ for (const lang of langs) {
   const card = (e) => {
     const l = pick(e); const v = e.versions[l];
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
-    return `<li><a href="${path(l, e.slug)}"><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(columnExcerpt(l, e.slug, lead))}</span><span class="m">→</span></a></li>`;
+    return `<li><a href="${path(l, e.slug)}">${dateMarkup(lang, e)}<span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(columnExcerpt(l, e.slug, lead))}</span><span class="m">→</span></a></li>`;
   };
   const featured = featuredNote.versions[pick(featuredNote)];
   const featuredLead = featured.blocks.find((block) => block.kind === 'lead') ?? featured.blocks[0];
@@ -308,14 +325,17 @@ for (const lang of langs) {
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
+      <p class="column-cadence">${esc(c.weekly)}</p>
     </div>
     <a class="column-feature" href="${featuredPath}">
-      <span class="kicker">${esc(c.featured)}</span>
+      <span class="kicker">${esc(featuredNote.published ? c.latest : c.featured)}${featuredNote.published ? ' · ' + dateMarkup(lang, featuredNote) : ''}</span>
       <h3>${esc(featured.title)}</h3>
       <p>${esc(columnExcerpt(pick(featuredNote), featuredNote.slug, featuredLead.text))}</p>
       <span class="column-action">${esc(c.read)} <span aria-hidden="true">→</span></span>
     </a>
+    <h3 class="column-archive-heading">${esc(c.earlier)}</h3>
     <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>
+    ${followBlock(lang)}
   </section>
   <details class="shelf" id="story">
     <summary><span class="shelf-title">${esc(t.story)}</span><span class="shelf-count">${story.length} ${esc(t.chapters)}</span><span class="shelf-icon" aria-hidden="true"></span></summary>
@@ -330,6 +350,8 @@ for (const lang of langs) {
 ` + footer(lang);
   await writeFile(`dist${prefix[lang]}/journal.html`, journal);
   sitemap.push(url(lang, 'journal'));
+  const feed = [featuredNote, ...notes.filter(e => e !== featuredNote)].filter(e => e.versions[lang]);
+  await writeFile(`dist${prefix[lang]}/column.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(c.name + ' · Marina Ravliuk')}</title><link>${url(lang, 'journal')}#notes</link><description>${esc(t.intro)}</description><language>${lang}</language><atom:link href="${origin}${prefix[lang]}/column.xml" rel="self" type="application/rss+xml"/>${feed.map(e => `<item><title>${esc(e.versions[lang].title)}</title><link>${url(lang, e.slug)}</link><guid isPermaLink="true">${url(lang, e.slug)}</guid><description>${esc(columnExcerpt(lang, e.slug, e.versions[lang].blocks[0].text))}</description>${e.published ? `<pubDate>${new Date(e.published + 'T00:00:00Z').toUTCString()}</pubDate>` : ''}</item>`).join('')}</channel></rss>\n`);
 }
 
 const xml = await readFile('dist/sitemap.xml', 'utf8');

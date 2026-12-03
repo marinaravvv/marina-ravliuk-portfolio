@@ -392,6 +392,10 @@ translations.uk.doorNotesKicker = "Колонка";
 translations.en.doorNotesKicker = "Column";
 translations.it.doorNotesKicker = "Rubrica";
 translations.ru.doorNotesKicker = "Колонка";
+translations.uk.doorNotesMeta = "Новий текст щотижня";
+translations.en.doorNotesMeta = "A new piece every week";
+translations.it.doorNotesMeta = "Un nuovo testo ogni settimana";
+translations.ru.doorNotesMeta = "Новый текст каждую неделю";
 
 function setLanguage(language) {
   const copy = translations[language] || translations.en;

@@ -12,3 +12,9 @@ The source for [marinaravliuk.com](https://marinaravliuk.com), Marina Ravliuk’
 | `scripts/publish-editorial.mjs` | Builds the current site into `dist`, including `/ua/`, `/en/`, `/it/` and `/ru/` |
 
 Install dependencies with `npm install`, run `npm run build` to generate the static site, then run `npm run preview` to open it locally. Cloudflare Pages uses `dist` as its output directory.
+
+## Weekly column
+
+Add a new `notes` item to `content/diary/index.json` with a unique `slug`, an existing `theme`, an `image` name, and `published` in `YYYY-MM-DD` format (the actual publication date). Supply `uk.md`, `en.md`, `it.md` and `ru.md` in `content/diary/<slug>/`. The newest dated piece automatically becomes the featured issue; earlier pieces remain in the archive. Leave historical entries undated unless the original dates can be verified. The build generates article metadata, sitemap entries and a separate RSS feed for each language (`/column.xml`, `/en/column.xml`, `/it/column.xml`, `/ru/column.xml`).
+
+Reading signals: bind `READING_METRICS` to the Cloudflare Analytics Engine dataset `marina_reading` (use a separate `marina_reading_preview` dataset in preview). The dashboard/query must remain inside the authenticated Cloudflare account. Events record a count per page load of article slug, language, event name and broad source only. `half` requires 50% of the article and at least 20 seconds in the foreground; `end` requires 90% and at least 45 seconds. These are estimates, not verified reads or unique readers. Browser DNT/GPC signals are respected. Example weekly query: `SELECT blob1 AS article, blob2 AS language, blob3 AS event, blob4 AS source, SUM(_sample_interval) AS events FROM marina_reading WHERE timestamp >= NOW() - INTERVAL '7' DAY GROUP BY article, language, event, source ORDER BY events DESC`. The endpoint has no public data-read functionality.
