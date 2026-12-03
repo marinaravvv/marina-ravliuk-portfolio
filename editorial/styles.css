@@ -48,7 +48,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .section-kicker>span:first-child{color:var(--caramel)}
 .intro-grid{display:grid;grid-template-columns:1fr .72fr;gap:10%;align-items:end;margin:32px 0 55px}
 .intro-grid h2,.section-heading h2,.approach-top h2,.contact-text h2{margin:0;color:var(--chocolate);font:800 clamp(34px,4.6vw,68px)/1.08 var(--display);letter-spacing:-.07em}
-.intro-copy{max-width:520px;color:#55483d}
+.intro-copy{max-width:520px;color:var(--brown)}
 .intro-copy>p:first-child{font-size:14px;line-height:1.9}
 .intro-note{display:flex;align-items:center;gap:12px;margin:22px 0 0;color:var(--brown);font-size:11px}
 .note-mark{display:grid;place-items:center;width:27px;height:27px;flex:none;border-radius:50%;background:var(--powder);color:var(--chocolate);font-size:13px}
@@ -78,11 +78,11 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .approach-grid article{padding-top:15px;border-top:1px solid rgba(48,34,25,.25)}
 .approach-grid article>span{color:var(--caramel);font-size:9px;letter-spacing:.1em}
 .approach-grid h3{margin:18px 0 9px;color:var(--chocolate);font:800 16px var(--display);letter-spacing:-.035em}
-.approach-grid p{margin:0;color:#62554c;font-size:11px;line-height:1.8}
+.approach-grid p{margin:0;color:var(--brown);font-size:11px;line-height:1.8}
 .approach-quote{position:relative;max-width:800px;margin:0 auto;text-align:center;padding:0 38px}
 .quote-mark{color:var(--caramel);font:400 62px/.7 var(--serif)}
 .approach-quote p{margin:0 0 20px;color:var(--brown);font:400 clamp(21px,3vw,37px)/1.45 var(--serif)}
-.quote-byline{color:#716357;font-size:8px;letter-spacing:.14em}
+.quote-byline{color:var(--brown);font-size:8px;letter-spacing:.14em}
 .journal-section{padding-top:clamp(78px,9vw,124px);padding-bottom:clamp(55px,7vw,92px);background:var(--powder);color:var(--chocolate)}
 .journal-heading{display:grid;grid-template-columns:.42fr 1fr;gap:40px;align-items:start}
 .journal-heading .section-kicker,.journal-heading .section-kicker>span:first-child{color:var(--brown)}
@@ -104,7 +104,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .journal-card-pattern>.journal-label,.journal-card-pattern>h3,.journal-card-pattern>p,.journal-card-stripe>.journal-label,.journal-card-stripe>h3,.journal-card-stripe>p{position:relative;z-index:1}
 .journal-label{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#4a3428}
 .journal-card h3{max-width:330px;margin:auto 0 13px;font:800 clamp(19px,2vw,26px)/1.2 var(--display);letter-spacing:-.045em}
-.journal-card p{margin:0;color:#44352c;font-size:12px;line-height:1.75}
+.journal-card p{margin:0;color:var(--brown);font-size:12px;line-height:1.75}
 .journal-card-stripe .journal-label,.journal-card-stripe p{color:var(--milk)}
 .journal-beyond{display:grid;grid-template-columns:1fr minmax(180px,.52fr);align-items:center;gap:32px;margin:48px 0 40px;padding:27px 0;border-top:1px solid rgba(48,34,25,.3);border-bottom:1px solid rgba(48,34,25,.3)}
 .journal-beyond>div{max-width:690px}
@@ -120,7 +120,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .contact-section .section-kicker,.contact-section .section-kicker>span:first-child{color:#4a3428}
 .contact-text h2{margin:28px 0 20px;color:var(--chocolate)}
 .contact-text h2 em{color:#4a3428}
-.contact-text>p{max-width:580px;margin-bottom:28px;color:#44352c;font-size:13px;line-height:1.85}
+.contact-text>p{max-width:580px;margin-bottom:28px;color:var(--brown);font-size:13px;line-height:1.85}
 .button-light{background:var(--chocolate);color:var(--milk)}
 .button-light span:last-child{color:var(--powder);font-size:16px}
 .site-footer{display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;gap:20px;padding:24px var(--pad) 20px;background:var(--chocolate);border-top:1px solid rgba(240,233,221,.2);color:var(--milk)}
@@ -501,7 +501,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .eight-brand h2 span{color:var(--powder)}
 .eight-brand>span{font:600 11px/1.3 var(--sans);letter-spacing:.2em;color:var(--powder)}
 .eight-tagline{margin:24px 0 16px;font:italic 400 clamp(24px,3vw,41px)/1.23 var(--serif);letter-spacing:-.025em;color:var(--milk)}
-.eight-intro{max-width:45ch;margin:0 0 24px;font:400 15px/1.7 var(--sans);color:#e9dfd0}
+.eight-intro{max-width:45ch;margin:0 0 24px;font:400 15px/1.7 var(--sans);color:var(--cream)}
 .eight-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px;padding:18px 0;margin-bottom:20px;border-top:1px solid #a9c5e266;border-bottom:1px solid #a9c5e266}
 .eight-dates div{display:grid;gap:5px;min-width:0}
 .eight-dates div>span{font:500 11px/1.4 var(--sans);color:var(--powder);text-transform:uppercase;letter-spacing:.07em}
@@ -530,3 +530,4 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 @media(max-width:800px){.after-eight{grid-template-columns:1fr;gap:36px}.eight-visual{max-width:520px}.eight-brand h2{font-size:clamp(72px,17vw,122px)}.screen-clock{font-size:clamp(38px,11vw,82px)}}
 @media(max-width:360px){.eight-screen{padding:11%;border-width:3px}.screen-clock{font-size:36px}.screen-top,.screen-bottom{font-size:6px}.eight-signal,.eight-caption{font-size:8px}.eight-dates{gap:12px}}
 #journal .stage-text .diary-home-intro{margin-bottom:22px}
+button,input,textarea,select{font-family:var(--sans)}
