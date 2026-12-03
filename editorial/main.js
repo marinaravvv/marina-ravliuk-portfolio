@@ -410,7 +410,6 @@ Object.assign(translations.it,{"qIntro": "Analisi veloce in tre clic", "qTaskLab
 Object.assign(translations.ru,{"qIntro": "Быстрый разбор в три клика", "qTaskLabel": "Что отнимает больше всего времени?", "qTask1": "Письма и сообщения клиентам", "qTask2": "Заявки и CRM", "qTask3": "Документы и отчёты", "qTask4": "Перенос данных между сервисами", "qTask5": "Другое", "qPeopleLabel": "Сколько людей этим занимается?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "Как часто?", "qFreq1": "Каждый день", "qFreq2": "Каждую неделю", "qFreq3": "Каждый месяц", "formMessage": "Расскажите чуть подробнее (необязательно)", "formInvalid": "Укажите имя, email и выберите задачу или опишите её."});
 
 // Contact: also for solo experts, not only teams.
-Object.assign(translations.uk,{navNow:"Зараз"});Object.assign(translations.en,{navNow:"Now"});Object.assign(translations.it,{navNow:"Adesso"});Object.assign(translations.ru,{navNow:"Сейчас"});
 Object.assign(translations.uk,{"contactTitle": "Що забирає у вас<br />забагато <em>часу?</em>", "contactText": "Опишіть одну задачу, яка регулярно забирає час у вас чи у вашої команди. Обговоримо, що можна спростити.", "qPeopleLabel": "Хто цим займається?", "qPeople1": "Тільки я", "qPeople2": "2–5 людей", "qPeople3": "6+ людей"});
 Object.assign(translations.en,{"contactTitle": "What takes up<br />too much of <em>your time?</em>", "contactText": "Tell me which tasks keep repeating or slow you or your team down. Together, we can see whether AI, automation or integrations can help.", "qPeopleLabel": "Who does it?", "qPeople1": "Just me", "qPeople2": "2–5 people", "qPeople3": "6+ people"});
 Object.assign(translations.it,{"contactTitle": "Quale attività ti porta via<br />troppo <em>tempo?</em>", "contactText": "Raccontami quali attività si ripetono o rallentano te o il tuo team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili.", "qPeopleLabel": "Chi se ne occupa?", "qPeople1": "Solo io", "qPeople2": "2–5 persone", "qPeople3": "6+ persone"});
@@ -433,9 +432,6 @@ function setLanguage(language) {
   if (storyEntry) storyEntry.href = diaryRoot + "/perestaty-movchaty";
   document.querySelectorAll("a[data-diary-path]").forEach((link) => {
     link.href = diaryRoot + "/journal";
-  });
-  document.querySelectorAll("a[data-now-path]").forEach((link) => {
-    link.href = diaryRoot + "/now";
   });
   document.querySelectorAll("a[data-diary-notes]").forEach((link) => {
     link.href = diaryRoot + "/journal#notes";

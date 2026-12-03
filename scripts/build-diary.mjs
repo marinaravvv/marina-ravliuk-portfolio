@@ -171,32 +171,12 @@ ${articleMeta}
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=13">
-<link rel="stylesheet" href="/diary.css?v=16">
+<link rel="stylesheet" href="/diary.css?v=17">
 <script src="/web-analytics.js" defer></script>
 <script src="/newsletter.js" defer></script>
 </head>
 <body>`;
 }
-
-// "Now" page: what Marina is doing this month. Update the items and the date by hand.
-const nowPage = {
-  updated: { uk: 'Оновлено: грудень 2026', en: 'Updated: December 2026', it: 'Aggiornato: dicembre 2026', ru: 'Обновлено: декабрь 2026' },
-  title: { uk: 'Зараз', en: 'Now', it: 'Adesso', ru: 'Сейчас' },
-  intro: {
-    uk: 'Що відбувається в моєму житті й роботі саме цього місяця. Не резюме, а знімок моменту.',
-    en: 'What is happening in my life and work this month. Not a CV, just a snapshot of the moment.',
-    it: 'Cosa succede nella mia vita e nel mio lavoro questo mese. Non un curriculum, solo un’istantanea.',
-    ru: 'Что происходит в моей жизни и работе именно в этом месяце. Не резюме, а снимок момента.',
-  },
-  items: [
-    { k: { uk: 'Живу', en: 'Living', it: 'Vivo', ru: 'Живу' }, v: { uk: 'У Мілані.', en: 'In Milan.', it: 'A Milano.', ru: 'В Милане.' } },
-    { k: { uk: 'Будую', en: 'Building', it: 'Costruisco', ru: 'Строю' }, v: { uk: 'AI-агентів і автоматизації для бізнесу. І супроводжую дві клієнтські системи після запуску: дивлюся, щоб оплати, доступи й листи працювали без збоїв.', en: 'AI agents and automations for businesses. I also look after two client systems after launch, making sure payments, access and emails keep working.', it: 'Agenti AI e automazioni per le aziende. E seguo due sistemi di clienti dopo il lancio, perché pagamenti, accessi ed email funzionino senza intoppi.', ru: 'AI-агентов и автоматизации для бизнеса. И сопровождаю две клиентские системы после запуска: слежу, чтобы оплаты, доступы и письма работали без сбоев.' } },
-    { k: { uk: 'Готую', en: 'Preparing', it: 'Preparo', ru: 'Готовлю' }, v: { uk: '8PM, моє англомовне шоу про технології, науку й культуру. Прев’ю 25 грудня, перший випуск 1 січня.', en: '8PM, my English-language show about technology, science and culture. Preview on 25 December, first episode on 1 January.', it: '8PM, il mio show in inglese su tecnologia, scienza e cultura. Anteprima il 25 dicembre, prima puntata il 1° gennaio.', ru: '8PM, моё англоязычное шоу о технологиях, науке и культуре. Превью 25 декабря, первый выпуск 1 января.' } },
-    { k: { uk: 'Вчуся', en: 'Learning', it: 'Studio', ru: 'Учусь' }, v: { uk: 'AI Engineering за власною програмою з восьми томів: від того, як працює комп’ютер, до AI-систем, яким можна довіряти в реальній роботі.', en: 'AI engineering, following my own eight-volume programme: from how a computer works to AI systems you can trust in real work.', it: 'AI engineering, con un mio programma in otto volumi: da come funziona un computer ai sistemi AI di cui ci si può fidare nel lavoro vero.', ru: 'AI Engineering по собственной программе из восьми томов: от того, как работает компьютер, до AI-систем, которым можно доверять в реальной работе.' } },
-    { k: { uk: 'Пишу', en: 'Writing', it: 'Scrivo', ru: 'Пишу' }, v: { uk: 'Колонку в щоденнику, новий текст щотижня. Про гроші, рішення і те, як технології змінюють звичайне життя.', en: 'A column in my diary, a new piece every week. About money, decisions and how technology changes ordinary life.', it: 'Una rubrica nel mio diario, un nuovo testo ogni settimana. Su soldi, scelte e su come la tecnologia cambia la vita di tutti i giorni.', ru: 'Колонку в дневнике, новый текст каждую неделю. О деньгах, решениях и о том, как технологии меняют обычную жизнь.' } },
-  ],
-  cta: { uk: 'Написати мені', en: 'Write to me', it: 'Scrivimi', ru: 'Написать мне' },
-};
 
 function topbar(lang, switches) {
   const t = ui[lang];
@@ -231,7 +211,7 @@ function footer(lang) {
 <footer class="mini-foot">
   <div class="mf-row">
     <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARINA <em>Rav</em></a><span>${esc(t.pfLine)} ${esc(t.pfSign)}</span></p>
-    <nav class="mf-nav" aria-label="Site"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a><a href="${path(lang, 'now')}">${esc(nowPage.title[lang])}</a><a href="${homePath[lang]}#services">${esc(t.work)}</a></nav>
+    <nav class="mf-nav" aria-label="Site"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a><a href="${homePath[lang]}#services">${esc(t.work)}</a></nav>
     <nav class="mf-social" aria-label="Social">${social}</nav>
   </div>
   <p class="mf-copy">© ${new Date().getFullYear()} Marina Ravliuk</p>
@@ -380,24 +360,6 @@ for (const lang of langs) {
   sitemap.push(url(lang, 'journal'));
   const feed = [featuredNote, ...notes.filter(e => e !== featuredNote)].filter(e => e.versions[lang]);
   await writeFile(`dist${prefix[lang]}/column.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(c.name + ' · Marina Ravliuk')}</title><link>${url(lang, 'journal')}#notes</link><description>${esc(t.intro)}</description><language>${lang}</language><atom:link href="${origin}${prefix[lang]}/column.xml" rel="self" type="application/rss+xml"/>${feed.map(e => `<item><title>${esc(e.versions[lang].title)}</title><link>${url(lang, e.slug)}</link><guid isPermaLink="true">${url(lang, e.slug)}</guid><description>${esc(columnExcerpt(lang, e.slug, e.versions[lang].blocks[0].text))}</description>${e.published ? `<pubDate>${new Date(e.published + 'T00:00:00Z').toUTCString()}</pubDate>` : ''}</item>`).join('')}</channel></rss>\n`);
-}
-
-for (const lang of langs) {
-  const alternates = langs.map((l) => [l, url(l, 'now')]);
-  const html = head({ lang, title: `${nowPage.title[lang]} · Marina Ravliuk`, description: nowPage.intro[lang], canonical: url(lang, 'now'), alternates, type: 'website' })
-    + topbar(lang, languageLinks(lang, langs, 'now')) + `
-<main class="journal now-page">
-  <header class="journal-head">
-    <p class="now-date">${esc(nowPage.updated[lang])}</p>
-    <h1>${esc(nowPage.title[lang])}</h1>
-    <p class="intro">${esc(nowPage.intro[lang])}</p>
-  </header>
-  <dl class="now-list">${nowPage.items.map((i) => `<div><dt>${esc(i.k[lang])}</dt><dd>${esc(i.v[lang])}</dd></div>`).join('')}</dl>
-  <p class="now-cta"><a href="${homePath[lang]}#contact">${esc(nowPage.cta[lang])} →</a></p>
-</main>
-` + footer(lang);
-  await writeFile(`dist${prefix[lang]}/now.html`, html);
-  sitemap.push(url(lang, 'now'));
 }
 
 const xml = await readFile('dist/sitemap.xml', 'utf8');
