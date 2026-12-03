@@ -415,6 +415,12 @@ Object.assign(translations.en,{"contactTitle": "What takes up<br />too much of <
 Object.assign(translations.it,{"contactTitle": "Quale attività ti porta via<br />troppo <em>tempo?</em>", "contactText": "Raccontami quali attività si ripetono o rallentano te o il tuo team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili.", "qPeopleLabel": "Chi se ne occupa?", "qPeople1": "Solo io", "qPeople2": "2–5 persone", "qPeople3": "6+ persone"});
 Object.assign(translations.ru,{"contactTitle": "Что отнимает у вас<br />слишком много <em>времени?</em>", "contactText": "Расскажите, какие задачи повторяются или замедляют вас или вашу команду. Вместе определим, помогут ли здесь AI, автоматизация или интеграции.", "qPeopleLabel": "Кто этим занимается?", "qPeople1": "Только я", "qPeople2": "2–5 человек", "qPeople3": "6+ человек"});
 
+// Homepage: start-here texts and compact 8PM strip.
+Object.assign(translations.uk,{"startHere": "Почніть звідси", "startK1": "Моя історія", "startT1": "Дівчинка із Сокирян і правило бути зручною", "startK2": "Бізнес", "startT2": "Що я зрозуміла після запуску Mamma Mia Trips", "startK3": "Колонка", "startT3": "Тиша після ціни", "eightShort": "Моє англомовне шоу про технології, науку й культуру."});
+Object.assign(translations.en,{"startHere": "Start here", "startK1": "My story", "startT1": "The girl from Sokyriany who learned not to make a fuss", "startK2": "Business", "startT2": "What I learned after launching Mamma Mia Trips", "startK3": "Column", "startT3": "The silence after I named my price", "eightShort": "My English-language show about technology, science and culture."});
+Object.assign(translations.it,{"startHere": "Inizia da qui", "startK1": "La mia storia", "startT1": "La bambina di Sokyriany che aveva imparato a non dare fastidio", "startK2": "Impresa", "startT2": "Cosa ho capito dopo il lancio di Mamma Mia Trips", "startK3": "Rubrica", "startT3": "Il silenzio dopo aver detto il prezzo", "eightShort": "Il mio show in inglese su tecnologia, scienza e cultura."});
+Object.assign(translations.ru,{"startHere": "Начните отсюда", "startK1": "Моя история", "startT1": "Девочка из Сокирян и правило быть удобной", "startK2": "Бизнес", "startT2": "Что я поняла после запуска Mamma Mia Trips", "startK3": "Колонка", "startT3": "Тишина после цены", "eightShort": "Моё англоязычное шоу о технологиях, науке и культуре."});
+
 function setLanguage(language) {
   const copy = translations[language] || translations.en;
   document.documentElement.lang = language;
@@ -432,6 +438,9 @@ function setLanguage(language) {
   if (storyEntry) storyEntry.href = diaryRoot + "/perestaty-movchaty";
   document.querySelectorAll("a[data-diary-path]").forEach((link) => {
     link.href = diaryRoot + "/journal";
+  });
+  document.querySelectorAll("a[data-diary-slug]").forEach((link) => {
+    link.href = diaryRoot + "/" + link.dataset.diarySlug;
   });
   document.querySelectorAll("a[data-diary-notes]").forEach((link) => {
     link.href = diaryRoot + "/journal#notes";

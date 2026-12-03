@@ -33,10 +33,10 @@
     else if (now.day < FIRST) text = l.first(days(now.day, FIRST));
     else if (now.day === FIRST) text = l.todayFirst;
     else text = l.live;
-    count.textContent = text;
+    if (count) count.textContent = text;
     const onAir = now.hour === 20;
     root.classList.toggle('is-on-air', onAir);
-    state.firstChild.textContent = onAir ? 'ON AIR ' : 'STANDBY ';
+    if (state) state.firstChild.textContent = onAir ? 'ON AIR ' : 'STANDBY ';
     if (ch) ch.textContent = onAir ? '● ON AIR' : 'CH 08';
   }
   render();
