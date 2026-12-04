@@ -1,35 +1,47 @@
 # Two lines before the flight
 
-^ Before the flight I saw two lines on the test. I didn’t yet know whether to be happy or afraid. I remember how both feelings fit inside me at the same time. It felt like I was standing on the threshold of a new life, I just didn’t yet understand which one.
+^ On the day of my flight I took a test and saw two lines. It was a shock. I didn’t want a child with him. I just wanted to leave.
 
-That year, 2022, I flew to Milan for the first time. I stayed only two days and then went on to France. That’s where I ended up in a hospital, in a country whose language I didn’t speak. I couldn’t properly explain what was happening to me. I couldn’t even say how scared I was. Then I found out I was having a miscarriage.
+We had separated in autumn 2021. When the war came in 2022, we seemed to grow closer again: we have a child together, and maybe he wanted to save the relationship. But there was nothing left inside me. That summer I decided to emigrate. Honestly, it was my way of escaping.
 
-At the hospital I could hear the doctor’s tone and see their face, but I couldn’t understand the words. People were trying to help, and I still felt just as alone.
+That year I flew to Milan for the first time. I stayed only two days and went on to France. My daughter was with me. She was six.
+
+## A country where I didn’t speak the language
+
+A few days later I started bleeding. I knew straight away that something was wrong and went to the hospital. They told me it was a miscarriage, that everything would clear on its own and I just had to wait.
+
+I had never seen so much blood. It hurt a lot. My little daughter was next to me, and I knew I had just lost a life.
+
+At the hospital I heard the tone of voice, saw the doctor’s face and didn’t understand the words. People were trying to help, and I felt no less alone for it. Suddenly I didn’t want to stay in France at all. I wanted to go home. To my school, my team, my friends. Just not to him.
 
 ## At what cost
 
-I went back to Kyiv. There was my ex again. Two lines again. This time I was afraid to be happy before anything had even happened.
+I went back to Kyiv. He was living in my flat, which I paid for. We lived in separate rooms, and it was already clear that it was over. But he didn’t want to leave.
 
-For a long time it was hard to admit something to myself: I didn’t want children. Especially not with my ex. Sometimes I wonder if it was a way of trying to make me stay. But at what cost?
+In October 2022 I saw two lines again. I absolutely shouldn’t have got pregnant: only a few months had passed since the miscarriage. I didn’t want this child. But I couldn’t bring myself to have an abortion either. So I just waited until I could go for an ultrasound.
 
-## When I had to go back to the doctor
+For a long time it was hard to say one thing honestly to myself: I didn’t want children. Least of all with my ex. Sometimes I think maybe this was a way to keep me. But at what cost?
 
-And then another ultrasound, silence, and the words that there was no heartbeat. After the procedure I went to work. On the outside the day went on as usual. Inside I wanted to lie down and never go anywhere again.
+## When I had to see the doctor again
 
-I started having blood tests. My hCG was supposed to go down, but it kept rising. I opened Google and came across the words “tumour” and “metastases.” A search engine doesn’t know who is asking or in what state. It simply puts the worst scenarios next to the most likely ones, and night-time anxiety can’t tell one from the other. I read and became afraid of something entirely different.
+It was very early, about three weeks. And the bleeding started again. An ultrasound, silence, and the words that the pregnancy had stopped and I needed a D&C. Honestly? I felt relief. Maybe I wouldn’t have dared myself. And God seemed to sense that I didn’t want this child, and took it.
 
-Later I learned that I had a partial molar pregnancy. Ahead of me were methotrexate and five operations. I was nauseous and dizzy, and after the hospital I went to work, because I had bills to pay and a daughter to look after.
+During the procedure my gynaecologist noticed something and sent the tissue for histology. When the results came, I saw the diagnosis: a partial molar pregnancy. I opened Google and came across the words “tumour” and “metastases”. A search engine doesn’t know who is asking or in what state. It just puts the worst scenarios next to the most likely ones, and night-time anxiety can’t tell them apart.
 
-! Before my third operation, the doctor said that if there was bleeding, they might have to remove my uterus.
+My hCG was supposed to fall, and it kept rising. I gave blood every week. Then came a second D&C, methotrexate and a year under observation at the oncology centre in Kyiv. In that year I had five operations under general anaesthesia. I felt sick and dizzy, and after some of the operations I lay in the hospital for a few hours and then went to work, because I had to pay for our life and look after my daughter.
 
-I waited for the anaesthetic and thought about my daughter. I was twenty-nine. There was still so much I wanted to do.
+! During one of the operations I started bleeding, and they nearly removed my uterus.
 
-## A bill I paid on my own
+I waited for the anaesthetic and thought about my daughter. I was twenty-nine. There was still so much I wanted. When I woke up and heard they had managed to save my uterus, I burst into tears.
 
-I paid for everything myself. Nobody helped me with the cost. And that’s before we get to emotional support.
+I also have congenital anaemia. Because of the frequent bleeding my iron dropped very sharply, and I was constantly taking it, including by IV.
 
-What I really needed then was to hear an explanation in my own language. In France I couldn’t properly explain what was happening to me. Once I was home, I tried to make sense of my test results by searching online.
+## The bill I paid myself
 
-When I woke up and heard they’d been able to save my uterus, I cried.
+I paid for everything myself. Every operation, every test, every IV drip. Nobody helped me financially. I won’t even mention emotional support.
 
-It got easier with time. Sometimes I still dream about the hospital lights and blood. I wake up and take a few seconds to check where I am.
+We divorced, and he finally left my flat. But for a long time I was still paying off his debts: he had borrowed from my mum and my brother-in-law, and I was the one who paid them back. He doesn’t support our child. I don’t need anything from him, and I’m actually glad he isn’t in our life.
+
+In spring 2024 the doctor told me I was completely healthy. Now I have a full check-up every six months and a blood test every three.
+
+With time it got easier. Sometimes I still dream of hospital lights and blood. I wake up and for a few seconds check where I am.

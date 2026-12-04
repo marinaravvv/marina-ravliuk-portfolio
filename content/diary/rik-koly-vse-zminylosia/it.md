@@ -1,35 +1,47 @@
 # Due linee prima del volo
 
-^ Prima del volo ho visto due linee sul test. Non sapevo ancora se essere felice o avere paura. Ricordo come queste due sensazioni stessero dentro di me nello stesso momento. Mi sembrava di essere sulla soglia di una nuova vita, solo che non capivo ancora quale.
+^ Il giorno del volo ho fatto un test e ho visto due linee. È stato uno shock. Non volevo un figlio da lui. Volevo solo andarmene.
 
-Quell’anno, il 2022, sono arrivata a Milano per la prima volta. Ci sono rimasta solo due giorni e poi sono ripartita per la Francia. È lì che mi sono ritrovata in ospedale, in un paese di cui non conoscevo la lingua. Non riuscivo a spiegare bene cosa mi stesse succedendo. Non riuscivo nemmeno a dire quanta paura avevo. Poi ho saputo che stavo avendo un aborto spontaneo.
+Ci eravamo separati nell’autunno del 2021. Quando nel 2022 è arrivata la guerra, sembrava che ci fossimo riavvicinati: abbiamo una figlia insieme e forse lui voleva salvare il rapporto. Ma dentro di me non era rimasto più niente. Quell’estate ho deciso di emigrare. A dire il vero, era il mio modo di scappare.
 
-In ospedale sentivo il tono del medico, vedevo il suo viso e non capivo le parole. Cercavano di aiutarmi, e io mi sentivo sola lo stesso.
+Quell’anno sono arrivata a Milano per la prima volta. Ci sono rimasta solo due giorni e poi sono andata in Francia. Con me c’era mia figlia, aveva sei anni.
+
+## Un paese di cui non conoscevo la lingua
+
+Dopo qualche giorno ho cominciato a sanguinare. Ho capito subito che qualcosa non andava e sono andata in ospedale. Lì mi hanno detto che era un aborto spontaneo, che tutto si sarebbe risolto da solo e che dovevo solo aspettare.
+
+Non avevo mai visto così tanto sangue. Mi faceva molto male. Accanto a me c’era la mia bambina, e io sapevo di aver appena perso una vita.
+
+In ospedale sentivo il tono delle voci, vedevo il viso del medico e non capivo le parole. Le persone cercavano di aiutarmi, eppure non mi sentivo meno sola. E all’improvviso non ho più voluto restare in Francia. Volevo tornare a casa. Dalla mia scuola, dal mio team, dai miei amici. Solo non da lui.
 
 ## A quale prezzo
 
-Sono tornata a Kyiv. Di nuovo il mio ex. Di nuovo due linee. Stavolta avevo paura di essere felice ancora prima che succedesse qualcosa.
+Sono tornata a Kyiv. Lui viveva nel mio appartamento, che pagavo io. Dormivamo in stanze separate ed era già chiaro che era finita. Ma lui non voleva andarsene.
 
-Per molto tempo ho fatto fatica ad ammettere una cosa: non volevo figli. Tanto meno dal mio ex. A volte mi chiedo se fosse un modo per trattenermi. Ma a quale prezzo?
+Nell’ottobre del 2022 ho visto di nuovo due linee. Non avrei assolutamente dovuto rimanere incinta: erano passati solo pochi mesi dall’aborto spontaneo. Non volevo quel bambino. Ma non riuscivo nemmeno a decidermi per un aborto. Così aspettavo soltanto di poter fare l’ecografia.
+
+Per molto tempo mi è stato difficile dire a me stessa una cosa con sincerità: non volevo figli. Tanto meno dal mio ex. A volte penso che forse in questo modo volessero trattenermi. Ma a quale prezzo?
 
 ## Quando sono dovuta tornare dal medico
 
-E poi di nuovo un’ecografia, il silenzio e le parole: non c’è battito. Dopo il raschiamento sono andata a lavorare. Da fuori la giornata andava avanti come sempre. Dentro avevo voglia di sdraiarmi e non andare più da nessuna parte.
+Era prestissimo, circa tre settimane. E di nuovo il sangue. L’ecografia, il silenzio e le parole: la gravidanza si è fermata, bisogna fare un raschiamento. Sinceramente? Ho provato sollievo. Forse da sola non ci sarei riuscita. E Dio sembrava aver sentito che non volevo quel bambino, e l’ha preso.
 
-Ho iniziato a fare le analisi. L’hCG doveva scendere, invece saliva. Ho aperto Google e mi sono imbattuta nelle parole «tumore» e «metastasi». Un motore di ricerca non sa chi sta chiedendo né in che stato è. Mette semplicemente gli scenari peggiori accanto a quelli più probabili, e l’ansia notturna non sa distinguerli. Leggevo e avevo paura di qualcosa di completamente diverso.
+Durante l’intervento la mia ginecologa ha notato qualcosa e ha mandato il tessuto all’esame istologico. Quando sono arrivati i risultati, ho letto la diagnosi: mola idatiforme parziale. Ho aperto Google e ho trovato le parole “tumore” e “metastasi”. Un motore di ricerca non sa chi sta chiedendo né in che stato. Mette gli scenari peggiori accanto a quelli più probabili, e l’ansia della notte non sa distinguerli.
 
-Poi ho scoperto di avere una mola idatiforme parziale. Davanti a me c’erano il metotrexato e cinque interventi. Avevo nausea e giramenti di testa, e dopo l’ospedale andavo a lavorare, perché avevo le spese da pagare e una figlia di cui occuparmi.
+Il mio hCG doveva scendere e invece saliva. Ogni settimana facevo le analisi del sangue. Poi un secondo raschiamento, il metotrexato e un anno in cura al centro oncologico di Kyiv. In quell’anno ho subito cinque interventi in anestesia generale. Avevo la nausea, mi girava la testa, e dopo alcuni interventi restavo qualche ora in ospedale e poi andavo a lavorare, perché dovevo pagare le spese e occuparmi di mia figlia.
 
-! Prima del terzo intervento il medico mi ha detto che, in caso di emorragia, avrebbero potuto dover asportare l’utero.
+! Durante uno degli interventi ho avuto un’emorragia e per poco non mi hanno tolto l’utero.
 
-Aspettavo l’anestesia e pensavo a mia figlia. Avevo ventinove anni. Volevo ancora fare così tante cose.
+Aspettavo l’anestesia e pensavo a mia figlia. Avevo ventinove anni. Volevo ancora così tante cose. Quando mi sono svegliata e ho sentito che l’utero era salvo, sono scoppiata a piangere.
 
-## Un conto che ho pagato da sola
+Ho anche un’anemia congenita. Per le emorragie frequenti il ferro scendeva bruscamente, e lo prendevo di continuo, anche per flebo.
 
-Ho pagato tutto da sola. Nessuno mi ha aiutata con le spese. Del sostegno morale, poi, non parliamo.
+## Il conto che ho pagato da sola
 
-Quanto mi sarebbe servito, allora, sentirmi spiegare le cose nella mia lingua. In Francia non riuscivo a dire bene che cosa mi stesse succedendo. Una volta a casa, cercavo su internet di capire i risultati degli esami.
+Ho pagato tutto da sola. Ogni intervento, ogni analisi, ogni flebo. Nessuno mi ha aiutata economicamente. Del sostegno emotivo non parlo nemmeno.
 
-Quando mi sono svegliata e mi hanno detto che erano riusciti a salvare l’utero, sono scoppiata a piangere.
+Abbiamo divorziato e lui finalmente se n’è andato dal mio appartamento. Ma per molto tempo ho continuato a pagare i suoi debiti: si era fatto prestare soldi da mia madre e da mio cognato, e a restituirli ero io. A nostra figlia non dà alcun aiuto. Da lui non voglio niente, e anzi sono contenta che non faccia parte della nostra vita.
 
-Col tempo è andata meglio. A volte sogno ancora le luci dell’ospedale e il sangue. Mi sveglio e ci metto qualche secondo a capire dove sono.
+Nella primavera del 2024 il medico mi ha detto che ero completamente guarita. Ora ogni sei mesi faccio un check-up completo e ogni tre mesi le analisi del sangue.
+
+Col tempo è diventato più facile. A volte sogno ancora le luci dell’ospedale e il sangue. Mi sveglio e per qualche secondo controllo dove sono.
