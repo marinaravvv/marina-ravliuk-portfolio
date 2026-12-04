@@ -488,3 +488,21 @@ mobileMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click"
 
 
 
+
+// Quiet scroll reveals
+(() => {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const sel = '.section-kicker,.section-heading,.section-heading-row,.service-item,.services-footnote,.cases-button,.intro-grid>*,.approach-top,.approach-grid>*,.approach-quote,.diary-start-list>*,.contact-text,.contact-form,.rav-contact-photo,.step-offer';
+  const els = [...document.querySelectorAll(sel)].filter((el) => el.getBoundingClientRect().top > innerHeight * 0.9);
+  if (!els.length) return;
+  document.documentElement.classList.add('js-motion');
+  els.forEach((el) => {
+    const sibs = [...el.parentElement.children].filter((c) => els.includes(c));
+    el.style.setProperty('--rv-d', Math.min(sibs.indexOf(el), 4) * 0.09 + 's');
+    el.classList.add('rv');
+  });
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  els.forEach((el) => io.observe(el));
+})();

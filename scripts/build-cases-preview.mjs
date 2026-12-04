@@ -109,6 +109,11 @@ const css = `
 .cases-own{margin:clamp(48px,7vw,80px) 0 18px;font:800 clamp(26px,3.6vw,40px)/1.1 var(--display);letter-spacing:-.03em}
 .cases-cta{display:inline-block;margin-top:clamp(36px,5vw,56px);padding:16px 22px;background:var(--chocolate);color:var(--milk);font:500 16px/1.2 var(--sans);text-decoration:none}
 .cases-cta:hover{background:var(--brown)}
+@keyframes rvup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.js-motion .case,.js-motion .lead-case{opacity:0}
+.js-motion .in{animation:rvup .9s cubic-bezier(.2,.7,.2,1) both}
+.case-btn{transition:background .2s,transform .2s}.case-btn:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.js-motion .case,.js-motion .lead-case{opacity:1}.js-motion .in{animation:none}}
 `;
 
 for (const [lang, page] of Object.entries(pages)) {
@@ -191,6 +196,7 @@ ${items}
   <a class="cases-cta" href="${page.homePath}#project-form">${esc(page.cta)} →</a>
 </main>
 <a class="float-support" href="${supportUrl}" target="_blank" rel="noopener noreferrer"><span>${esc(page.support)}</span></a>
+<script>(()=>{if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('js-motion');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});document.querySelectorAll('.case,.lead-case').forEach(el=>io.observe(el))})();</script>
 </body>
 </html>
 `;

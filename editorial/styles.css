@@ -494,12 +494,21 @@ button,input,textarea,select{font-family:var(--sans)}
 .diary-start-list a:hover strong{color:var(--blue-ink)}
 @media(max-width:720px){.diary-start-list a{grid-template-columns:34px 1fr auto}.diary-start-list .ds-k{grid-column:2;grid-row:1}.diary-start-list strong{grid-column:2;grid-row:2}.diary-start-list a>span[aria-hidden]{grid-column:3;grid-row:2}}
 
-.cases-teaser{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:8px 32px;align-items:end;margin-top:28px;padding:clamp(22px,3vw,34px) clamp(22px,3.4vw,40px);background:var(--chocolate);color:var(--milk);text-decoration:none;transition:background .25s}
-.cases-teaser:hover{background:var(--brown)}
-.cases-teaser:focus-visible{outline:2px solid var(--blue-ink);outline-offset:4px}
-.ct-k{grid-column:1/-1;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--powder)}
-.ct-t{font:800 clamp(22px,2.6vw,32px)/1.12 var(--display);letter-spacing:-.03em;max-width:24ch}
-.ct-names{grid-column:1;font:italic 400 clamp(14px,1.4vw,17px)/1.5 var(--serif);color:var(--cream);opacity:.85}
-.ct-cta{grid-column:2;grid-row:2/4;align-self:center;display:inline-flex;gap:12px;align-items:center;padding:14px 20px;border-radius:999px;background:var(--powder);color:var(--chocolate);font:500 14px/1 var(--sans);white-space:nowrap;transition:transform .25s}
-.cases-teaser:hover .ct-cta{transform:translateX(4px)}
-@media(max-width:720px){.cases-teaser{grid-template-columns:1fr}.ct-cta{grid-column:1;grid-row:auto;justify-self:start;margin-top:10px}}
+.cases-button{position:relative;z-index:1;display:inline-flex;align-items:center;gap:14px;margin-top:28px;padding:16px 26px;border-radius:999px;background:var(--chocolate);color:var(--milk);font:500 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;transition:background .25s}
+.cases-button span[aria-hidden]{transition:transform .25s}
+.cases-button:hover{background:var(--brown)}
+.cases-button:hover span[aria-hidden]{transform:translateX(4px)}
+.cases-button:focus-visible{outline:2px solid var(--blue-ink);outline-offset:4px}
+/* motion: quiet reveals */
+@keyframes rv-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes rv-fade{from{opacity:0}to{opacity:1}}
+.rav-cover h1{animation:rv-up 1s cubic-bezier(.2,.7,.2,1) both}
+.rav-cover h1+*{animation:rv-up 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.rav-cover img{animation:rv-fade 1.4s .1s ease both}
+.js-motion .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rv-d,0s)}
+.js-motion .rv.in{opacity:1;transform:none}
+.js-motion .service-item.rv{transform:translateX(-18px)}
+.js-motion .service-item.rv.in{transform:none}
+.service-item{transition:background .3s}
+.service-item:hover{background:rgba(246,242,234,.35)}
+@media(prefers-reduced-motion:reduce){.js-motion .rv{opacity:1!important;transform:none!important}}
