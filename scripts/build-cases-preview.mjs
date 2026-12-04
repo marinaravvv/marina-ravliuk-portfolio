@@ -120,7 +120,7 @@ for (const [lang, page] of Object.entries(pages)) {
     const t = c[lang];
     const btns = [
       c.link ? `<a class="case-btn" href="${c.link}" target="_blank" rel="noopener">${esc(page.site)} ↗</a>` : '',
-      c.instagram ? `<a class="case-btn" href="https://www.instagram.com/${c.instagram}/" target="_blank" rel="noopener">Instagram @${esc(c.instagram)} ↗</a>` : '',
+      c.instagram ? `<a class="case-btn" href="https://www.instagram.com/${c.instagram}/" target="_blank" rel="noopener">Instagram ↗</a>` : '',
       c.project ? `<a class="case-btn case-btn-review" href="${page.path}/review?project=${encodeURIComponent(c.project)}">${esc(page.review)}</a>` : '',
     ].join('');
     return `<li class="case" id="${c.id}">
