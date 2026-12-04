@@ -1,0 +1,10 @@
+/* Portfolio case, scoped to the case preview page. */
+.lead-case{border-top:1px solid var(--line);padding-top:clamp(26px,5vw,52px)}
+.lead-case h2{font:800 clamp(28px,5vw,53px)/1.06 Montserrat,sans-serif;letter-spacing:-.045em;margin:.35em 0}
+.lead-case h3{font:800 clamp(20px,3vw,26px)/1.25 Montserrat,sans-serif;margin:1.5em 0 .4em}
+.lead-case-lede{font:italic 400 clamp(20px,3vw,25px)/1.45 Playfair,Georgia,serif;color:var(--brown)}
+.lead-case figure{margin:1.75rem 0}.lead-case img,.lead-case video{width:100%;height:auto;border-radius:3px;background:#101a19}
+.lead-case figcaption{font-size:13px;color:var(--brown);line-height:1.5;margin-top:.6rem}
+.lead-case-details{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.lead-case-cta{display:inline-block;margin-top:1.7rem;font-weight:700;line-height:1.4}
+@media(max-width:600px){.lead-case-details{grid-template-columns:1fr;gap:0}}
