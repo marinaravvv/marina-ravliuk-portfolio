@@ -1,7 +1,7 @@
 // Case studies. Facts only from client folders and handover documents.
 export const cases = [
   {
-    id: 'aura-arc', link: 'https://aura-arc.com', stack: 'Lovable · Supabase · Stripe · Resend',
+    id: 'aura-arc', link: 'https://aura-arc.com', instagram: 'sochnikova.olena', project: 'AURA ARC', stack: 'Lovable · Supabase · Stripe · Resend',
     uk: {
       kicker: 'Навчальна платформа · працює, на супроводі', title: 'AURA ARC: навчання, яке відкривається саме',
       client: 'Олена Сочнікова, авторка методології Neuro-Identity',
@@ -32,7 +32,7 @@ export const cases = [
     },
   },
   {
-    id: 'rodosy', link: 'https://rodosy.it', stack: 'Web app · Supabase · UA / IT',
+    id: 'rodosy', link: 'https://rodosy.it', project: 'RòDoSy', stack: 'Web app · Supabase · UA / IT',
     uk: {
       kicker: 'Платформа для курсів · працює, на супроводі', title: 'RòDoSy: без жодних Google Forms',
       client: 'Культурно-освітній проєкт SupportUAchildren APS при Casa Ucraina di Milano',
@@ -63,7 +63,7 @@ export const cases = [
     },
   },
   {
-    id: 'zefiro', link: 'https://zefiroinfiore.com', stack: 'Brand · Instagram · Website · Print',
+    id: 'zefiro', link: 'https://zefiroinfiore.com', instagram: 'zefiro_in_fiore', project: 'Zefiro in fiore', stack: 'Brand · Instagram · Website · Print',
     uk: {
       kicker: 'Запуск бренду · працює, на супроводі', title: 'Zefiro in fiore: від консультації до першої вітрини',
       client: 'Олена, зефірна флористика в Італії',
@@ -94,7 +94,7 @@ export const cases = [
     },
   },
   {
-    id: 'moi-kordony', link: 'https://www.instagram.com/psycho_lo.ve/', stack: 'Game design · Web · Launch kit',
+    id: 'moi-kordony', link: 'https://moi-kordony.lovable.app/gra.html', instagram: 'psycho_lo.ve', project: 'Мої кордони', stack: 'Game design · Web · Launch kit',
     uk: {
       kicker: 'Інтерактивна гра · працює', title: '«Мої кордони»: гра замість ще одного поста',
       client: 'Наталія Гавриленко, психологиня й КПТ-консультантка, @psycho_lo.ve',
@@ -125,7 +125,7 @@ export const cases = [
     },
   },
   {
-    id: 'pleasure-map', link: '', stack: 'Game design · Web · Print kit',
+    id: 'pleasure-map', link: 'https://pleasuremap.pages.dev/online', project: 'Pleasure Map', stack: 'Game design · Web · Print kit',
     uk: {
       kicker: 'Гра онлайн і наживо · передано авторці', title: 'Pleasure Map: жива гра, яка тепер живе й онлайн',
       client: 'Олександра, сексологиня, авторка гри',
@@ -156,3 +156,23 @@ export const cases = [
     },
   },
 ];
+
+export const nova = {
+  stack: 'n8n · Telegram · Notion · Threads · LinkedIn · AI',
+  uk: { kicker: 'Власна система · працює щодня', title: 'NOVA: моя команда агентів у Telegram', client: 'Для себе. Тут я перевіряю на собі те, що потім пропоную клієнтам',
+    before: 'Пошта, Threads, LinkedIn, календар і Notion з’їдали день дрібницями, які не потребують мене, але й без нагляду їх не залишиш.',
+    did: ['Головну асистентку в Telegram: розуміє текст і голос, працює з календарем і Notion, відповідає тільки мені', 'Агента пошуку клієнтів: на моє прохання знаходить реальні компанії й партнерів із джерелами', 'Пошту: AI читає нові листи на info@, відбирає важливі й надсилає мені короткий переказ, нічого не відповідаючи сам', 'Threads: щоранку чернетка поста, а кожні 30 хвилин чернетки відповідей на коментарі', 'LinkedIn: бере пост із Notion і публікує у призначений час', 'Службову чистку старих записів щоночі'],
+    after: 'Сім робочих процесів на n8n працюють щодня. Головне правило: жоден пост чи відповідь не виходить без мого «так» у Telegram, а без відповіді за чотири години пост просто не публікується.' },
+  en: { kicker: 'My own system · runs daily', title: 'NOVA: my team of agents in Telegram', client: 'Built for myself. This is where I test on my own work what I later offer clients',
+    before: 'Email, Threads, LinkedIn, my calendar and Notion were eating my day with small tasks that don’t need me, but can’t be left unsupervised either.',
+    did: ['A main assistant in Telegram: understands text and voice, works with my calendar and Notion, and answers only me', 'A client research agent: on request, it finds real companies and partners, with sources', 'Email: AI reads new messages to info@, picks out the important ones and sends me a short summary, without replying on its own', 'Threads: a draft post every morning and draft replies to comments every 30 minutes', 'LinkedIn: takes a post from Notion and publishes it at the scheduled time', 'A nightly clean-up of old service records'],
+    after: 'Seven n8n workflows run every day. The main rule: no post or reply goes out without my “yes” in Telegram, and if I don’t answer within four hours, the post simply isn’t published.' },
+  it: { kicker: 'Il mio sistema · attivo ogni giorno', title: 'NOVA: il mio team di agenti su Telegram', client: 'Per me stessa. Qui provo sul mio lavoro quello che poi propongo ai clienti',
+    before: 'Email, Threads, LinkedIn, calendario e Notion mi mangiavano la giornata con piccole cose che non richiedono me, ma che non si possono lasciare senza controllo.',
+    did: ['Un’assistente principale su Telegram: capisce testo e voce, lavora con calendario e Notion e risponde solo a me', 'Un agente per la ricerca clienti: su richiesta trova aziende e partner reali, con le fonti', 'Email: l’AI legge i nuovi messaggi su info@, seleziona quelli importanti e mi manda un breve riassunto, senza rispondere da sola', 'Threads: una bozza di post ogni mattina e bozze di risposta ai commenti ogni 30 minuti', 'LinkedIn: prende un post da Notion e lo pubblica all’ora stabilita', 'Una pulizia notturna dei vecchi record di servizio'],
+    after: 'Sette workflow su n8n girano ogni giorno. La regola principale: nessun post o risposta esce senza il mio «sì» su Telegram, e se non rispondo entro quattro ore il post semplicemente non viene pubblicato.' },
+  ru: { kicker: 'Собственная система · работает каждый день', title: 'NOVA: моя команда агентов в Telegram', client: 'Для себя. Здесь я проверяю на себе то, что потом предлагаю клиентам',
+    before: 'Почта, Threads, LinkedIn, календарь и Notion съедали день мелочами, которые не требуют меня, но и без присмотра их не оставишь.',
+    did: ['Главную ассистентку в Telegram: понимает текст и голос, работает с календарём и Notion, отвечает только мне', 'Агента поиска клиентов: по моей просьбе находит реальные компании и партнёров с источниками', 'Почту: AI читает новые письма на info@, отбирает важные и присылает мне краткий пересказ, ничего не отвечая сам', 'Threads: каждое утро черновик поста, а каждые 30 минут черновики ответов на комментарии', 'LinkedIn: берёт пост из Notion и публикует в назначенное время', 'Служебную чистку старых записей каждую ночь'],
+    after: 'Семь рабочих процессов на n8n работают каждый день. Главное правило: ни один пост или ответ не выходит без моего «да» в Telegram, а без ответа за четыре часа пост просто не публикуется.' },
+};

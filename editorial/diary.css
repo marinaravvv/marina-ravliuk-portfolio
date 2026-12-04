@@ -161,7 +161,7 @@ img{display:block;max-width:100%;height:auto}
   border-color:var(--line);
 }
 .topbar .wordmark{font:800 13px/1 var(--display);letter-spacing:.08em}
-.topbar .wordmark span{color:inherit;font-weight:400}
+.topbar .wordmark span{color:var(--blue-ink);font-weight:800}
 .topnav{font:500 11px/1.2 var(--sans);letter-spacing:.1em}
 .langs{align-items:center}
 .langs a{display:grid;place-items:center;min-width:32px;min-height:32px}

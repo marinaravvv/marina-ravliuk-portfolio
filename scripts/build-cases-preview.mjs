@@ -1,5 +1,5 @@
 import { writeFile } from 'node:fs/promises';
-import { cases } from '../content/cases.mjs';
+import { cases, nova } from '../content/cases.mjs';
 
 const origin = 'https://marinaravliuk.com';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -7,26 +7,25 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const pages = {
   uk: {
     title: 'Кейси', path: '', homePath: '/ua/', diary: 'Щоденник', work: 'Працювати зі мною',
-    intro: 'П’ять клієнтських проєктів, частину яких веду досі, і одна власна демонстрація. Тут лише те, що реально зроблено й працює, без вигаданих цифр.',
-    before: 'Що було', did: 'Що я зробила', after: 'Що змінилося', stack: 'Інструменти', open: 'Відкрити проєкт', cta: 'Маєте схожу задачу? Розкажіть про неї', support: 'Підтримати авторку', desc: 'Кейси Марини Равлюк: AI-агенти, автоматизація, навчальні платформи й цифрові продукти.',
+    intro: 'П’ять клієнтських проєктів, частину яких веду досі, і мої власні системи. Тут лише те, що реально зроблено й працює, без вигаданих цифр.',
+    before: 'Що було', did: 'Що я зробила', after: 'Що змінилося', stack: 'Інструменти', open: 'Відкрити проєкт', site: 'Сайт', review: 'Ви клієнт? Залишити відгук', own: 'Власні системи', cta: 'Маєте схожу задачу? Розкажіть про неї', support: 'Підтримати авторку', desc: 'Кейси Марини Равлюк: AI-агенти, автоматизація, навчальні платформи й цифрові продукти.',
   },
   en: {
     title: 'Case studies', path: '/en', homePath: '/en/', diary: 'Diary', work: 'Work with me',
-    intro: 'Five client projects, some of which I still look after, and one demo of my own. Only what was actually built and runs, with no made-up numbers.',
-    before: 'Before', did: 'What I built', after: 'What changed', stack: 'Tools', open: 'Open the project', cta: 'Got a similar problem? Tell me about it', support: 'Support the author', desc: 'Case studies by Marina Ravliuk: AI agents, automation, learning platforms and digital products.',
+    intro: 'Five client projects, some of which I still look after, plus systems of my own. Only what was actually built and runs, with no made-up numbers.',
+    before: 'Before', did: 'What I built', after: 'What changed', stack: 'Tools', open: 'Open the project', site: 'Website', review: 'Client? Leave a review', own: 'My own systems', cta: 'Got a similar problem? Tell me about it', support: 'Support the author', desc: 'Case studies by Marina Ravliuk: AI agents, automation, learning platforms and digital products.',
   },
   it: {
     title: 'Progetti', path: '/it', homePath: '/it/', diary: 'Diario', work: 'Lavora con me',
-    intro: 'Cinque progetti per clienti, alcuni dei quali seguo ancora, e una mia demo. Solo ciò che è stato davvero realizzato e funziona, senza numeri inventati.',
-    before: 'Prima', did: 'Cosa ho realizzato', after: 'Cosa è cambiato', stack: 'Strumenti', open: 'Apri il progetto', cta: 'Hai un problema simile? Raccontamelo', support: 'Sostieni l’autrice', desc: 'Progetti di Marina Ravliuk: agenti AI, automazione, piattaforme didattiche e prodotti digitali.',
+    intro: 'Cinque progetti per clienti, alcuni dei quali seguo ancora, e i miei sistemi. Solo ciò che è stato davvero realizzato e funziona, senza numeri inventati.',
+    before: 'Prima', did: 'Cosa ho realizzato', after: 'Cosa è cambiato', stack: 'Strumenti', open: 'Apri il progetto', site: 'Sito', review: 'Sei un cliente? Lascia una recensione', own: 'I miei sistemi', cta: 'Hai un problema simile? Raccontamelo', support: 'Sostieni l’autrice', desc: 'Progetti di Marina Ravliuk: agenti AI, automazione, piattaforme didattiche e prodotti digitali.',
   },
   ru: {
     title: 'Кейсы', path: '/ru', homePath: '/ru/', diary: 'Дневник', work: 'Работать со мной',
-    intro: 'Пять клиентских проектов, часть из которых веду до сих пор, и одна собственная демонстрация. Здесь только то, что реально сделано и работает, без выдуманных цифр.',
-    before: 'Что было', did: 'Что я сделала', after: 'Что изменилось', stack: 'Инструменты', open: 'Открыть проект', cta: 'Похожая задача? Расскажите о ней', support: 'Поддержать автора', desc: 'Кейсы Марины Равлюк: AI-агенты, автоматизация, учебные платформы и цифровые продукты.',
+    intro: 'Пять клиентских проектов, часть из которых веду до сих пор, и мои собственные системы. Здесь только то, что реально сделано и работает, без выдуманных цифр.',
+    before: 'Что было', did: 'Что я сделала', after: 'Что изменилось', stack: 'Инструменты', open: 'Открыть проект', site: 'Сайт', review: 'Вы клиент? Оставить отзыв', own: 'Собственные системы', cta: 'Похожая задача? Расскажите о ней', support: 'Поддержать автора', desc: 'Кейсы Марины Равлюк: AI-агенты, автоматизация, учебные платформы и цифровые продукты.',
   },
 };
-const links = { 'pleasure-map': 'https://pleasuremap.pages.dev/online' };
 const leadDemo = {
   "uk": {
     "label": "ВЛАСНА ДЕМОНСТРАЦІЯ · AI AUTOMATION",
@@ -102,7 +101,12 @@ const css = `
 .case li{margin:4px 0}
 .case-foot{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
 .case-foot small{font:500 13px/1.4 var(--sans);color:var(--brown)}
-.case-foot a{font:500 15px/1 var(--sans);color:var(--chocolate);text-decoration:underline;text-underline-offset:4px}
+.case-btns{display:flex;flex-wrap:wrap;gap:8px}
+.case-btn{display:inline-block;padding:10px 14px;border:1px solid var(--chocolate);font:500 14px/1.2 var(--sans);color:var(--chocolate);text-decoration:none}
+.case-btn:hover{background:var(--cream)}
+.case-btn-review{background:var(--chocolate);color:var(--milk)}
+.case-btn-review:hover{background:var(--brown)}
+.cases-own{margin:clamp(48px,7vw,80px) 0 18px;font:800 clamp(26px,3.6vw,40px)/1.1 var(--display);letter-spacing:-.03em}
 .cases-cta{display:inline-block;margin-top:clamp(36px,5vw,56px);padding:16px 22px;background:var(--chocolate);color:var(--milk);font:500 16px/1.2 var(--sans);text-decoration:none}
 .cases-cta:hover{background:var(--brown)}
 `;
@@ -112,9 +116,13 @@ for (const [lang, page] of Object.entries(pages)) {
     `<a href="${target.path}/cases" hreflang="${code}" lang="${code}"${lang === code ? ' aria-current="page"' : ''}>${labels[code]}</a>`).join('');
   const alternates = Object.entries(pages).map(([code, target]) =>
     `<link rel="alternate" hreflang="${code === 'uk' ? 'uk' : code}" href="${origin}${target.path}/cases">`).join('\n');
-  const items = cases.map((c) => {
+  const render = (c) => {
     const t = c[lang];
-    const link = c.link || links[c.id];
+    const btns = [
+      c.link ? `<a class="case-btn" href="${c.link}" target="_blank" rel="noopener">${esc(page.site)} ↗</a>` : '',
+      c.instagram ? `<a class="case-btn" href="https://www.instagram.com/${c.instagram}/" target="_blank" rel="noopener">Instagram @${esc(c.instagram)} ↗</a>` : '',
+      c.project ? `<a class="case-btn case-btn-review" href="${page.path}/review?project=${encodeURIComponent(c.project)}">${esc(page.review)}</a>` : '',
+    ].join('');
     return `<li class="case" id="${c.id}">
   <span class="kicker">${esc(t.kicker)}</span>
   <h2>${esc(t.title)}</h2>
@@ -125,9 +133,11 @@ for (const [lang, page] of Object.entries(pages)) {
   <ul>${t.did.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
   <h3>${esc(page.after)}</h3>
   <p>${esc(t.after)}</p>
-  <div class="case-foot"><small>${esc(page.stack)}: ${esc(c.stack)}</small>${link ? `<a href="${link}" target="_blank" rel="noopener">${esc(page.open)} ↗</a>` : ''}</div>
+  <div class="case-foot"><small>${esc(page.stack)}: ${esc(c.stack)}</small>${btns ? `<div class="case-btns">${btns}</div>` : ''}</div>
 </li>`;
-  }).join('\n');
+  };
+  const items = cases.map(render).join('\n');
+  const novaHtml = render({ ...nova, id: 'nova' });
   const demo = leadDemo[lang];
   const demoHtml = `<article class="lead-case" id="ai-lead-qualification">
       <p class="kicker">${demo.label}</p>
@@ -156,7 +166,7 @@ ${alternates}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=13">
-<link rel="stylesheet" href="/diary.css?v=17">
+<link rel="stylesheet" href="/diary.css?v=18">
 <link rel="stylesheet" href="/lead-case.css">
 <style>${css}</style>
 <script src="/web-analytics.js" defer></script>
@@ -175,7 +185,9 @@ ${alternates}
   <ul class="cases-list">
 ${items}
   </ul>
-  <div style="margin-top:clamp(44px,6vw,72px)">${demoHtml}</div>
+  <h2 class="cases-own">${esc(page.own)}</h2>
+  <ul class="cases-list">${novaHtml}</ul>
+  <div style="margin-top:clamp(28px,4vw,44px)">${demoHtml}</div>
   <a class="cases-cta" href="${page.homePath}#project-form">${esc(page.cta)} →</a>
 </main>
 <a class="float-support" href="${supportUrl}" target="_blank" rel="noopener noreferrer"><span>${esc(page.support)}</span></a>

@@ -4,7 +4,7 @@ body{margin:0;background:var(--milk);color:var(--chocolate);font:400 15px/1.65 v
 .page-shell{max-width:1920px;margin:0 auto;overflow:hidden;background:var(--milk)}
 .site-header{height:88px;padding:0 var(--pad);display:flex;align-items:center;gap:28px;background:var(--milk);border-bottom:1px solid rgba(48,34,25,.16);position:relative;z-index:5}
 .wordmark{color:var(--chocolate);font:800 13px/1 var(--display);letter-spacing:.08em;text-decoration:none;white-space:nowrap}
-.wordmark span{font-weight:400}
+.wordmark span{font-weight:800;color:var(--blue-ink)}
 .main-nav{display:flex;align-items:center;gap:clamp(18px,3vw,44px);margin-left:auto}
 .main-nav a,.mobile-menu a{color:var(--chocolate);font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
 .main-nav a:hover,.mobile-menu a:hover{color:var(--caramel)}
@@ -124,7 +124,7 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .button-light{background:var(--chocolate);color:var(--milk)}
 .button-light span:last-child{color:var(--powder);font-size:16px}
 .site-footer{display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;gap:20px;padding:24px var(--pad) 20px;background:var(--chocolate);border-top:1px solid rgba(240,233,221,.2);color:var(--milk)}
-.site-footer .wordmark{color:var(--milk)}
+.site-footer .wordmark{color:var(--milk)}.site-footer .wordmark span{color:var(--powder)}
 .site-footer p,.site-footer>a:nth-of-type(2){margin:0;color:#d5c8b8;font-size:8px;letter-spacing:.09em;text-transform:uppercase;text-decoration:none}
 .site-footer>a:nth-of-type(2){text-align:right}
 .site-footer>a:nth-of-type(2) span{margin-left:5px;color:var(--powder)}

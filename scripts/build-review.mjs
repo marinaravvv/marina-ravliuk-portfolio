@@ -98,7 +98,7 @@ for (const lang of langs) {
 <meta name="theme-color" content="#a9c5e2">
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=13">
-<link rel="stylesheet" href="/diary.css?v=17">
+<link rel="stylesheet" href="/diary.css?v=18">
 <style>${css}</style>
 </head>
 <body>
@@ -159,6 +159,7 @@ for (const lang of langs) {
   });
 })();
 </script>
+<script>try{const v=new URLSearchParams(location.search).get('project');const f=document.querySelector('input[name=project]');if(v&&f&&!f.value)f.value=v.slice(0,160)}catch(e){}</script>
 </body>
 </html>
 `;

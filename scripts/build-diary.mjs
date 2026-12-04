@@ -12,60 +12,60 @@ const ogLocale = { uk: 'uk_UA', en: 'en_US', it: 'it_IT', ru: 'ru_RU' };
 
 const ui = {
   uk: {
-    diary: 'Щоденник', story: 'Моя історія', notes: 'Нотатки на серветці', home: 'Головна', work: 'Працювати зі мною',
+    diary: 'Щоденник', story: 'Моя історія', notes: 'Колонка', home: 'Головна', work: 'Працювати зі мною',
     prev: 'Попередня частина', next: 'Далі в історії', all: 'Усі тексти щоденника', author: 'Марина Равлюк',
     untranslated: 'укр.', start: 'Почати з першої частини',
     title: 'Щоденник Марини Равлюк', kicker: 'Марина Равлюк',
-    intro: 'Тут два зошити. В одному моя історія від Сокирян до Мілана, у другому нотатки на серветці: думки, які я щочетверга записую між кавою і клієнтом, про роботу, гроші, людей і рішення, після яких життя вже не таке, як раніше.',
+    intro: 'Тут дві частини. Моя історія від Сокирян до Мілана і колонка, яку я пишу щочетверга: про роботу, гроші, людей і рішення, після яких життя вже не таке, як раніше.',
     storyIntro: 'Я зібрала дванадцять розділів про дитинство, свою справу, лікування й переїзд. Історія починається в Сокирянах.',
     support: 'Якщо мої тексти вам близькі, можете підтримати мене.', supportCta: 'Підтримати авторку',
-    contact: 'Написати мені', floatSupport: 'Підтримати авторку', pfKicker: 'Листівка', pfLine: 'з Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Нотатки на серветці', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
+    contact: 'Написати мені', floatSupport: 'Підтримати авторку', pfKicker: 'Листівка', pfLine: 'з Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Колонка', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
   en: {
-    diary: 'Diary', story: 'My story', notes: 'Napkin notes', home: 'Home', work: 'Work with me',
+    diary: 'Diary', story: 'My story', notes: 'Column', home: 'Home', work: 'Work with me',
     prev: 'Previous chapter', next: 'Next in the story', all: 'All diary entries', author: 'Marina Ravliuk',
     untranslated: 'UA', start: 'Start from the first chapter',
     title: 'Marina Ravliuk’s Diary', kicker: "Marina Ravliuk",
-    intro: "Two notebooks live here. One holds my story from Sokyriany to Milan. The other is napkin notes: thoughts I jot down every Thursday between a coffee and a client, about work, money, people and the decisions after which life is never quite the same.",
+    intro: "There are two parts here. My story from Sokyriany to Milan, and a column I write every Thursday about work, money, people and the decisions after which life is never quite the same.",
     storyIntro: "Twelve chapters about growing up, running my own business, going through treatment and moving abroad. The story starts in Sokyriany.",
     support: 'If my writing resonates with you, you can support it.', supportCta: 'Support the author',
-    contact: 'Write to me', floatSupport: 'Support the author', pfKicker: 'A postcard', pfLine: 'from Milan, with love,', pfSign: 'yours, Marina', notesTitle: "Napkin notes", chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
+    contact: 'Write to me', floatSupport: 'Support the author', pfKicker: 'A postcard', pfLine: 'from Milan, with love,', pfSign: 'yours, Marina', notesTitle: "Column", chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
   it: {
-    diary: 'Diario', story: 'La mia storia', notes: 'Appunti sul tovagliolo', home: 'Home', work: 'Lavora con me',
+    diary: 'Diario', story: 'La mia storia', notes: 'Rubrica', home: 'Home', work: 'Lavora con me',
     prev: 'Capitolo precedente', next: 'Continua la storia', all: 'Tutti i testi del diario', author: 'Marina Ravliuk',
     untranslated: 'UA', start: 'Inizia dal primo capitolo',
     title: 'Il diario di Marina Ravliuk', kicker: "Marina Ravliuk",
-    intro: "Qui ci sono due quaderni. In uno la mia storia da Sokyriany a Milano, nell’altro gli appunti sul tovagliolo: pensieri che ogni giovedì scrivo tra un caffè e un cliente, su lavoro, soldi, persone e decisioni dopo le quali la vita non è più la stessa.",
+    intro: "Qui ci sono due parti. La mia storia da Sokyriany a Milano e una rubrica che scrivo ogni giovedì su lavoro, soldi, persone e decisioni dopo le quali la vita non è più la stessa.",
     storyIntro: "Ho raccolto dodici capitoli sull’infanzia, la mia attività, le cure e il trasferimento. La storia inizia a Sokyriany.",
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenermi.', supportCta: 'Sostieni l’autrice',
-    contact: 'Scrivimi', floatSupport: 'Sostieni l’autrice', pfKicker: 'Una cartolina', pfLine: 'da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: "Appunti sul tovagliolo", chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
+    contact: 'Scrivimi', floatSupport: 'Sostieni l’autrice', pfKicker: 'Una cartolina', pfLine: 'da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: "Rubrica", chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
   ru: {
-    diary: 'Дневник', story: 'Моя история', notes: 'Заметки на салфетке', home: 'Главная', work: 'Работать со мной',
+    diary: 'Дневник', story: 'Моя история', notes: 'Колонка', home: 'Главная', work: 'Работать со мной',
     prev: 'Предыдущая часть', next: 'Дальше в истории', all: 'Все записи дневника', author: 'Марина Равлюк',
     untranslated: 'укр.', start: 'Начать с первой части',
     title: 'Дневник Марины Равлюк', kicker: "Марина Равлюк",
-    intro: "Здесь две тетради. В одной моя история от Сокирян до Милана, в другой заметки на салфетке: мысли, которые я каждый четверг записываю между кофе и клиентом, о работе, деньгах, людях и решениях, после которых жизнь уже не та, что прежде.",
+    intro: "Здесь две части. Моя история от Сокирян до Милана и колонка, которую я пишу каждый четверг: о работе, деньгах, людях и решениях, после которых жизнь уже не та, что прежде.",
     storyIntro: "Я собрала двенадцать глав о детстве, своём деле, лечении и переезде. История начинается в Сокирянах.",
     support: 'Если вам близко то, о чём я пишу, можете поддержать меня.', supportCta: 'Поддержать автора',
-    contact: 'Написать мне', floatSupport: 'Поддержать автора', pfKicker: 'Открытка', pfLine: 'из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: "Заметки на салфетке", chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
+    contact: 'Написать мне', floatSupport: 'Поддержать автора', pfKicker: 'Открытка', pfLine: 'из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: "Колонка", chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
 
 const column = {
-  uk: { name: 'Нотатки на серветці', featured: 'Свіжа серветка', latest: 'Остання серветка', weekly: 'Новий текст щочетверга', read: 'Читати', archive: 'Усі нотатки на серветці', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
-  en: { name: 'Napkin notes', featured: 'Fresh napkin', latest: 'Latest napkin', weekly: 'A new piece every Thursday', read: 'Read', archive: 'All napkin notes', earlier: 'More napkin notes', follow: 'Keep up with new writing', followText: 'I plan to write every week. Follow new pieces on Threads or in your RSS reader.', share: 'Share this piece', copy: 'Copy link', copied: 'Link copied', related: 'Read next' },
-  it: { name: 'Appunti sul tovagliolo', featured: 'Il tovagliolo fresco', latest: 'L’ultimo tovagliolo', weekly: 'Un nuovo testo ogni giovedì', read: 'Leggi', archive: 'Tutti gli appunti sul tovagliolo', earlier: 'Altri testi', follow: 'Non perdere i prossimi testi', followText: 'Ho intenzione di scrivere ogni settimana. Puoi seguire i nuovi testi su Threads o tramite RSS.', share: 'Condividi il testo', copy: 'Copia il link', copied: 'Link copiato', related: 'Continua a leggere' },
-  ru: { name: 'Заметки на салфетке', featured: 'Свежая салфетка', latest: 'Последняя салфетка', weekly: 'Новый текст каждый четверг', read: 'Читать', archive: 'Все заметки на салфетке', earlier: 'Другие тексты', follow: 'Не пропустить новый текст', followText: 'Я планирую писать каждую неделю. Следите за новыми текстами в Threads или через RSS.', share: 'Поделиться текстом', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', related: 'Читать дальше' },
+  uk: { name: 'Колонка', featured: 'Нова колонка', latest: 'Остання колонка', weekly: 'Новий текст щочетверга', read: 'Читати', archive: 'Усі колонки', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
+  en: { name: 'Column', featured: 'New column', latest: 'Latest column', weekly: 'A new piece every Thursday', read: 'Read', archive: 'All columns', earlier: 'More columns', follow: 'Keep up with new writing', followText: 'I plan to write every week. Follow new pieces on Threads or in your RSS reader.', share: 'Share this piece', copy: 'Copy link', copied: 'Link copied', related: 'Read next' },
+  it: { name: 'Rubrica', featured: 'Nuovo testo', latest: 'Ultimo testo', weekly: 'Un nuovo testo ogni giovedì', read: 'Leggi', archive: 'Tutti i testi della rubrica', earlier: 'Altri testi', follow: 'Non perdere i prossimi testi', followText: 'Ho intenzione di scrivere ogni settimana. Puoi seguire i nuovi testi su Threads o tramite RSS.', share: 'Condividi il testo', copy: 'Copia il link', copied: 'Link copiato', related: 'Continua a leggere' },
+  ru: { name: 'Колонка', featured: 'Новая колонка', latest: 'Последняя колонка', weekly: 'Новый текст каждый четверг', read: 'Читать', archive: 'Все колонки', earlier: 'Другие тексты', follow: 'Не пропустить новый текст', followText: 'Я планирую писать каждую неделю. Следите за новыми текстами в Threads или через RSS.', share: 'Поделиться текстом', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', related: 'Читать дальше' },
 };
 const metricsNotice = { uk: 'Для статистики читання рахую відкриття тексту, глибину прокручування та натискання кнопок без ідентифікаторів читачів чи cookies. Налаштування приватності браузера враховуються.', en: 'For reading statistics, I count article opens, scroll depth and button clicks without reader identifiers or cookies. Browser privacy signals are respected.', it: 'Per le statistiche di lettura conto le aperture dei testi, lo scorrimento e i clic sui pulsanti, senza identificativi dei lettori né cookie. Rispetto le impostazioni di privacy del browser.', ru: 'Для статистики чтения подсчитываю открытия текста, глубину прокрутки и нажатия кнопок без идентификаторов читателей и cookies. Настройки приватности браузера учитываются.' };
 const newsletter = {
-  uk: { title:'Нові нотатки на серветці у вашій пошті', intro:'Залиште email, і я надсилатиму вам посилання на нові тексти раз на тиждень.', email:'Ваша електронна адреса', consent:'Хочу отримувати нові тексти Марини Равлюк на email.', button:'Підписатися', sent:'Перевірте пошту, щоб підтвердити підписку, якщо ви ще не підписані.', error:'Не вдалося підписатися. Спробуйте трохи пізніше.', preview:'Це чернетка форми. Лист не надіслано.', privacy:'Про підписку й приватність', details:'Зберігаю email, мову і дату згоди для надсилання колонки через Resend. Непідтверджені адреси не використовуються для розсилки. Відписатися можна в кожному листі. З питань доступу або видалення даних пишіть на info@marinaravliuk.com.', threads:'Також можна стежити у Threads' },
-  en: { title:'New napkin notes in your inbox', intro:'Leave your email and I’ll send you a link to my new writing once a week.', email:'Your email address', consent:'I’d like to receive Marina Ravliuk’s new writing by email.', button:'Subscribe', sent:'If you’re not already subscribed, check your inbox to confirm.', error:'I couldn’t complete your subscription. Please try again later.', preview:'This is a preview. No email was sent.', privacy:'Subscription and privacy', details:'I store your email, language and consent date to deliver the column through Resend. Unconfirmed addresses are not used for newsletters. You can unsubscribe in every email. For access or deletion requests, contact info@marinaravliuk.com.', threads:'You can also follow on Threads' },
+  uk: { title:'Нова колонка у вашій пошті', intro:'Залиште email, і я надсилатиму вам посилання на нові тексти раз на тиждень.', email:'Ваша електронна адреса', consent:'Хочу отримувати нові тексти Марини Равлюк на email.', button:'Підписатися', sent:'Перевірте пошту, щоб підтвердити підписку, якщо ви ще не підписані.', error:'Не вдалося підписатися. Спробуйте трохи пізніше.', preview:'Це чернетка форми. Лист не надіслано.', privacy:'Про підписку й приватність', details:'Зберігаю email, мову і дату згоди для надсилання колонки через Resend. Непідтверджені адреси не використовуються для розсилки. Відписатися можна в кожному листі. З питань доступу або видалення даних пишіть на info@marinaravliuk.com.', threads:'Також можна стежити у Threads' },
+  en: { title:'The new column in your inbox', intro:'Leave your email and I’ll send you a link to my new writing once a week.', email:'Your email address', consent:'I’d like to receive Marina Ravliuk’s new writing by email.', button:'Subscribe', sent:'If you’re not already subscribed, check your inbox to confirm.', error:'I couldn’t complete your subscription. Please try again later.', preview:'This is a preview. No email was sent.', privacy:'Subscription and privacy', details:'I store your email, language and consent date to deliver the column through Resend. Unconfirmed addresses are not used for newsletters. You can unsubscribe in every email. For access or deletion requests, contact info@marinaravliuk.com.', threads:'You can also follow on Threads' },
   it: { title:'I nuovi articoli nella tua posta', intro:'Lasciami la tua email: una volta a settimana ti manderò il link al mio nuovo testo.', email:'Il tuo indirizzo email', consent:'Desidero ricevere via email i nuovi articoli di Marina Ravliuk.', button:'Iscriviti', sent:'Se non sei già iscritta o iscritto, controlla la posta per confermare.', error:'Non è stato possibile completare l’iscrizione. Riprova più tardi.', preview:'Questa è un’anteprima. Nessuna email è stata inviata.', privacy:'Iscrizione e privacy', details:'Conservo il tuo indirizzo email, la lingua e la data del consenso per inviare la rubrica tramite Resend. Gli indirizzi non confermati non vengono usati per la newsletter. Puoi disiscriverti da ogni email. Per accedere ai tuoi dati o chiederne la cancellazione: info@marinaravliuk.com.', threads:'Puoi seguirmi anche su Threads' },
-  ru: { title:'Новые заметки на салфетке на вашу почту', intro:'Оставьте email, и я буду раз в неделю присылать вам ссылку на новый текст.', email:'Ваш email', consent:'Хочу получать новые тексты Марины Равлюк по электронной почте.', button:'Подписаться', sent:'Если вы ещё не подписаны, проверьте почту и подтвердите подписку.', error:'Не удалось оформить подписку. Попробуйте чуть позже.', preview:'Это предварительная версия. Письмо не отправлено.', privacy:'О подписке и приватности', details:'Я храню email, язык и дату согласия, чтобы отправлять колонку через Resend. Неподтверждённые адреса не используются для рассылки. Отписаться можно в каждом письме. По вопросам доступа или удаления данных: info@marinaravliuk.com.', threads:'Также можно следить в Threads' },
+  ru: { title:'Новая колонка на вашу почту', intro:'Оставьте email, и я буду раз в неделю присылать вам ссылку на новый текст.', email:'Ваш email', consent:'Хочу получать новые тексты Марины Равлюк по электронной почте.', button:'Подписаться', sent:'Если вы ещё не подписаны, проверьте почту и подтвердите подписку.', error:'Не удалось оформить подписку. Попробуйте чуть позже.', preview:'Это предварительная версия. Письмо не отправлено.', privacy:'О подписке и приватности', details:'Я храню email, язык и дату согласия, чтобы отправлять колонку через Resend. Неподтверждённые адреса не используются для рассылки. Отписаться можно в каждом письме. По вопросам доступа или удаления данных: info@marinaravliuk.com.', threads:'Также можно следить в Threads' },
 };
 
 const themes = {
@@ -171,7 +171,7 @@ ${articleMeta}
 <link rel="preload" href="/assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=13">
-<link rel="stylesheet" href="/diary.css?v=17">
+<link rel="stylesheet" href="/diary.css?v=18">
 <script src="/web-analytics.js" defer></script>
 <script src="/newsletter.js" defer></script>
 </head>
