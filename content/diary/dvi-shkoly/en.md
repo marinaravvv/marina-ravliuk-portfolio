@@ -21,5 +21,7 @@ To keep from drowning, I started handing over to the system everything that repe
 In autumn 2024 I moved to Milan, and the school kept running, both in Kyiv and online, because the team was there and I managed it remotely. That was the first time I saw that I had built something that didn’t rest on me alone, and it was a strange feeling: a little pride, and a little jealousy of my own system for coping so calmly without me.
 
 + If everything passes through you, you’re not the manager, you’re the bottleneck.
+
 + Delegating means accepting it will be done differently. Sometimes better.
+
 + Hand everyday routine over to a system before it takes you over.

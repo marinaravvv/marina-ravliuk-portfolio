@@ -23,5 +23,7 @@ Nel lavoro con l’AI la cosa più interessante per me è capire dove una person
 > Nel diario posso pensarci ad alta voce. Scrivo di persone, di tecnologia e di come cambiano i miei desideri.
 
 + Le persone vengono per un evento e tornano per i loro simili.
+
 + La prima versione di un prodotto risponde a una domanda. La seconda arriva solo dopo il lancio.
+
 + Professioni diverse spesso si rivelano la stessa abilità con vestiti diversi.

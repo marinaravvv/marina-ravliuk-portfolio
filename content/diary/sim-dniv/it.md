@@ -21,5 +21,7 @@ Dopo questo viaggio ho cominciato a guardare in un altro modo le cose più ordin
 > Per me i soldi sono libertà di scelta.
 
 + Il comfort non è un lusso, se è la condizione per pensare e lavorare.
+
 + Le cose più preziose diventano in fretta sfondo. A volte bisogna spegnere la luce per vederle.
+
 + Si può essere felici e sentirsi in colpa nello stesso momento. Entrambi i sentimenti sono sinceri.

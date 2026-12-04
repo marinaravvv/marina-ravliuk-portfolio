@@ -21,5 +21,7 @@ Per non affogare, ho cominciato ad affidare al sistema tutto ciò che si ripetev
 Nell’autunno del 2024 mi sono trasferita a Milano, e la scuola ha continuato a funzionare, sia a Kyiv sia online, perché c’era il team e io la gestivo a distanza. È stata la prima volta che ho visto di aver costruito qualcosa che non si reggeva solo su di me, ed è stata una sensazione strana: un po’ di orgoglio, e un po’ di gelosia per un sistema mio che se la cavava così tranquillamente senza di me.
 
 + Se tutto passa da te, non sei la manager, sei il collo di bottiglia.
+
 + Delegare significa accettare che sarà fatto diversamente. A volte meglio.
+
 + Affida la routine quotidiana a un sistema prima che sia lei a prendersi te.

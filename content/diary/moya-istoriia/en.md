@@ -27,5 +27,7 @@ On 1 December 2021 the school opened with three classrooms and five teachers. Th
 For almost another year I combined the school with the lyceum, and in October 2022 I quit, not for heroic reasons but for purely arithmetical ones, because my day had simply run out of hours.
 
 + The cheapest way to test an idea is to start with what’s already at hand. For me, it was a kitchen.
+
 + Count the boring things. Hourly rent that costs more than a full lease exists in every life, just under a different name.
+
 + Waiting for the perfect moment is also a decision. It just rarely pays off.

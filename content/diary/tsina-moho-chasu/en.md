@@ -21,5 +21,7 @@ Sometimes a client sees how much time AI saves and asks about the price. I expla
 > Sometimes, after the price is named, there’s silence. I used to rush to fill it. Now I let it be.
 
 + A discount nobody asked for is an answer to your own fear, not to the client.
+
 + A client’s “no” isn’t a verdict on your price.
+
 + People pay not for the speed of the machine but for the responsibility of a person.

@@ -21,5 +21,7 @@ After this trip I began to look differently at the most ordinary things. The lig
 > For me, money equals freedom of choice.
 
 + Comfort isn’t a luxury when it’s the condition for thinking and working.
+
 + The most valuable things quickly become background. Sometimes you have to turn off the light to see them.
+
 + You can be glad and feel guilty at the same time. Both feelings are honest.

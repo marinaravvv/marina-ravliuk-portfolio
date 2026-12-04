@@ -23,5 +23,7 @@ At the same time I saw my country in a new way. People who were at their own lim
 > Back then I didn’t yet know whether I wanted to live in Ukraine for good. I felt a strong bond with my country and the people holding it together. At the same time it mattered to me to keep the ability to choose. I wanted to live where I could feel at peace.
 
 + “Have to” often means “I’m afraid to decide for myself”.
+
 + The fear of leaving and the wish to stay look the same. Only an honest question tells them apart.
+
 + A divorce isn’t a failed project. Sometimes it’s the only way not to fail yourself.

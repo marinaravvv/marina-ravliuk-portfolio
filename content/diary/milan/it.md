@@ -33,5 +33,7 @@ Quando oggi penso a casa, mi chiedo: dove sto bene adesso? Per ora la risposta �
 > Non so dove vivrò dopo. So quale sensazione sto cercando.
 
 + Un piano B che non avevi previsto a volte si rivela migliore del piano A.
+
 + Un biglietto di sola andata disciplina meglio di qualsiasi coach.
+
 + Casa non è un indirizzo. È dove stai bene adesso.

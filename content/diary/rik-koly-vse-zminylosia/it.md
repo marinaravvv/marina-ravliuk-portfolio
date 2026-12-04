@@ -49,5 +49,7 @@ Col tempo è diventato più facile. A volte sogno ancora le luci dell’ospedale
 Simone Weil scriveva che l’attenzione è la forma più rara e più pura di generosità. Quell’anno non avevo attenzione per nessuno, nemmeno per me. Andava tutta nel superare un’altra settimana tra un’analisi e l’altra. Ora imparo a darla più lentamente, e prima di tutto a me stessa, e forse è questa la cosa più importante che mi ha insegnato quell’anno: la forza non sta nel sopportare tutto in silenzio, ma nel reimparare, dopo tutto, a vivere e non solo a funzionare.
 
 + Pagare tutto da sola è difficile. Ma è anche la prova che ce la fai.
+
 + Un motore di ricerca alle tre di notte è un pessimo medico.
+
 + Sopravvivere non è vivere. Ma è da lì che la vita ricomincia.

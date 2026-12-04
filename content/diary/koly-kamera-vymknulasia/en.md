@@ -21,5 +21,7 @@ Pascal wrote that all of humanity’s problems stem from our inability to sit qu
 > Some guests stayed with me precisely because of what we never said on air.
 
 + The most important thing in a conversation often comes after the pause, not instead of it.
+
 + Wanting to be paid for sincere work doesn’t contradict sincerity.
+
 + A cheerful answer can be the most firmly closed door.

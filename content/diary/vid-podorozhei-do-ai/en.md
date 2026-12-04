@@ -23,5 +23,7 @@ In AI work, what interests me most is understanding where a person has too much 
 > In the diary I can think about this out loud. I write about people, technology and how my own desires change.
 
 + People come for an event and come back for their own people.
+
 + The first version of a product answers one question. The second question only appears after launch.
+
 + Different professions often turn out to be one skill in different clothes.

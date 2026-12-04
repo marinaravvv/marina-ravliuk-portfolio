@@ -23,5 +23,7 @@ For me it may be one sharp tone I forget within an hour. Another person may carr
 Today it’s easy for me to think this way. Tomorrow I may get irritated in a queue over something small again. I didn’t become a saint over one bun. But maybe then I’ll remember that bench, the warm tea and how little I knew about the woman I had just quarrelled with.
 
 + We explain our sharpness by tiredness and other people’s by character. It’s worth swapping them now and then.
+
 + Tension you don’t notice escapes where things are thinnest.
+
 + A one-minute conflict isn’t worth a half-hour film in your head.

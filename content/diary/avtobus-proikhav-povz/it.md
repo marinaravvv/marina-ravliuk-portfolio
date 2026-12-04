@@ -21,5 +21,7 @@ Sul telefono posso avere un orario perfetto. L’autobus, a quanto pare, non lo 
 > E se l’autobus mi passa di nuovo davanti, posso comunque arrabbiarmi ed essere felice di vivere proprio qui.
 
 + La vita in foto e la vita per strada sono due versioni diverse. Entrambe vere, ma si vive nella seconda.
+
 + Casa si sente in un giorno qualunque, non in un giorno di festa.
+
 + Quello che non dipende da te si sopporta meglio con un caffè.

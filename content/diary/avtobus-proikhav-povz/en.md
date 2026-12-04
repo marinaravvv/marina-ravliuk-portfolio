@@ -21,5 +21,7 @@ My phone can have a perfect timetable. The bus, it seems, hasn’t heard about i
 > And if the bus drives past me again, I can still be angry and glad that this is where I live.
 
 + Life in photos and life on the street are two different versions. Both are real, but you have to live in the second one.
+
 + You feel home on an ordinary day, not a festive one.
+
 + What isn’t up to you is best endured with a coffee.

@@ -25,5 +25,7 @@ Honestly, I’m still not sure I’ve learned to stop in time. Now at least I ch
 After my treatment I slowly returned to my usual routine. And I caught myself wanting, above all, a calm ordinary day.
 
 + An empty hour in the calendar isn’t a threat. It’s a place where you can hear yourself.
+
 + Being needed and feeling well are not the same thing.
+
 + The taste of morning coffee is an excellent indicator. When it disappears, it’s time to stop.

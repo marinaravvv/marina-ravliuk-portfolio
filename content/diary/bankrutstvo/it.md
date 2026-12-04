@@ -25,5 +25,7 @@ Sinceramente, non sono ancora sicura di aver imparato a fermarmi in tempo. Ora a
 Dopo le cure sono tornata a poco a poco alle mie solite cose. E mi sono sorpresa a desiderare, prima di tutto, una giornata normale e tranquilla.
 
 + Un’ora vuota nel calendario non è una minaccia. È il posto dove puoi sentirti.
+
 + Essere necessaria e stare bene non sono la stessa cosa.
+
 + Il sapore del caffè del mattino è un ottimo indicatore. Quando sparisce, è ora di fermarsi.

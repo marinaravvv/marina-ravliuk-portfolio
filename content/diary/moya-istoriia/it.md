@@ -27,5 +27,7 @@ Il 1° dicembre 2021 la scuola ha aperto con tre aule e cinque insegnanti. Il pr
 Per quasi un altro anno ho tenuto insieme la scuola e il liceo, e nell’ottobre 2022 mi sono licenziata, non per eroismo ma per pura aritmetica, perché la mia giornata aveva semplicemente finito le ore.
 
 + Il modo più economico per testare un’idea è partire da quello che hai già. Per me era una cucina.
+
 + Contate le cose noiose. L’affitto a ore che costa più di quello intero esiste in ogni vita, solo con un altro nome.
+
 + Aspettare il momento perfetto è anche una decisione. Solo che raramente ripaga.

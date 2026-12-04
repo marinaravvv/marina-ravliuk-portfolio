@@ -184,7 +184,7 @@ Object.assign(translations.en, {
   serviceThreeTitle: "AI Systems<br />Development & Support",
   serviceThree: "I design and build AI systems for a defined need, test them before launch and help support them as the work evolves.",
   servicesCtaLabel: "Discuss your project",
-  contactTitle: "What takes up<br />too much of <em>your team’s time?</em>",
+  contactTitle: "What takes up <br />too much of <em>your team’s time?</em>",
   contactText: "Tell me which tasks keep repeating or slow your team down. Together, we can see whether AI, automation or integrations can help."
 });
 Object.assign(translations.it, {
@@ -194,7 +194,7 @@ Object.assign(translations.it, {
   serviceThreeTitle: "Sviluppo e supporto<br />di sistemi AI",
   serviceThree: "Progetto soluzioni AI per esigenze concrete, le testo prima del lancio e supporto il sistema nel tempo.",
   servicesCtaLabel: "Parliamo del tuo progetto",
-  contactTitle: "Quale attività porta via<br />troppo <em>tempo al team?</em>",
+  contactTitle: "Quale attività porta via <br />troppo <em>tempo al team?</em>",
   contactText: "Raccontami quali attività si ripetono o rallentano il team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili."
 });
 
@@ -410,10 +410,10 @@ Object.assign(translations.it,{"qIntro": "Analisi veloce in tre clic", "qTaskLab
 Object.assign(translations.ru,{"qIntro": "Быстрый разбор в три клика", "qTaskLabel": "Что отнимает больше всего времени?", "qTask1": "Письма и сообщения клиентам", "qTask2": "Заявки и CRM", "qTask3": "Документы и отчёты", "qTask4": "Перенос данных между сервисами", "qTask5": "Другое", "qPeopleLabel": "Сколько людей этим занимается?", "qPeople1": "1", "qPeople2": "2–5", "qPeople3": "6+", "qFreqLabel": "Как часто?", "qFreq1": "Каждый день", "qFreq2": "Каждую неделю", "qFreq3": "Каждый месяц", "formMessage": "Расскажите чуть подробнее (необязательно)", "formInvalid": "Укажите имя, email и выберите задачу или опишите её."});
 
 // Contact: also for solo experts, not only teams.
-Object.assign(translations.uk,{"contactTitle": "Що забирає у вас<br />забагато <em>часу?</em>", "contactText": "Опишіть одну задачу, яка регулярно забирає час у вас чи у вашої команди. Обговоримо, що можна спростити.", "qPeopleLabel": "Хто цим займається?", "qPeople1": "Тільки я", "qPeople2": "2–5 людей", "qPeople3": "6+ людей"});
-Object.assign(translations.en,{"contactTitle": "What takes up<br />too much of <em>your time?</em>", "contactText": "Tell me which tasks keep repeating or slow you or your team down. Together, we can see whether AI, automation or integrations can help.", "qPeopleLabel": "Who does it?", "qPeople1": "Just me", "qPeople2": "2–5 people", "qPeople3": "6+ people"});
-Object.assign(translations.it,{"contactTitle": "Quale attività ti porta via<br />troppo <em>tempo?</em>", "contactText": "Raccontami quali attività si ripetono o rallentano te o il tuo team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili.", "qPeopleLabel": "Chi se ne occupa?", "qPeople1": "Solo io", "qPeople2": "2–5 persone", "qPeople3": "6+ persone"});
-Object.assign(translations.ru,{"contactTitle": "Что отнимает у вас<br />слишком много <em>времени?</em>", "contactText": "Расскажите, какие задачи повторяются или замедляют вас или вашу команду. Вместе определим, помогут ли здесь AI, автоматизация или интеграции.", "qPeopleLabel": "Кто этим занимается?", "qPeople1": "Только я", "qPeople2": "2–5 человек", "qPeople3": "6+ человек"});
+Object.assign(translations.uk,{"contactTitle": "Що забирає у вас <br />забагато <em>часу?</em>", "contactText": "Опишіть одну задачу, яка регулярно забирає час у вас чи у вашої команди. Обговоримо, що можна спростити.", "qPeopleLabel": "Хто цим займається?", "qPeople1": "Тільки я", "qPeople2": "2–5 людей", "qPeople3": "6+ людей"});
+Object.assign(translations.en,{"contactTitle": "What takes up <br />too much of <em>your time?</em>", "contactText": "Tell me which tasks keep repeating or slow you or your team down. Together, we can see whether AI, automation or integrations can help.", "qPeopleLabel": "Who does it?", "qPeople1": "Just me", "qPeople2": "2–5 people", "qPeople3": "6+ people"});
+Object.assign(translations.it,{"contactTitle": "Quale attività ti porta via <br />troppo <em>tempo?</em>", "contactText": "Raccontami quali attività si ripetono o rallentano te o il tuo team. Insieme possiamo capire se AI, automazioni o integrazioni possono essere utili.", "qPeopleLabel": "Chi se ne occupa?", "qPeople1": "Solo io", "qPeople2": "2–5 persone", "qPeople3": "6+ persone"});
+Object.assign(translations.ru,{"contactTitle": "Что отнимает у вас <br />слишком много <em>времени?</em>", "contactText": "Расскажите, какие задачи повторяются или замедляют вас или вашу команду. Вместе определим, помогут ли здесь AI, автоматизация или интеграции.", "qPeopleLabel": "Кто этим занимается?", "qPeople1": "Только я", "qPeople2": "2–5 человек", "qPeople3": "6+ человек"});
 
 // Homepage: start-here texts and compact 8PM strip.
 Object.assign(translations.uk,{"startHere": "Почніть звідси", "startK1": "Моя історія", "startT1": "Дівчинка із Сокирян і правило бути зручною", "startK2": "Бізнес", "startT2": "Що я зрозуміла після запуску Mamma Mia Trips", "startK3": "Колонка", "startT3": "Тиша після ціни", "eightShort": "Моє англомовне шоу про технології, науку й культуру."});

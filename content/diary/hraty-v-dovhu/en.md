@@ -27,5 +27,7 @@ Sometimes I think a personal AI agent would notice right away how many times Iâ€
 For now the plan for tomorrow is simple: get up at the first alarm.
 
 + A big plan lives in a small morning move.
+
 + A decision made in the evening needs protecting from your morning self.
+
 + Itâ€™s easier to change a country than a reaction. But a reaction can change too.

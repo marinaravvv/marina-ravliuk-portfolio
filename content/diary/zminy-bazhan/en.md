@@ -15,5 +15,7 @@ Psychologists have noticed that we are bad at predicting what will make us happy
 From time to time I ask myself whether I still want the life I tried to build a few years ago. I like that the answer doesn’t have to be the same. Seneca advised reviewing your day every evening. For now I do it once every few months, but honestly.
 
 + Desires change quietly. It’s worth checking now and then whether they’re still yours.
+
 + A plan written for your former self may not fit your present one.
+
 + An evening at home with a book is an achievement too.

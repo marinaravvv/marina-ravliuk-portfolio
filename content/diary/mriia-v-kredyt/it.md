@@ -27,5 +27,7 @@ Ricordo bene perché chiedevo soldi: volevo aprire un’attività mia e non avev
 Il pensiero strategico, come lo capisco adesso, non comincia dai grandi piani ma dalla disponibilità a guardare i numeri spiacevoli. Finché ti nascondi da loro, non stai pianificando, stai solo reagendo, e tutte le tue decisioni le prende la paura, non tu.
 
 + La parola «temporaneo» va letta con la stessa attenzione di un contratto.
+
 + Il numero spaventoso che guardi è più piccolo di quello da cui ti nascondi.
+
 + Il coraggio senza piano B spesso si rivela soltanto fretta.

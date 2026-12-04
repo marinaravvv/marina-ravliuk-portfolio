@@ -29,5 +29,7 @@ Per questo scrivo questa storia prima di tutto per me. Voglio tornare da quella 
 La lascio qui per chi conosce la sensazione che la propria vita scorra via mentre si cerca di accontentare tutti. Forse ci riconoscerete qualcosa di vostro, o forse sorriderete soltanto e penserete: ecco un’altra prima della classe in comodità che ha finalmente deciso di uscire dall’aula.
 
 + Il silenzio non è gratis. Manda solo il conto più tardi.
+
 + Le regole imparate da bambini si possono riscrivere. Prima bisogna almeno leggerle.
+
 + Notare i sentimenti degli altri diventa una forza quando ti permetti di notare anche i tuoi.

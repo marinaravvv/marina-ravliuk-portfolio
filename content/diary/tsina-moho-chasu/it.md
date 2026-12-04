@@ -21,5 +21,7 @@ A volte un cliente vede quanto tempo fa risparmiare l’AI e chiede del prezzo. 
 > A volte, dopo aver detto il prezzo, cala il silenzio. Un tempo mi affrettavo a riempirlo. Ora lo lascio stare.
 
 + Uno sconto che nessuno ha chiesto risponde alla tua paura, non al cliente.
+
 + Il «no» di un cliente non è un verdetto sul tuo prezzo.
+
 + Non si paga la velocità della macchina, ma la responsabilità di una persona.

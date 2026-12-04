@@ -21,5 +21,7 @@ Pascal scriveva che tutta l’infelicità degli uomini deriva dal non saper star
 > Alcuni ospiti mi sono rimasti accanto proprio per quello che in onda non ci siamo mai detti.
 
 + La cosa più importante in una conversazione arriva spesso dopo la pausa, non al suo posto.
+
 + Voler essere pagata per un lavoro sincero non contraddice la sincerità.
+
 + Una risposta allegra può essere la porta più chiusa.

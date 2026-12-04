@@ -23,5 +23,7 @@ In quel periodo ho visto il mio paese con occhi nuovi. Persone che erano al limi
 > Allora non sapevo ancora se volevo vivere in Ucraina per sempre. Sentivo un legame forte con il mio paese e con le persone che lo tenevano unito. Allo stesso tempo per me era importante lasciarmi la possibilità di scegliere. Volevo vivere dove potessi sentirmi in pace.
 
 + «Si deve» spesso significa «ho paura di decidere da sola».
+
 + La paura di andarsene e il desiderio di restare si somigliano. Solo una domanda onesta li distingue.
+
 + Un divorzio non è un progetto fallito. A volte è l’unico modo per non fallire con se stesse.

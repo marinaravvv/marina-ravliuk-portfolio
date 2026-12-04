@@ -27,5 +27,7 @@ A volte penso che un agente AI personale noterebbe subito quante volte ho rimand
 Intanto il piano per domani è semplice: alzarmi alla prima sveglia.
 
 + Un grande piano vive in una piccola mossa del mattino.
+
 + Una decisione presa la sera va protetta dalla te del mattino.
+
 + Cambiare paese è più facile che cambiare una reazione. Ma anche una reazione si può cambiare.

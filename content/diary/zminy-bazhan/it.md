@@ -15,5 +15,7 @@ Gli psicologi hanno notato che siamo pessimi nel prevedere cosa ci renderà feli
 Ogni tanto mi chiedo se voglio ancora la vita che cercavo di costruire qualche anno fa. Mi piace che la risposta non debba essere per forza la stessa. Seneca consigliava di fare il bilancio della giornata ogni sera. Io per ora lo faccio una volta ogni qualche mese, ma con onestà.
 
 + I desideri cambiano in silenzio. Ogni tanto vale la pena controllare se sono ancora tuoi.
+
 + Un piano scritto per la te di ieri può non andare bene per la te di oggi.
+
 + Anche una serata a casa con un libro è un traguardo.

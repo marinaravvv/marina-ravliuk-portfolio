@@ -33,5 +33,7 @@ When I think about home now, I ask myself: where do I feel good right now? So fa
 > I don’t know where I’ll live next. I know what feeling I’m looking for.
 
 + A plan B you never planned sometimes turns out better than plan A.
+
 + A one-way ticket disciplines you better than any coach.
+
 + Home isn’t an address. It’s where you feel good right now.
