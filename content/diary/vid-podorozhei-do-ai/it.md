@@ -2,7 +2,7 @@
 
 ^ A Milano sono tornata a una cosa che amavo già in Ucraina: riunire le persone e inventare cosa possiamo fare insieme.
 
-Prima organizzavo campi per bambini e progetti educativi. A Milano ho iniziato a organizzare viaggi per donne e mamme con bambini, incontri e laboratori. Mi incuriosiva sempre di più quello che succedeva tra persone riunite per pochi giorni da un viaggio. L’evento durava tre giorni e i legami continuavano. Alla fine era la cosa più preziosa.
+Prima organizzavo campi per bambini: all’inizio diurni, a scuola, poi in viaggio per l’Ucraina e perfino all’estero. E laboratori in cui con i bambini facevamo il sapone, cucivamo, modellavamo e dipingevamo. A Milano ho iniziato a organizzare viaggi per donne e mamme con bambini, incontri e laboratori. L’ultimo viaggio, a Disneyland, è stato a ottobre 2026. Mi incuriosiva sempre di più quello che succedeva tra persone riunite per pochi giorni da un viaggio. L’evento durava tre giorni e i legami continuavano. Alla fine era la cosa più preziosa.
 
 ## Come ho lanciato Mamma Mia Trips
 

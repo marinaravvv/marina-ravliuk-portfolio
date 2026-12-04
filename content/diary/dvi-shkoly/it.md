@@ -13,3 +13,9 @@ Ormai ogni scuola aveva un suo team, ma certe decisioni me le tenevo ancora tutt
 ! Volevo che le persone accanto a me potessero diventare più brave di me nel loro lavoro.
 
 Per riuscirci, dovevo lasciare più spazio agli altri. La cosa più difficile era accettare che certe cose le avrebbero fatte diversamente da me.
+
+## Quello che ho affidato al sistema
+
+Per non affogare, ho cominciato ad affidare al sistema tutto ciò che si ripeteva ogni giorno: le prenotazioni delle lezioni, i pagamenti, i promemoria, gli orari. Ho fatto il sito e i bot. Nel 2023 ho messo in piedi per la scuola una piattaforma digitale tutta nostra per la didattica e l’amministrazione. Nessuno mi aveva assunta per farlo. Semplicemente, io non bastavo per tutto.
+
+Nell’autunno del 2024 mi sono trasferita a Milano, e la scuola ha continuato a funzionare, sia a Kyiv sia online. C’era il team, e io la gestivo a distanza. È stata la prima volta che ho visto di aver costruito qualcosa che non si reggeva solo su di me.

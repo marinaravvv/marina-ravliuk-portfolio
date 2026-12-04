@@ -2,7 +2,7 @@
 
 ^ In Milan I went back to something I had loved since Ukraine: bringing people together and figuring out what we could do with each other.
 
-I’d organised children’s camps and education projects before. In Milan I put together trips for women and mothers with children, as well as meetups and workshops. I grew curious about what happens between people brought together by a trip for a few days. An event lasted three days, and the connections outlasted it. That’s what turned out to matter most.
+Before that I organised children’s camps: first day camps at the school, then trips around Ukraine and even abroad. And workshops where the children and I made soap, sewed, sculpted and painted. In Milan I put together trips for women and mothers with children, as well as meetups and workshops. The last trip, to Disneyland, was in October 2026. I grew curious about what happens between people brought together by a trip for a few days. An event lasted three days, and the connections outlasted it. That’s what turned out to matter most.
 
 ## How I launched Mamma Mia Trips
 

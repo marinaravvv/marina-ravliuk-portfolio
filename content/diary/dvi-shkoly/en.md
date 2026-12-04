@@ -13,3 +13,9 @@ Each school had a team by then, but I still kept some decisions to myself. Check
 ! I wanted the people around me to become better than me at their own work.
 
 That meant giving people more room. The hardest part was accepting that they’d do some things differently from me.
+
+## What I handed over to the system
+
+To keep from drowning, I started handing over to the system everything that repeated every day: lesson bookings, payments, reminders, the timetable. I built the website and the bots. In 2023 I put together our own digital platform for teaching and admin. Nobody hired me to do it. There just wasn’t enough of me to go round.
+
+In autumn 2024 I moved to Milan, and the school kept running, both in Kyiv and online. The team was there, and I managed it remotely. That was the first time I saw that I’d built something that didn’t rest on me alone.
