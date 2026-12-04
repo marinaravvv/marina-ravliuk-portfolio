@@ -1,27 +1,33 @@
-# The girl from Sokyriany who learned not to make a fuss
+# The girl from Sokyriany and the rule of being convenient
 
-^ When I think of Sokyriany, the first things I remember are dust, hot asphalt and a bicycle. I was born there in 1993, in a small town where people sometimes remember what you wore on your first day of school better than you do.
+^ When I think of Sokyriany, it isn’t big events that come first but dust, hot asphalt and a bicycle. I was born there in 1993, in a small town where people remember what you wore on your first day of school, sometimes even better than you do yourself.
 
-I learned one rule early on: be easy to get along with. Keep quiet, don’t ask too many questions, don’t show what hurts. Nobody said it outright. I noticed what earned me praise and which words made the adults go quiet.
+It was there that I learned the main rule of a small town very early: be convenient, which means keep quiet, don’t ask too many questions and don’t show where it hurts. Nobody wrote this rule on the blackboard; I worked it out myself, the way a child quietly absorbs the grammar of her mother tongue, by watching what earns praise and after which words the adults suddenly go silent.
 
-For a long time I thought that was simply how things should be. On the outside there was a person who walked, worked, talked and coped. Inside lived another one, who wanted freedom, love and the right to make mistakes. I kept her to myself for so long that I almost believed she wasn’t there.
+A psychologist would call it adaptation, and today I call it a user manual I was issued with no right to updates. On the outside there was a person who walked, worked, talked and coped, and inside lived another one who wanted freedom, love and the right to make mistakes, and I kept her in sleep mode for so long that I almost believed she didn’t exist at all.
 
-## How I got used to keeping quiet
+## How silence works
 
-I got used to putting off what I wanted so nobody else would feel uncomfortable. For a long time I thought that was just what you did.
+I got used to putting my own wishes aside so that nobody around me would feel uncomfortable, and silence seemed free at the time. In fact it piled up like technical debt in a program that has been patched for years instead of being rewritten: every unspoken “no” came back later with interest, and the bill always arrived exactly when I had the least strength.
 
-I didn’t grow out of the habit. I recognised it in relationships and at work, when I was scared to name my price or admitted I was tired only when I could no longer keep working.
+The habit didn’t go anywhere as I grew older; it simply learned to disguise itself. I recognised it in relationships and at work, when I was afraid to name my price or when I admitted I was tired only once I physically couldn’t work any more.
 
-> For me, telling my story means no longer staying silent.
+> Telling my story means stopping being silent.
 
-There were betrayals in my life, loneliness, debts and losses. There were days when I lay staring at the ceiling because even breathing hurt. Back then I wasn’t looking for meaning. I was just trying to get up and live through one more day. The meaning came later, when I could look at those years from a distance and see how much they had changed me.
+There were betrayals, loneliness, debts and losses in my life, and there were days when I lay staring at the ceiling because even breathing hurt. Back then I wasn’t looking for meaning; I was just trying to get up and live one more day. Kierkegaard wrote that life can only be understood backwards but must be lived forwards, and I felt the truth of it myself, because the meaning really did come later, once I could look at those years from a distance and see how much they had changed me.
 
 ! I started from zero. No money, no guarantees and no idea what tomorrow would bring.
 
-## Why I’m writing about this
+## Why I write about it
 
-While I was in the middle of it all, each thing felt separate. A debt, a hospital, a conversation after which something broke. Only later did I see how many of them were connected.
+While I was living through these events, each one seemed like a separate accident: a debt, a hospital, a conversation after which something broke. Only later, once I had learned to look at my life the way I look at any system, did I see that it wasn’t a set of coincidences but one structure with one old bug at its very core, and the bug sounded very simple: don’t be in the way.
 
-So I’m writing this story for myself first. I want to go back to that girl and see what she already knew how to do: watch, listen and notice what nobody talked about.
+I think this is where real growing up begins. Not when you get your documents, move countries or open a business, but when you first see clearly the rules you have been living by and understand that you have the right to rewrite them.
 
-And I leave this story here for anyone who knows the feeling that your own life is passing you by while you try to please everyone. Maybe you’ll recognise something of yourself in it.
+So I write this story first of all for myself. I want to go back to that girl and see what she could already do: observe, listen and notice what everyone around her was silent about. Those skills turned out to be excellent, by the way; it’s just that for a long time I used them to stay out of everyone’s way rather than to live.
+
+I leave this story here for anyone who knows the feeling of life passing by while you try to please everyone around you. Maybe you’ll recognise something of your own in it, or maybe you’ll just smile and think: here’s another straight-A student of being convenient who has finally decided to leave the class.
+
++ Silence isn’t free. It just sends the bill later.
++ Rules learned in childhood can be rewritten. First you have to at least read them.
++ Noticing other people’s feelings becomes a strength once you let yourself notice your own.

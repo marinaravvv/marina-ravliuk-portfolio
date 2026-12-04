@@ -1,21 +1,25 @@
 # Il silenzio dopo aver detto il prezzo
 
-^ Ho detto il mio prezzo e mi sono sentita rispondere: «Accidenti, quanto costa». Una volta, in quell’istante, partiva in me un copione ben noto: spiegare da cosa è composta la cifra, trovare uno sconto, aggiungere qualcosa in più, pur di lavorare insieme. Questa volta ho detto una sola frase: il mio tempo e le mie competenze hanno un valore. E per la prima volta non ho aggiunto altro.
+^ Ho detto il prezzo del mio lavoro e mi sono sentita rispondere: «Oh, caro». Prima, in quel preciso secondo, in me partiva un copione ben noto: spiegare di cosa si compone la cifra, trovare uno sconto, aggiungere qualcosa in più, pur di lavorare insieme. Questa volta ho detto una sola frase: il mio tempo e le mie competenze costano. E per la prima volta non ho aggiunto niente.
 
-Per me è sempre stato più facile lavorare di più che dire una cifra. Potevo passare ore a preparare le lezioni, finire i progetti di notte, aggiungere bonus che nessuno aveva chiesto. Mi hanno insegnato a rispettare il lavoro degli altri, mentre il mio, a quanto pare, dovevo dimostrarlo ogni volta: un’ora in più, un servizio in più, un altro «non preoccuparti, ci penso io». Per molto tempo l’ho chiamata generosità. Oggi vedo che spesso era paura: se non fossi stata accomodante, nessuno avrebbe voluto lavorare con me.
+Mi è sempre stato più facile lavorare di più che dire una cifra. Potevo passare ore a preparare le lezioni, finire progetti di notte, aggiungere bonus che nessuno aveva chiesto. Mi hanno insegnato a rispettare il lavoro degli altri, mentre il mio era come se dovessi dimostrarlo ogni volta: con un’ora in più, un servizio in più, un altro «non fa niente, lo faccio io». Per molto tempo l’ho chiamata generosità. Ora vedo che era soprattutto paura: se non sono comoda, nessuno vorrà lavorare con me.
 
-## Prima ancora che qualcuno chiedesse uno sconto
+## Quando lo sconto non l’aveva ancora chiesto nessuno
 
-A volte offrivo uno sconto prima ancora che me lo chiedessero. L’altra persona non aveva detto niente e io rispondevo già a un’obiezione che mi ero inventata. Mi sembrava più facile che sentirmi dire di no.
+A volte offrivo uno sconto prima ancora che me lo chiedessero. La persona non aveva detto niente, e io rispondevo già a un’obiezione inventata da me. Trattavo con la mia ansia e perdevo ogni volta.
 
-Dopo quel «caspita, è caro» ho provato un sollievo che non mi aspettavo. Ho capito che se a qualcuno la cifra non andava bene, non dovevo rivederla subito. È strano pensare a quante energie spendessi per non sentirmi mai dire di no.
+Dopo quel «oh, caro» ho sentito un sollievo che non mi aspettavo. Ho scoperto che, anche se la cifra non va bene a qualcuno, non devo rivederla subito. Strano quanta energia mettessi un tempo per evitare che quel «no» arrivasse. Sarebbe bastata per un altro progetto. Pagato.
 
 ## Da dove viene la paura
 
-Quando coprivo un prestito con un altro, pensavo soprattutto alla rata successiva. Rifiutare un lavoro mi faceva più paura che accettare una cifra che non mi andava bene.
+Quando coprivo un prestito con un altro, pensavo soprattutto alla rata successiva. Rinunciare a un lavoro allora faceva più paura che accettare una cifra che non mi andava bene. La scarsità rende una persona un’ottima negoziatrice contro se stessa.
 
-Adesso, quando dico un prezzo, penso a quante ore darò a quel lavoro. E mi chiedo se lo accetterei per la stessa cifra se non avessi paura di perdere il cliente.
+Ora, quando dico un prezzo, penso a quante ore darò a quel lavoro. E se lo accetterei per la stessa cifra, se non avessi paura che il cliente se ne vada. Credo che proprio questa domanda mostri quanto sono cresciuta: un tempo calcolavo come non perdere un cliente, ora calcolo come non perdere me stessa nel lavoro che accetto.
 
-A volte un cliente vede quanto tempo fa risparmiare l’AI e mi chiede del prezzo. Gli spiego di cosa mi occupo: come viene configurato tutto, cosa controllo prima del lancio e come funzionerà il sistema per il team.
+A volte un cliente vede quanto tempo fa risparmiare l’AI e chiede del prezzo. Spiego di cosa rispondo io: come è configurato tutto, cosa viene verificato prima del lancio e come il sistema funzionerà per il team. La macchina lavora in fretta. La responsabilità di ciò che fa resta comunque a una persona.
 
-> A volte, dopo aver detto il prezzo, cala il silenzio. Una volta mi affrettavo a riempirlo. Ora lo lascio stare.
+> A volte, dopo aver detto il prezzo, cala il silenzio. Un tempo mi affrettavo a riempirlo. Ora lo lascio stare.
+
++ Uno sconto che nessuno ha chiesto risponde alla tua paura, non al cliente.
++ Il «no» di un cliente non è un verdetto sul tuo prezzo.
++ Non si paga la velocità della macchina, ma la responsabilità di una persona.

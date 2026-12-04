@@ -26,7 +26,7 @@ Per molto tempo mi è stato difficile dire a me stessa una cosa con sincerità: 
 
 Era prestissimo, circa tre settimane. E di nuovo il sangue. L’ecografia, il silenzio e le parole: la gravidanza si è fermata, bisogna fare un raschiamento. Sinceramente? Ho provato sollievo. Forse da sola non ci sarei riuscita. E Dio sembrava aver sentito che non volevo quel bambino, e l’ha preso.
 
-Durante l’intervento la mia ginecologa ha notato qualcosa e ha mandato il tessuto all’esame istologico. Quando sono arrivati i risultati, ho letto la diagnosi: mola idatiforme parziale. Ho aperto Google e ho trovato le parole “tumore” e “metastasi”. Un motore di ricerca non sa chi sta chiedendo né in che stato. Mette gli scenari peggiori accanto a quelli più probabili, e l’ansia della notte non sa distinguerli.
+Durante l’intervento la mia ginecologa ha notato qualcosa e ha mandato il tessuto all’esame istologico. Quando sono arrivati i risultati, ho letto la diagnosi: mola idatiforme parziale. Ho aperto Google e ho trovato le parole “tumore” e “metastasi”. Un motore di ricerca non sa chi sta chiedendo né in che stato. Mette gli scenari peggiori accanto a quelli più probabili, e l’ansia della notte non sa distinguerli. Gli psicologi la chiamano catastrofizzazione. Io la chiamo le tre di notte con il telefono in mano.
 
 Il mio hCG doveva scendere e invece saliva. Ogni settimana facevo le analisi del sangue. Poi un secondo raschiamento, il metotrexato e un anno in cura al centro oncologico di Kyiv. In quell’anno ho subito cinque interventi in anestesia generale. Avevo la nausea, mi girava la testa, e dopo alcuni interventi restavo qualche ora in ospedale e poi andavo a lavorare, perché dovevo pagare le spese e occuparmi di mia figlia.
 
@@ -34,7 +34,7 @@ Il mio hCG doveva scendere e invece saliva. Ogni settimana facevo le analisi del
 
 Aspettavo l’anestesia e pensavo a mia figlia. Avevo ventinove anni. Volevo ancora così tante cose. Quando mi sono svegliata e ho sentito che l’utero era salvo, sono scoppiata a piangere.
 
-Ho anche un’anemia congenita. Per le emorragie frequenti il ferro scendeva bruscamente, e lo prendevo di continuo, anche per flebo.
+Ho anche un’anemia congenita. Il mio corpo, a quanto pare, aveva deciso di mettermi alla prova con il programma completo. Per le emorragie frequenti il ferro scendeva bruscamente, e lo prendevo di continuo, anche per flebo.
 
 ## Il conto che ho pagato da sola
 
@@ -42,6 +42,12 @@ Ho pagato tutto da sola. Ogni intervento, ogni analisi, ogni flebo. Nessuno mi h
 
 Abbiamo divorziato e lui finalmente se n’è andato dal mio appartamento. Ma per molto tempo ho continuato a pagare i suoi debiti: si era fatto prestare soldi da mia madre e da mio cognato, e a restituirli ero io. A nostra figlia non dà alcun aiuto. Da lui non voglio niente, e anzi sono contenta che non faccia parte della nostra vita.
 
-Nella primavera del 2024 il medico mi ha detto che ero completamente guarita. Ora ogni sei mesi faccio un check-up completo e ogni tre mesi le analisi del sangue.
+Nella primavera del 2024 il medico mi ha detto che ero completamente guarita. Sono uscita dallo studio e per molto tempo non ho capito cosa fare con quella parola. Guarita. Suonava come una lingua che avevo dimenticato. Ora ogni sei mesi faccio un check-up completo e ogni tre mesi le analisi del sangue.
 
 Col tempo è diventato più facile. A volte sogno ancora le luci dell’ospedale e il sangue. Mi sveglio e per qualche secondo controllo dove sono.
+
+Simone Weil scriveva che l’attenzione è la forma più rara e più pura di generosità. Quell’anno non avevo attenzione per nessuno, nemmeno per me. Andava tutta nel superare un’altra settimana tra un’analisi e l’altra. Ora imparo a darla più lentamente, e prima di tutto a me stessa, e forse è questa la cosa più importante che mi ha insegnato quell’anno: la forza non sta nel sopportare tutto in silenzio, ma nel reimparare, dopo tutto, a vivere e non solo a funzionare.
+
++ Pagare tutto da sola è difficile. Ma è anche la prova che ce la fai.
++ Un motore di ricerca alle tre di notte è un pessimo medico.
++ Sopravvivere non è vivere. Ma è da lì che la vita ricomincia.

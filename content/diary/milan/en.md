@@ -1,23 +1,37 @@
 # Suitcases for America, a life in Milan
 
-^ I first saw Milan in 2022 and wanted to come back as a tourist. By the summer of 2024 I was gathering documents and getting ready to move to the United States.
+^ I first saw Milan in 2022. By summer 2024 I had sold almost all my clothes and things, found a sponsor through the U4U programme and was getting ready to move to the US.
 
-I wanted to wake up without wondering whether there’d be an air raid alert that day or how I’d get everything done before evening. When I thought about America, I imagined finally being able to plan more than a week ahead. Changes in immigration policy put a stop to those plans. My daughter and I stayed in Milan.
+I wanted to wake up without wondering whether there would be an air-raid alert today. I wanted to finally plan further ahead than a week. My sponsor filed the documents and they were accepted. All I had to do was wait for one last paper to show at airport control.
 
-But believe me: even before America, I still flew to Milan. I don’t know why. Something strangely pulled me here, as if it wasn’t an accident. Why Milan? Not a city where I had lots of friends. Not another country. Not even an English-speaking one, which would have made at least a little sense (ha-ha). I still don’t have an answer.
+While I waited, I decided to see Italy once more. I had bought tickets to Milan in advance, for October. Something drew me here in a strange way. Why Milan? Not a city where I knew lots of people. Not even an English-speaking country, which would have been at least a little logical (ha-ha). I still don’t have an answer.
 
-I was getting ready for one life and ended up in another. I had no say in the immigration decisions. I did have a say in what I’d do next in Milan.
+## Plan A, plan B and two suitcases
 
-## Loneliness starts with grammar
+I was lucky: my American sponsor had friends living in Milan, and they took my daughter and me in. Warmly, sincerely, like family. I went to Rome, met a friend there, saw a bit more of Italy and fell in love with it for good.
 
-In a city you don’t know, loneliness can start with an ordinary conversation. You know what you want to say, but the words aren’t there yet. It threw me that I was a grown woman and could barely say the simplest things.
+But there was still no answer from the programme. My friends said: stay as long as you need. But I’m not someone who lives off others, even when I’m earning. So I rented a room, bought warm clothes because I had arrived with two suitcases, and counted the days. Without a visa you can stay in Europe for ninety days. Going back to Ukraine made no sense: my ticket was one way.
 
-I especially valued people I could sit in silence with and still feel understood. That’s how Milan started to feel like home.
+I could have spun the globe and picked any country, and it was at that moment, I think, that I first thought strategically not about a business but about my own life. America was on pause and I had to decide fast. Almost at the last moment I applied for a residence permit and stayed. I thought it would be for six months. Maybe a year. To see what came next.
+
+At the beginning of 2026 I tried once more to get to America, just as a tourist, for Christmas. I was refused a visa. They don’t explain why. It seems the universe was quite insistent about offering me Milan, and I finally decided to listen.
+
+## Loneliness begins with grammar
+
+For a year, maybe a year and a half, I lived here without studying the language. I only knew what I heard on the street. I read a bit, tried a bit on my own, but never took it on seriously.
+
+In a foreign city, loneliness sometimes begins with an ordinary conversation. You know what you want to say, but you don’t have the words yet. It threw me that I, a grown woman who had spent years teaching others languages, could barely say the simplest things. Teacher’s karma, no doubt. But that was where I understood that growth doesn’t always look like moving up; sometimes it looks like honestly agreeing to be a beginner again.
+
+I especially valued people I could be silent with and still feel understood. My sense of home began to form out of moments like these.
 
 ! For me, home is bigger than an address or a registration.
 
-I’m still running on the inside. I’ll probably be looking for home for a while yet. But this is where I first found some peace and the freedom to do things my way. Funny, in the city I’d never planned to live in.
+Inside, I’m still running. I’ll probably keep running for a long time, looking for my home. But it was here that I first found peace and the freedom to act. Funny: in a place I had never planned to live. Heraclitus said you can’t step into the same river twice. I’d add: sometimes the river decides for itself where to carry you, and wisdom lies in stopping fighting it and starting to swim.
 
-When I think about home now, I ask myself where I feel good right now. So far the answer is the one I never expected while packing for America.
+When I think about home now, I ask myself: where do I feel good right now? So far the answer is the same one I didn’t expect when I was packing my suitcases for America.
 
 > I don’t know where I’ll live next. I know what feeling I’m looking for.
+
++ A plan B you never planned sometimes turns out better than plan A.
++ A one-way ticket disciplines you better than any coach.
++ Home isn’t an address. It’s where you feel good right now.

@@ -1,23 +1,31 @@
 # A ten-year plan versus the morning alarm
 
-^ I have always been fascinated by people who can think several moves ahead. People who understand psychology, notice patterns, calculate scenarios and build cunning plans.
+^ I’ve always admired people who can think several moves ahead. People who understand psychology, notice patterns, work out scenarios and build ingenious plans.
 
-In my head I’m a chess player who sees ten moves ahead. At seven in the morning the whole game comes down to one move: do I get up, or hit snooze?
+In my head I’m a chess player who sees the game ten moves ahead. At seven in the morning the whole game depends on one move: do I get up, or do I reset the alarm. And that move, unfortunately, is often won by the alarm.
 
-## What can I change about myself in ten years?
+## What can I change in myself in ten years?
 
-I wonder if I can change the way I think and how I react to everyday things.
+I’m curious whether I can change how I think and how I react to familiar things.
 
-I’ve already moved countries. That seems to be the easier part. Suitcases move faster than old reactions.
+I’ve already changed countries. That seems to be the easier part. Suitcases move faster than reactions.
 
-We learn to manage businesses, money and teams, we create complex technologies, we teach artificial intelligence to perform all kinds of tasks. And yet sometimes we spend years unable to come to an agreement with our own brain.
+We learn to run businesses, money and teams, we create complex technologies and teach artificial intelligence to do tasks. And yet sometimes for years we can’t come to an agreement with our own brain. A model that writes code I can set up in an evening. Myself, to go to a workout, I can’t.
 
 ! I want to learn not just to react to circumstances, but to create them.
 
-## By morning
+For me, strategic thinking has gradually stopped being about big plans and presentations. Now I see it in how a person organises her ordinary days, because days make up years, and years make up the life that once seemed like a distant dream.
 
-So far, all I know about my habits is that a decision I make at night often doesn’t survive until morning. I wonder what would change if I could keep doing the little things long enough.
+## From evening to morning
 
-Sometimes I think a personal AI agent would spot straight away how often I’ve put off a workout. I wonder if I’d listen to it.
+With my habits so far I see one thing: a decision made in the evening often doesn’t last until morning. Evening me is a great strategist. Morning me is a diplomat who always finds a compromise in favour of the duvet.
 
-For now, tomorrow’s plan is simple: get up when the alarm first goes off.
+Aristotle believed that we are what we repeatedly do, so excellence isn’t an act but a habit. Sounds inspiring, until you realise the habit is made of mornings. I wonder what would change if I could repeat small actions for long enough.
+
+Sometimes I think a personal AI agent would notice right away how many times I’ve postponed a workout. The only question is whether I’d listen to it. With the people who have told me so, it hasn’t gone too well.
+
+For now the plan for tomorrow is simple: get up at the first alarm.
+
++ A big plan lives in a small morning move.
++ A decision made in the evening needs protecting from your morning self.
++ It’s easier to change a country than a reaction. But a reaction can change too.

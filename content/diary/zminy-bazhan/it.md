@@ -1,13 +1,19 @@
 # Quello che non voglio più
 
-^ Una volta volevo uscire in continuazione. Adesso a volte passo la giornata ad aspettare la sera a casa.
+^ Un tempo volevo uscire sempre. Ora a volte passo tutto il giorno ad aspettare una serata a casa.
 
-Posso passare la serata con un libro. Oppure fare tardi finché non capisco finalmente come funziona qualcosa che da tempo volevo capire.
+Posso passare la serata con un libro. Oppure restare sveglia finché non capisco finalmente come funziona qualcosa che volevo esplorare da tempo. La me di prima l’avrebbe chiamata noia. La me di adesso la chiama lusso.
 
-Non ricordo di aver deciso che non volevo più uscire di continuo. Un giorno mi sono semplicemente accorta che a casa con un libro stavo bene davvero.
+Non ricordo il giorno in cui ho deciso che non volevo più uscire sempre. Un giorno mi sono semplicemente accorta che a casa con un libro sto davvero bene. I desideri, a quanto pare, si aggiornano in silenzio, senza notifiche, come le app sul telefono.
 
-A volte mi aggrappo ancora a qualcosa solo perché un tempo pensavo che mi avrebbe resa felice. In pochi anni posso cambiare io e avere ancora in testa lo stesso piano.
+## Un piano superato
 
-## Lo voglio ancora?
+A volte mi aggrappo ancora a qualcosa solo perché un tempo avevo immaginato: ecco, questo mi renderà felice. In qualche anno faccio in tempo a cambiare, e il piano nella mia testa resta lo stesso. Come se lavorassi con una vecchia versione del manuale per una me nuova.
 
-Ogni tanto mi chiedo se voglio ancora la vita che qualche anno fa cercavo di costruirmi. Mi piace che la risposta possa cambiare.
+Gli psicologi hanno notato che siamo pessimi nel prevedere cosa ci renderà felici in futuro, perché immaginiamo la noi del futuro come una copia esatta di quella di oggi. Credo che sia per questo che conta rivedere ogni tanto i propri obiettivi, non con senso di colpa ma con curiosità, come una ricercatrice che verifica se le sue ipotesi reggono ancora.
+
+Ogni tanto mi chiedo se voglio ancora la vita che cercavo di costruire qualche anno fa. Mi piace che la risposta non debba essere per forza la stessa. Seneca consigliava di fare il bilancio della giornata ogni sera. Io per ora lo faccio una volta ogni qualche mese, ma con onestà.
+
++ I desideri cambiano in silenzio. Ogni tanto vale la pena controllare se sono ancora tuoi.
++ Un piano scritto per la te di ieri può non andare bene per la te di oggi.
++ Anche una serata a casa con un libro è un traguardo.

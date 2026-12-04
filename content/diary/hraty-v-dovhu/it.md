@@ -1,23 +1,31 @@
 # Un piano decennale contro la sveglia del mattino
 
-^ Sono sempre stata affascinata dalle persone che sanno pensare diverse mosse in avanti. Chi capisce la psicologia, nota gli schemi, calcola gli scenari e costruisce piani astuti.
+^ Mi hanno sempre affascinata le persone capaci di pensare con diverse mosse d’anticipo. Quelle che capiscono la psicologia, notano gli schemi, calcolano gli scenari e costruiscono piani ingegnosi.
 
-Nella mia testa sono una scacchista che vede dieci mosse avanti. Alle sette del mattino tutta la partita dipende da una sola mossa: mi alzo o rimando la sveglia?
+Nella mia testa sono una scacchista che vede la partita dieci mosse avanti. Alle sette del mattino l’intera partita dipende da una sola mossa: mi alzo o rimando la sveglia. E quella mossa, purtroppo, la vince spesso la sveglia.
 
-## Che cosa posso cambiare di me in dieci anni?
+## Cosa posso cambiare di me in dieci anni?
 
-Mi chiedo se posso cambiare il mio modo di pensare e di reagire alle cose di tutti i giorni.
+Mi chiedo se posso cambiare il modo in cui penso e reagisco alle cose di sempre.
 
-Paese l’ho già cambiato. Mi sembra la parte più facile. Le valigie traslocano più in fretta delle reazioni.
+Il paese l’ho già cambiato. Sembra la parte più facile. Le valigie si spostano più in fretta delle reazioni.
 
-Impariamo a gestire aziende, soldi e team, creiamo tecnologie complesse, insegniamo all’intelligenza artificiale a svolgere ogni tipo di compito. Eppure a volte passiamo anni senza riuscire a metterci d’accordo con il nostro cervello.
+Impariamo a gestire aziende, soldi e team, creiamo tecnologie complesse e insegniamo all’intelligenza artificiale a svolgere compiti. Eppure a volte per anni non riusciamo a metterci d’accordo con il nostro stesso cervello. Un modello che scrive codice lo configuro in una sera. Me stessa, per andare ad allenarmi, no.
 
 ! Voglio imparare non solo a reagire alle circostanze, ma a crearle.
 
-## La mattina dopo
+Per me il pensiero strategico ha smesso a poco a poco di riguardare i grandi piani e le presentazioni. Ora lo vedo nel modo in cui una persona organizza le sue giornate normali, perché sono le giornate a fare gli anni, e gli anni fanno la vita che un tempo sembrava un sogno lontano.
 
-Per ora, delle mie abitudini so questo: una decisione presa la sera spesso non regge fino al mattino. Mi chiedo cosa cambierebbe se riuscissi a ripetere abbastanza a lungo le cose piccole.
+## Dalla sera alla mattina
 
-A volte penso che un agente AI personale si accorgerebbe subito di quante volte ho rimandato un allenamento. Chissà se gli darei retta.
+Con le mie abitudini per ora vedo una cosa: una decisione presa la sera spesso non arriva fino al mattino. La me della sera è una grande stratega. La me del mattino è una diplomatica che trova sempre un compromesso a favore della coperta.
 
-Per ora il piano per domani è semplice: alzarmi al primo suono della sveglia.
+Aristotele pensava che siamo ciò che facciamo ripetutamente: l’eccellenza non è un atto, ma un’abitudine. Suona ispirante, finché non capisci che l’abitudine è fatta di mattine. Mi chiedo cosa cambierebbe se riuscissi a ripetere piccole azioni abbastanza a lungo.
+
+A volte penso che un agente AI personale noterebbe subito quante volte ho rimandato l’allenamento. Resta da vedere se lo ascolterei. Con le persone che me lo hanno detto, finora non è andata benissimo.
+
+Intanto il piano per domani è semplice: alzarmi alla prima sveglia.
+
++ Un grande piano vive in una piccola mossa del mattino.
++ Una decisione presa la sera va protetta dalla te del mattino.
++ Cambiare paese è più facile che cambiare una reazione. Ma anche una reazione si può cambiare.

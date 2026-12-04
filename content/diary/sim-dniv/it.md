@@ -1,21 +1,25 @@
 # Il nono piano al buio
 
-^ Bene, il passaporto blu è tornato in Italia.
+^ Ebbene, il passaporto blu è tornato in Italia.
 
-Ho passato sette giorni in Ucraina. È stato un viaggio duro. Un giorno sono salita al nono piano al buio completo. Prima di arrivare in cima mi sono ricordata tutte le preghiere che conoscevo.
+Ho passato sette giorni in Ucraina. È stato un viaggio pesante. Un giorno sono salita al nono piano nel buio più completo. Ho ripassato tutte le preghiere che conoscevo e qualcuna, credo, l’ho inventata strada facendo.
 
-A Kyiv cercavo un modo per avere internet durante i blackout, compravo lampade per poter lavorare e studiare e cercavo di capire come scaldare la stanza. Ogni giorno spendevo già una parte delle mie energie solo per riuscire a sedermi al computer.
+A Kyiv cercavo modi per avere internet durante i blackout, compravo lampade per poter lavorare e studiare e pensavo a come riscaldare gli ambienti. Ogni giorno, prima ancora di cominciare a lavorare, una parte delle mie forze se ne andava solo per riuscire a sedermi al portatile. Maslow ha disegnato la sua piramide dei bisogni, ma secondo me le manca un piano: «c’è la luce».
 
-In due anni in Italia mi ero abituata a mettermi a lavorare al caldo, con una connessione veloce.
+In due anni in Italia mi ero abituata a lavorare al caldo e con internet veloce. Abituata al punto da non accorgermene più. Funziona così l’adattamento: le cose più preziose diventano in fretta sfondo, ed è forse per questo che a volte servono viaggi così, per tornare a vedere ciò che si dà per scontato da tempo.
 
 ## Viziata o sincera?
 
-! Sono viziata, voglio troppo? Forse sì. Ma per me il comfort sono le condizioni in cui riesco a concentrarmi, imparare e lavorare come si deve.
+! Sono viziata e chiedo troppo? Forse sì. Ma per me il comfort sono le condizioni in cui riesco a concentrarmi, studiare e lavorare come si deve.
 
-Contavo i giorni che mancavano al ritorno in Italia e allo stesso tempo mi pesava partire. Una parte della mia famiglia è ancora in Ucraina e non posso portare con me tutti quelli a cui vorrei dare un po’ di tranquillità. Ero contenta di tornare e mi sentivo in colpa per esserlo.
+Contavo i giorni che mancavano al ritorno in Italia. E allo stesso tempo partire era difficile. Una parte della mia famiglia resta in Ucraina, e non posso portare con me tutti quelli a cui vorrei regalare un po’ più di serenità. Ero felice di tornare e mi sentivo in colpa per esserlo. Il senso di colpa del sopravvissuto non chiede il permesso: arriva e ti si siede accanto, e io a poco a poco imparo a non cacciarlo, ma a parlarci.
 
-Questi sette giorni mi hanno ricordato perché voglio studiare e lavorare di più. Voglio poter scegliere dove vivere, in quali condizioni lavorare e come prendermi cura di me e di mia figlia.
+Questi sette giorni mi hanno ricordato perché voglio studiare e lavorare di più. Voglio poter scegliere dove vivere, in che condizioni lavorare e come prendermi cura di me e di mia figlia, e per me non è più un sogno ma una strategia molto concreta, in cui ogni ora di studio è un investimento nella libertà di scelta.
 
-Dopo quel viaggio ho cominciato a guardare diversamente le cose più normali. La luce accesa in una stanza. Una casa calda. Poter aprire il portatile e lavorare senza chiedermi quanta batteria mi rimane.
+Dopo questo viaggio ho cominciato a guardare in un altro modo le cose più ordinarie. La luce in una stanza. Una casa calda. La possibilità di aprire il portatile e lavorare senza chiedermi se la batteria basterà.
 
-> Per me il denaro è uguale alla libertà di scelta.
+> Per me i soldi sono libertà di scelta.
+
++ Il comfort non è un lusso, se è la condizione per pensare e lavorare.
++ Le cose più preziose diventano in fretta sfondo. A volte bisogna spegnere la luce per vederle.
++ Si può essere felici e sentirsi in colpa nello stesso momento. Entrambi i sentimenti sono sinceri.

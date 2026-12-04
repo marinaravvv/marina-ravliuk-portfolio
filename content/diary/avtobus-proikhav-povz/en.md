@@ -1,19 +1,25 @@
-# Italy, out of frame
+# Italy outside the frame
 
 ^ In photos, Italy always makes it in time for the sunset. In real life I wait forty minutes for a bus, and it drives right past me.
 
-August is hot, and all anyone says is “Eh, fa caldo.” The little street that looks empty in the photo is full of people. Everyone wants the same shot. I used to look for it too. Then I see those photos and think everyone else lives inside a postcard.
+In August I’m hot, and all I hear in reply is “Eh, fa caldo”. It isn’t a complaint or sympathy. It’s Italian philosophy in three words: yes, it’s hot, and what are you going to do about it? And the little street that looks empty in photos is full of dozens of people. Everyone wants the same shot. I used to chase it too. And then I’d look at other people’s photos and think everyone around me lived a picture-perfect life.
 
 ## What doesn’t fit in the frame
 
-Over time I started noticing things that are hard to fit into a photo. How a small bar smells in the morning. How someone stops on the street for a chat, and the conversation lasts twenty minutes, even though everyone seems to have needed to leave long ago. How I stand with my coffee, looking at the building across the street, and suddenly think: “God, I’m here.”
+Over time I began to notice things that are hard to fit into a photo. The smell of a small bar in the morning. Someone stopping in the street to chat, and the conversation lasting twenty minutes, though it seems everyone should have left long ago. Me standing with a coffee, looking at the building opposite and suddenly thinking: “God, I’m here.”
 
-Nothing much happens. I’m just here. For years I was in survival mode, running from one payment, one move, one plan to the next. And here I felt calm. Just calm. I still worry about everything, of course. But it’s a different pace now. It took me years and a move abroad to stand on a street with a coffee and feel at ease.
+Nothing special happens. I’m just here. For years I lived in survival mode and ran like a hamster on a wheel: the next payment, the next move, the next plan. Here I felt calm. Just calm. Of course I still worry about everything in the world; that’s my default setting. But it’s no longer the same race. It took me years and a move to learn how to stand calmly in the street with a coffee. An expensive course, but it seems to have paid off.
 
-! I still like beautiful pictures.
+Psychologists say that a brain in constant anxiety simply doesn’t notice the good, because it is busy scanning for threats. I think my growth over these years shows best right here: not in numbers or projects, but in the fact that I can finally notice the smell of coffee.
 
-When I think about feeling at home in Italy, I picture a day when nothing much happens. I go out for coffee, recognise the street and already know where to duck in if it starts raining. Those are the days I feel at home.
+! I still like beautiful shots.
 
-I can have the perfect timetable on my phone. Apparently nobody told the bus.
+But when I think about the feeling of home in Italy, I remember a day when nothing special happens. I go out for coffee, recognise the street and already know where to duck in if it starts to rain. On days like that I feel at home.
 
-> And if the bus drives past me again, I can still be annoyed and glad that this is exactly where I live.
+My phone can have a perfect timetable. The bus, it seems, hasn’t heard about it. Italian public transport is the best teacher of Stoicism: Epictetus advised not to worry about what isn’t up to you. He probably waited for a bus in Milan too.
+
+> And if the bus drives past me again, I can still be angry and glad that this is where I live.
+
++ Life in photos and life on the street are two different versions. Both are real, but you have to live in the second one.
++ You feel home on an ordinary day, not a festive one.
++ What isn’t up to you is best endured with a coffee.
