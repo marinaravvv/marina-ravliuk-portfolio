@@ -240,6 +240,8 @@ h1 em,h2 em{color:var(--brown);font:400 .88em/1.05 var(--serif);letter-spacing:-
 .rav-cover-links a { color: inherit; font-weight: bold; text-underline-offset: 4px; }
 .rav-cover-links .rav-cover-primary { padding: 14px 20px; background: #302219; color: #f6f2ea; text-decoration: none; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 .rav-cover-links .rav-cover-primary:hover { background: #4a3428; }
+.rav-cover-copy .rav-cover-now { margin: 22px 0 0; font-size: 13px; letter-spacing: .04em; }
+.rav-cover-now a { color: inherit; text-underline-offset: 4px; }
 .rav-about {display:grid;grid-template-columns: minmax(0,.75fr) minmax(0,1fr);gap:clamp(22px,5vw,84px);align-items:center;margin:32px 0;}
 .rav-about img {display:block;width:100%;max-height:650px;object-fit:cover;object-position:center 28%;}
 .rav-about .intro-grid {display:block;margin:0;}

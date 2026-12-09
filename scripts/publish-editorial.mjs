@@ -53,3 +53,4 @@ for (const route of ['', ...Object.keys(pages)]) {
 }
 
 await import('./build-cases-preview.mjs');
+await import('./build-now.mjs');
