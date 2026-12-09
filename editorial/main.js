@@ -3,10 +3,10 @@ const translations = {
     navServices: "Services", navApproach: "Approach", navJournal: "Diary", navCta: "Start a conversation",
     menuLabel: "Open menu", eyebrow: "Independent AI Agents & Automation Developer · Milan, Italy",
     heroLine1: "Make room for", heroLine2: "better work.",
-    heroLede: "I design and build AI agents and automations that take manual work off your team — and keep them running after launch.",
+    heroLede: "I design and build AI agents and automations that take manual work off your team, and keep them running after launch.",
     heroCta: "Talk about your process", heroSecondary: "Get to know me", heroMeta: "Working with teams across Italy and Europe", heroFoot: "Real work. Thoughtful systems. Care after launch.",
     aboutKicker: "A BUSINESS-MINDED BUILDER", aboutTitle: "Technology should make the work <em>feel clearer.</em>",
-    aboutText: "I know what it takes to run a business from the inside. Today, I bring that perspective to AI agents, automation and digital systems — starting with the real process, then choosing the technology that fits.",
+    aboutText: "I know what it takes to run a business from the inside. Today, I bring that perspective to AI agents, automation and digital systems: starting with the real process, then choosing the technology that fits.",
     aboutNote: "Independent by design. Close to the people who use what I build.", principle1: "REAL PROCESS FIRST", principle2: "HUMAN OVERSIGHT", principle3: "CARE AFTER LAUNCH",
     servicesKicker: "HOW I CAN HELP", servicesTitle: "Three ways to make<br />work flow better.", servicesIntro: "I work with each client personally, one to one: from mapping the process to launch and support afterwards.",
     serviceOne: "Purpose-built agents connected to relevant tools and data, with clear boundaries and human oversight.", serviceTwoTitle: "Business Automation<br />& API Integrations", serviceTwo: "Connect tools, reduce repetitive handoffs and make business processes easier to follow.",
@@ -17,8 +17,8 @@ const translations = {
     stepThreeTitle: "Build", stepThree: "I develop and test the agreed system, then prepare it for a considered handover or launch.",
     stepFourTitle: "Care", stepFour: "After launch, support and improvements can continue under a clear agreement.",
     quote: "The interesting part of my work is not how quickly I can generate code. It is understanding whether the product really works for the person using it.",
-    journalKicker: "THE JOURNAL", journalTitle: "Notes on the systems<br />we make <em>and live in.</em>", journalIntro: "A personal blog about technology, people and change — written from the middle of building, learning and figuring things out.",
-    journalTopicOneLabel: "AI · IN PRACTICE", journalTopicOneTitle: "Useful AI starts with the work itself.", journalTopicOneText: "Agents, automation and digital systems — what they can do, where they need boundaries, and how to make them fit a real process.",
+    journalKicker: "THE JOURNAL", journalTitle: "Notes on the systems<br />we make <em>and live in.</em>", journalIntro: "A personal blog about technology, people and change: written from the middle of building, learning and figuring things out.",
+    journalTopicOneLabel: "AI · IN PRACTICE", journalTopicOneTitle: "Useful AI starts with the work itself.", journalTopicOneText: "Agents, automation and digital systems: what they can do, where they need boundaries, and how to make them fit a real process.",
     journalTopicTwoLabel: "PEOPLE · SYSTEMS", journalTopicTwoTitle: "The human side of changing how we work.", journalTopicTwoText: "Observations on attention, psychology and the everyday choices that shape the way new technology enters our lives.",
     journalTopicThreeLabel: "LEARNING · BECOMING", journalTopicThreeTitle: "A field notebook for unfinished ideas.", journalTopicThreeText: "Personal notes on learning, strategy, reinvention and understanding the world we are building.",
     journalSupportText: "If my writing or independent work is useful to you, you can support it with a voluntary tip.", journalSupportCta: "Support my work",
@@ -30,7 +30,7 @@ const translations = {
     navServices: "Servizi", navApproach: "Metodo", navJournal: "Diario", navCta: "Parliamo del progetto",
     menuLabel: "Apri il menu", eyebrow: "Sviluppatrice indipendente di agenti AI e automazioni · Milano, Italia",
     heroLine1: "Più spazio al", heroLine2: "lavoro che conta.",
-    heroLede: "Progetto e sviluppo agenti AI e automazioni che riducono il lavoro manuale del team — e continuo a seguirli anche dopo il lancio.",
+    heroLede: "Progetto e sviluppo agenti AI e automazioni che riducono il lavoro manuale del team, e continuo a seguirli anche dopo il lancio.",
     heroCta: "Parliamo dei tuoi processi", heroSecondary: "Conosciamoci", heroMeta: "Collaboro con team in Italia e in Europa", heroFoot: "Lavoro reale. Sistemi pensati con cura. Supporto dopo il lancio.",
     aboutKicker: "UNA SVILUPPATRICE CON MENTALITÀ IMPRENDITORIALE", aboutTitle: "La tecnologia dovrebbe rendere il lavoro <em>più chiaro.</em>",
     aboutText: "So cosa significa gestire un’attività dall’interno. Oggi porto questa prospettiva in agenti AI, automazioni e sistemi digitali: parto dai processi reali e scelgo la tecnologia più adatta.",
@@ -58,12 +58,12 @@ const translations = {
 translations.uk = {
   navServices: "Послуги", navApproach: "Підхід", navJournal: "Щоденник", navCta: "Обговорити проєкт", menuLabel: "Відкрити меню", languageLabel: "Мова",
   eyebrow: "Independent AI Agents & Automation Developer · Мілан, Італія", heroLine1: "Звільняю простір для", heroLine2: "важливої роботи.",
-  heroLede: "Проєктую та створюю AI-агентів і автоматизації, що зменшують ручну роботу команди — і супроводжую їх після запуску.", heroCta: "Обговорити ваш процес", heroSecondary: "Дізнатися про мене", heroMeta: "Працюю з командами в Італії та Європі", heroFoot: "Реальна робота. Продумані системи. Підтримка після запуску.",
+  heroLede: "Проєктую та створюю AI-агентів і автоматизації, що зменшують ручну роботу команди, і супроводжую їх після запуску.", heroCta: "Обговорити ваш процес", heroSecondary: "Дізнатися про мене", heroMeta: "Працюю з командами в Італії та Європі", heroFoot: "Реальна робота. Продумані системи. Підтримка після запуску.",
   aboutKicker: "РОЗРОБНИЦЯ З БІЗНЕС-МЕНТАЛІТЕТОМ", aboutTitle: "Технології мають робити роботу <em>зрозумілішою.</em>", aboutText: "Я знаю, як працює бізнес зсередини. Тепер застосовую цей досвід у AI-агентах, автоматизаціях і цифрових системах: починаю з реального процесу й добираю технологію під нього.", aboutNote: "Працюю незалежно й поруч із людьми, які користуються створеним.", principle1: "СПОЧАТКУ РЕАЛЬНИЙ ПРОЦЕС", principle2: "ЛЮДИНА КЕРУЄ", principle3: "ПІДТРИМКА ПІСЛЯ ЗАПУСКУ",
   servicesKicker: "ЧИМ МОЖУ ДОПОМОГТИ", servicesTitle: "Три способи зробити<br /><em>роботу злагодженішою.</em>", servicesIntro: "Працюю з кожним клієнтом особисто й індивідуально: від розбору процесу до запуску й подальшого супроводу системи.", serviceOne: "AI-агенти для конкретних задач, під’єднані до потрібних інструментів і даних, із чіткими межами та контролем людини.", serviceTwoTitle: "Автоматизація бізнесу<br />та API-інтеграції", serviceTwo: "Поєдную інструменти, прибираю повторювані передачі задач і роблю процеси зрозумілішими.", serviceThreeTitle: "Розробка й підтримка<br />AI-систем", serviceThree: "Від проєктування та розробки до тестування, запуску й подальшої підтримки за домовленістю.", servicesFootnote: "Кожна співпраця починається з проблеми, людей і даних, які вже є.",
   approachKicker: "ЯК Я ПРАЦЮЮ", approachTitle: "Від першого запитання<br />до <em>дня після запуску.</em>", stepOneTitle: "Зрозуміти", stepOne: "Починаємо з того, як робота відбувається зараз: люди, кроки, інструменти й труднощі.", stepTwoTitle: "Спроєктувати", stepTwo: "Разом визначаємо роль AI, доступні дані та точки, де контроль залишається за людиною.", stepThreeTitle: "Створити", stepThree: "Розробляю й тестую узгоджену систему, готую її до передачі команді або запуску.", stepFourTitle: "Підтримувати", stepFour: "Після запуску підтримка й покращення можуть тривати за чіткою домовленістю.",
-  quote: "Цікава частина моєї роботи — не те, як швидко я можу згенерувати код. А те, чи справді продукт працює для людини, яка ним користується.",
-  journalKicker: "БЛОГ", journalTitle: "Нотатки про системи,<br />які ми створюємо <em>і в яких живемо.</em>", journalIntro: "Особистий блог про технології, людей і зміни — зсередини роботи, навчання та пошуку відповідей.",
+  quote: "Цікава частина моєї роботи: не те, як швидко я можу згенерувати код. А те, чи справді продукт працює для людини, яка ним користується.",
+  journalKicker: "БЛОГ", journalTitle: "Нотатки про системи,<br />які ми створюємо <em>і в яких живемо.</em>", journalIntro: "Особистий блог про технології, людей і зміни: зсередини роботи, навчання та пошуку відповідей.",
   journalTopicOneLabel: "AI · У РОБОТІ", journalTopicOneTitle: "Корисний AI починається з конкретної роботи.", journalTopicOneText: "AI-агенти, автоматизації й цифрові системи: що вони вміють, де їм потрібні межі та як вписати їх у реальний процес.",
   journalTopicTwoLabel: "ЛЮДИ · СИСТЕМИ", journalTopicTwoTitle: "Людський бік змін у роботі.", journalTopicTwoText: "Спостереження про увагу, психологію та щоденні рішення, які визначають, як нові технології входять у наше життя.",
   journalTopicThreeLabel: "НАВЧАННЯ · ЗМІНИ", journalTopicThreeTitle: "Робочий зошит для ідей у процесі.", journalTopicThreeText: "Особисті нотатки про навчання, стратегію, переосмислення себе й розуміння світу, який ми створюємо.",
@@ -78,8 +78,8 @@ translations.ru = {
   aboutKicker: "РАЗРАБОТЧИК С БИЗНЕС-МЫШЛЕНИЕМ", aboutTitle: "Технологии должны делать работу <em>понятнее.</em>", aboutText: "Я знаю, как устроен бизнес изнутри. Сейчас применяю этот опыт в AI-агентах, автоматизациях и цифровых системах: начинаю с реального процесса и подбираю подходящую технологию.", aboutNote: "Работаю независимо и рядом с людьми, которые пользуются созданным.", principle1: "СНАЧАЛА РЕАЛЬНЫЙ ПРОЦЕСС", principle2: "ЧЕЛОВЕК КОНТРОЛИРУЕТ", principle3: "ПОДДЕРЖКА ПОСЛЕ ЗАПУСКА",
   servicesKicker: "ЧЕМ МОГУ ПОМОЧЬ", servicesTitle: "Три способа сделать<br /><em>работу слаженнее.</em>", servicesIntro: "Работаю с каждым клиентом лично и индивидуально: от разбора процесса до запуска и дальнейшего сопровождения системы.", serviceOne: "AI-агенты для конкретных задач, подключённые к нужным инструментам и данным, с чёткими границами и контролем человека.", serviceTwoTitle: "Автоматизация бизнеса<br />и API-интеграции", serviceTwo: "Связываю инструменты, убираю повторяющиеся передачи задач и упрощаю бизнес-процессы.", serviceThreeTitle: "Разработка и поддержка<br />AI-систем", serviceThree: "От проектирования и разработки до тестирования, запуска и дальнейшей поддержки по договорённости.", servicesFootnote: "Каждое сотрудничество начинается с задачи, людей и уже доступных данных.",
   approachKicker: "КАК Я РАБОТАЮ", approachTitle: "От первого вопроса<br />до <em>дня после запуска.</em>", stepOneTitle: "Понять", stepOne: "Начинаем с того, как работа устроена сейчас: люди, этапы, инструменты и сложности.", stepTwoTitle: "Спроектировать", stepTwo: "Вместе определяем роль AI, доступные данные и точки, где контроль остаётся у человека.", stepThreeTitle: "Создать", stepThree: "Разрабатываю и тестирую согласованную систему, готовлю её к передаче команде или запуску.", stepFourTitle: "Поддерживать", stepFour: "После запуска поддержка и улучшения могут продолжаться по чёткой договорённости.",
-  quote: "Интересная часть моей работы — не то, как быстро я могу сгенерировать код. А то, работает ли продукт для человека, который им пользуется.",
-  journalKicker: "БЛОГ", journalTitle: "Заметки о системах,<br />которые мы создаём <em>и в которых живём.</em>", journalIntro: "Личный блог о технологиях, людях и переменах — изнутри работы, обучения и поиска ответов.",
+  quote: "Интересная часть моей работы: не то, как быстро я могу сгенерировать код. А то, работает ли продукт для человека, который им пользуется.",
+  journalKicker: "БЛОГ", journalTitle: "Заметки о системах,<br />которые мы создаём <em>и в которых живём.</em>", journalIntro: "Личный блог о технологиях, людях и переменах: изнутри работы, обучения и поиска ответов.",
   journalTopicOneLabel: "AI · В РАБОТЕ", journalTopicOneTitle: "Полезный AI начинается с конкретной задачи.", journalTopicOneText: "AI-агенты, автоматизация и цифровые системы: что они могут, где им нужны границы и как встроить их в реальный процесс.",
   journalTopicTwoLabel: "ЛЮДИ · СИСТЕМЫ", journalTopicTwoTitle: "Человеческая сторона перемен в работе.", journalTopicTwoText: "Наблюдения о внимании, психологии и повседневных решениях, которые определяют, как новые технологии входят в нашу жизнь.",
   journalTopicThreeLabel: "ОБУЧЕНИЕ · ИЗМЕНЕНИЯ", journalTopicThreeTitle: "Рабочая тетрадь для идей в процессе.", journalTopicThreeText: "Личные заметки об обучении, стратегии, переосмыслении себя и понимании мира, который мы создаём.",
@@ -88,14 +88,14 @@ translations.ru = {
 };
 
 translations.en.languageLabel = "Language";
-translations.en.pageTitle = "Marina Ravliuk — AI Agents & Automation Developer";
+translations.en.pageTitle = "Marina Ravliuk: AI Agents & Automation Developer";
 translations.en.metaDescription = "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer based in Milan, Italy.";
 translations.it.languageLabel = "Lingua";
-translations.it.pageTitle = "Marina Ravliuk — Agenti AI e automazioni";
+translations.it.pageTitle = "Marina Ravliuk: Agenti AI e automazioni";
 translations.it.metaDescription = "Marina Ravliuk, sviluppatrice indipendente a Milano. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali.";
-translations.uk.pageTitle = "Marina Ravliuk — AI Agents та автоматизація";
+translations.uk.pageTitle = "Marina Ravliuk: AI Agents та автоматизація";
 translations.uk.metaDescription = "Марина Равлюк, незалежна розробниця з Мілана. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи.";
-translations.ru.pageTitle = "Marina Ravliuk — AI Agents и автоматизация";
+translations.ru.pageTitle = "Marina Ravliuk: AI Agents и автоматизация";
 translations.ru.metaDescription = "Марина Равлюк, независимая разработчица из Милана. Создаю ИИ-агентов и цифровые системы, автоматизирую бизнес-процессы.";
 
 Object.assign(translations.en, {
@@ -115,15 +115,15 @@ Object.assign(translations.it, {
 Object.assign(translations.uk, {
   navAbout: "Про мене", heroSecondary: "Дізнатися про мене", scrollCue: "ПРОКРУТІТЬ, ЩОБ ДІЗНАТИСЯ БІЛЬШЕ ↓", roleShort: "AI-АГЕНТИ · АВТОМАТИЗАЦІЯ",
   serviceOneTitle: "AI-агенти", serviceOneTags: "АГЕНТИ · АСИСТЕНТИ · СЦЕНАРІЇ", serviceTwoTags: "АВТОМАТИЗАЦІЯ · API · ІНТЕГРАЦІЇ", serviceThreeTags: "ПРОЄКТУВАННЯ · РОЗРОБКА · ПІДТРИМКА",
-  aboutKicker: "ХТО Я", aboutTitle: "Я — Марина Равлюк.<br />Створюю <em>AI для реальної роботи.</em>",
-  aboutText: "Я незалежна розробниця AI Agents та автоматизацій, працюю в Мілані. Створюю AI-агентів, автоматизую бізнес-процеси й поєдную інструменти через API. Спершу розбираюся в задачі та людях, які виконують цю роботу, — і вже тоді проєктую систему.",
+  aboutKicker: "ХТО Я", aboutTitle: "Я: Марина Равлюк.<br />Створюю <em>AI для реальної роботи.</em>",
+  aboutText: "Я незалежна розробниця AI Agents та автоматизацій, працюю в Мілані. Створюю AI-агентів, автоматизую бізнес-процеси й поєдную інструменти через API. Спершу розбираюся в задачі та людях, які виконують цю роботу,, і вже тоді проєктую систему.",
   aboutNote: "Незалежна розробниця AI Agents та автоматизацій · Мілан"
 });
 Object.assign(translations.ru, {
   navAbout: "Обо мне", heroSecondary: "Обо мне", scrollCue: "ПРОКРУТИТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ ↓", roleShort: "AI-АГЕНТЫ · АВТОМАТИЗАЦИЯ",
   serviceOneTitle: "AI-агенты", serviceOneTags: "АГЕНТЫ · АССИСТЕНТЫ · СЦЕНАРИИ", serviceTwoTags: "АВТОМАТИЗАЦИЯ · API · ИНТЕГРАЦИИ", serviceThreeTags: "ПРОЕКТИРОВАНИЕ · РАЗРАБОТКА · ПОДДЕРЖКА",
-  aboutKicker: "КТО Я", aboutTitle: "Я — Марина Равлюк.<br />Создаю <em>AI для реальной работы.</em>",
-  aboutText: "Я независимый разработчик AI Agents и автоматизаций, работаю в Милане. Создаю AI-агентов, автоматизирую бизнес-процессы и связываю инструменты через API. Сначала разбираюсь в задаче и людях, которые выполняют эту работу, — затем проектирую систему.",
+  aboutKicker: "КТО Я", aboutTitle: "Я: Марина Равлюк.<br />Создаю <em>AI для реальной работы.</em>",
+  aboutText: "Я независимый разработчик AI Agents и автоматизаций, работаю в Милане. Создаю AI-агентов, автоматизирую бизнес-процессы и связываю инструменты через API. Сначала разбираюсь в задаче и людях, которые выполняют эту работу,: затем проектирую систему.",
   aboutNote: "Независимый разработчик AI Agents и автоматизаций · Милан"
 });
 
@@ -132,7 +132,7 @@ Object.assign(translations.uk, {
   heroLine1: "Менше рутини.", heroLine2: "Більше часу на важливе.",
   heroLede: "Створюю AI-агентів і автоматизації, які допомагають командам скоротити повторювану роботу. Після запуску супроводжую системи й допомагаю їх розвивати.",
   heroCta: "Обговорити вашу задачу", heroSecondary: "Дізнатися про мене", scrollCue: "ПРОКРУТІТЬ, ЩОБ ДІЗНАТИСЯ БІЛЬШЕ ↓", heroMeta: "Працюю з командами в Італії та Європі", heroFoot: "Практичні AI-системи. Зрозумілі процеси. Підтримка після запуску.",
-  aboutKicker: "ХТО Я", aboutTitle: "Я — Марина Равлюк.<br />Допомагаю бізнесу <em>працювати простіше.</em>",
+  aboutKicker: "ХТО Я", aboutTitle: "Я: Марина Равлюк.<br />Допомагаю бізнесу <em>працювати простіше.</em>",
   aboutText: "Я незалежна розробниця AI-агентів та автоматизацій у Мілані. Допомагаю бізнесам впроваджувати AI там, де він справді корисний: створюю агентів, автоматизую повторювані процеси й інтегрую сервіси через API. Починаю з потреб команди, а не з технології.",
   aboutNote: "Незалежна розробниця AI-агентів та автоматизацій · Мілан",
   principle1: "СПОЧАТКУ ПРОЦЕС", principle2: "КОНТРОЛЬ ЗАЛИШАЄТЬСЯ ЛЮДИНІ", principle3: "ПІДТРИМКА ПІСЛЯ ЗАПУСКУ",
@@ -158,7 +158,7 @@ Object.assign(translations.ru, {
   heroLine1: "Меньше рутины.", heroLine2: "Больше времени на важное.",
   heroLede: "Создаю AI-агентов и автоматизации, которые сокращают повторяющуюся работу команды. После запуска сопровождаю системы и помогаю их развивать.",
   heroCta: "Обсудить вашу задачу", heroSecondary: "Обо мне", scrollCue: "ПРОКРУТИТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ ↓", heroMeta: "Работаю с командами в Италии и Европе", heroFoot: "Практичные AI-системы. Понятные процессы. Поддержка после запуска.",
-  aboutKicker: "КТО Я", aboutTitle: "Я — Марина Равлюк.<br />Помогаю бизнесу <em>работать проще.</em>",
+  aboutKicker: "КТО Я", aboutTitle: "Я: Марина Равлюк.<br />Помогаю бизнесу <em>работать проще.</em>",
   aboutText: "Я независимая разработчица AI-агентов и автоматизаций, живу и работаю в Милане. Помогаю внедрять AI там, где он действительно полезен: создаю агентов, автоматизирую повторяющиеся процессы и связываю сервисы через API. Начинаю с потребностей команды, а не с технологии.",
   aboutNote: "Независимая разработчица AI-агентов и автоматизаций · Милан",
   principle1: "СНАЧАЛА ПРОЦЕСС", principle2: "КОНТРОЛЬ ОСТАЁТСЯ У ЧЕЛОВЕКА", principle3: "ПОДДЕРЖКА ПОСЛЕ ЗАПУСКА",
@@ -208,11 +208,11 @@ Object.assign(translations.en, {
   aboutText: "I’m Marina Ravliuk, an independent AI Agents & Automation Developer. I build practical systems for teams, and I keep asking what sits behind them: how intelligence works, how people change, and how a clever idea becomes a thoughtful plan.",
   journalPurpose: "AI ENGINEERING × HUMAN CURIOSITY",
   journalTitle: "How things work.<br />And what they make <em>possible.</em>",
-  journalIntro: "A field notebook for the systems beneath everyday life: hardware, learning machines, agents, security—and the people who build and live with them.",
+  journalIntro: "A field notebook for the systems beneath everyday life: hardware, learning machines, agents, security, and the people who build and live with them.",
   journalProcess: "A research diary: explore → understand → verify → explain.",
   journalTopicOneLabel: "01 · THE DIGITAL WORLD", journalTopicOneTitle: "What happens before a screen lights up?", journalTopicOneText: "Transistors, chips, processors, memory, servers and networks: the physical layers behind the digital world.",
-  journalTopicTwoLabel: "02 · HOW MACHINES LEARN", journalTopicTwoTitle: "What is a language model actually doing?", journalTopicTwoText: "Neural networks, transformers, attention, embeddings and context—explored step by step, with sources and checks.",
-  journalTopicThreeLabel: "03 · AGENTS & ENGINEERING", journalTopicThreeTitle: "When does a model become a system?", journalTopicThreeText: "Tool calling, MCP, memory, RAG, n8n and APIs—and the design decisions that help agents work reliably.",
+  journalTopicTwoLabel: "02 · HOW MACHINES LEARN", journalTopicTwoTitle: "What is a language model actually doing?", journalTopicTwoText: "Neural networks, transformers, attention, embeddings and context: explored step by step, with sources and checks.",
+  journalTopicThreeLabel: "03 · AGENTS & ENGINEERING", journalTopicThreeTitle: "When does a model become a system?", journalTopicThreeText: "Tool calling, MCP, memory, RAG, n8n and APIs, and the design decisions that help agents work reliably.",
   journalTopicFourLabel: "04 · THE INVISIBLE LAYER", journalTopicFourTitle: "What can go wrong behind the interface?", journalTopicFourText: "Privacy, security, infrastructure, costs, access and failure: the details that decide who benefits and who stays in control.",
   journalBeyondLabel: "AND THE HUMAN STORY AROUND IT", journalBeyondText: "Psychology, reinvention, travel and clever plans for the next chapter. Notes from a person of the world, still becoming.",
   journalSupportText: "Enjoying the notes? A small, optional tip helps me keep this independent work going.", journalSupportCta: "Leave a tip",
@@ -242,18 +242,18 @@ Object.assign(translations.uk, {
   pageTitle: "Марина Равлюк | AI-агенти, автоматизація та цифрові системи",
   navAbout: "Про мене", eyebrow: "Незалежна розробниця AI-агентів та автоматизацій · Мілан, Італія",
   heroLine1: "Створюю AI-системи", heroLine2: "і веду щоденник",
-  heroLede: "AI-агенти, автоматизація бізнесу й системи, спроєктовані для реальної роботи. А поза розробкою — постійна цікавість до того, як технології, люди й зміни формують одне одного.",
+  heroLede: "AI-агенти, автоматизація бізнесу й системи, спроєктовані для реальної роботи. А поза розробкою: постійна цікавість до того, як технології, люди й зміни формують одне одного.",
   heroCta: "Обговорити проєкт", heroSecondary: "Читати щоденник", heroFoot: "AI-системи · Людська цікавість · Мілан",
   aboutKicker: "ЗНАЙОМСТВО З МАРИНОЮ", aboutTitle: "Створюю системи за фахом.<br /><em>Цікавлюся світом за природою.</em>", aboutNote: "Практичні системи, створені навколо людей.",
-  aboutText: "Я — Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
+  aboutText: "Я: Марина Равлюк, незалежна розробниця AI-агентів та автоматизацій. Створюю практичні системи для команд і водночас досліджую те, що за ними стоїть: як працює інтелект, як змінюються люди й як задум перетворюється на продуманий план.",
   journalPurpose: "AI ENGINEERING × ЛЮДСЬКА ЦІКАВІСТЬ",
   journalTitle: "Як усе працює.<br />І що це робить <em>можливим.</em>",
-  journalIntro: "Дослідницький щоденник про системи під поверхнею повсякденного життя: апаратне забезпечення, машинне навчання, агентів, безпеку — і людей, які це створюють та використовують.",
+  journalIntro: "Дослідницький щоденник про системи під поверхнею повсякденного життя: апаратне забезпечення, машинне навчання, агентів, безпеку, і людей, які це створюють та використовують.",
   journalProcess: "Досліджую → розбираюся → перевіряю → пояснюю.",
-  journalTopicOneLabel: "01 · ЦИФРОВИЙ СВІТ", journalTopicOneTitle: "Що відбувається до того, як засвітиться екран?", journalTopicOneText: "Транзистори, чипи, процесори, пам’ять, сервери й мережі — фізичні шари цифрового світу.",
-  journalTopicTwoLabel: "02 · ЯК НАВЧАЮТЬСЯ МАШИНИ", journalTopicTwoTitle: "Що насправді робить мовна модель?", journalTopicTwoText: "Нейронні мережі, трансформери, увага, ембеддинги й контекст — крок за кроком, із джерелами та перевірками.",
-  journalTopicThreeLabel: "03 · АГЕНТИ Й ІНЖЕНЕРІЯ", journalTopicThreeTitle: "Коли модель стає системою?", journalTopicThreeText: "Виклик інструментів, MCP, пам’ять, RAG, n8n та API — і рішення, що допомагають агентам працювати надійно.",
-  journalTopicFourLabel: "04 · НЕВИДИМИЙ РІВЕНЬ", journalTopicFourTitle: "Що може піти не так за інтерфейсом?", journalTopicFourText: "Приватність, безпека, інфраструктура, витрати, доступ і збої — деталі, від яких залежить, хто отримує користь і хто зберігає контроль.",
+  journalTopicOneLabel: "01 · ЦИФРОВИЙ СВІТ", journalTopicOneTitle: "Що відбувається до того, як засвітиться екран?", journalTopicOneText: "Транзистори, чипи, процесори, пам’ять, сервери й мережі: фізичні шари цифрового світу.",
+  journalTopicTwoLabel: "02 · ЯК НАВЧАЮТЬСЯ МАШИНИ", journalTopicTwoTitle: "Що насправді робить мовна модель?", journalTopicTwoText: "Нейронні мережі, трансформери, увага, ембеддинги й контекст: крок за кроком, із джерелами та перевірками.",
+  journalTopicThreeLabel: "03 · АГЕНТИ Й ІНЖЕНЕРІЯ", journalTopicThreeTitle: "Коли модель стає системою?", journalTopicThreeText: "Виклик інструментів, MCP, пам’ять, RAG, n8n та API, і рішення, що допомагають агентам працювати надійно.",
+  journalTopicFourLabel: "04 · НЕВИДИМИЙ РІВЕНЬ", journalTopicFourTitle: "Що може піти не так за інтерфейсом?", journalTopicFourText: "Приватність, безпека, інфраструктура, витрати, доступ і збої: деталі, від яких залежить, хто отримує користь і хто зберігає контроль.",
   journalBeyondLabel: "І ЛЮДСЬКА ІСТОРІЯ НАВКОЛО", journalBeyondText: "Психологія, перевтілення, подорожі й хитромудрі плани на наступний розділ. Нотатки людини світу, яка й далі змінюється.",
   journalSupportText: "Подобаються мої нотатки? Добровільні чайові допомагають мені продовжувати незалежну роботу.", journalSupportCta: "Залишити чайові",
   footerCredit: "Створено в Мілані з цікавістю."
@@ -262,18 +262,18 @@ Object.assign(translations.ru, {
   pageTitle: "Марина Равлюк | ИИ-агенты, автоматизация и цифровые системы",
   navAbout: "Обо мне", eyebrow: "Независимый разработчик AI-агентов и автоматизации · Милан, Италия",
   heroLine1: "Создаю AI-системы.", heroLine2: "И иду за вопросами дальше.",
-  heroLede: "AI-агенты, автоматизация бизнеса и системы для реальной работы. А за пределами разработки — постоянный интерес к тому, как технологии, люди и перемены влияют друг на друга.",
+  heroLede: "AI-агенты, автоматизация бизнеса и системы для реальной работы. А за пределами разработки: постоянный интерес к тому, как технологии, люди и перемены влияют друг на друга.",
   heroCta: "Обсудить проект", heroSecondary: "Читать дневник", heroFoot: "AI-системы · Человеческое любопытство · Милан",
   aboutKicker: "ЗНАКОМСТВО С МАРИНОЙ", aboutTitle: "Создаю системы по профессии.<br /><em>Интересуюсь миром по натуре.</em>", aboutNote: "Практичные системы, созданные вокруг людей.",
-  aboutText: "Я — Марина Равлюк, независимый разработчик AI-агентов и автоматизации. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
+  aboutText: "Я: Марина Равлюк, независимый разработчик AI-агентов и автоматизации. Создаю практичные системы для команд и продолжаю изучать то, что за ними стоит: как работает интеллект, как меняются люди и как идея превращается в продуманный план.",
   journalPurpose: "AI ENGINEERING × ЧЕЛОВЕЧЕСКОЕ ЛЮБОПЫТСТВО",
   journalTitle: "Как всё устроено.<br />И что это делает <em>возможным.</em>",
-  journalIntro: "Исследовательский дневник о системах под поверхностью повседневной жизни: оборудовании, машинном обучении, агентах, безопасности — и людях, которые всё это создают и используют.",
+  journalIntro: "Исследовательский дневник о системах под поверхностью повседневной жизни: оборудовании, машинном обучении, агентах, безопасности, и людях, которые всё это создают и используют.",
   journalProcess: "Исследую → разбираюсь → проверяю → объясняю.",
-  journalTopicOneLabel: "01 · ЦИФРОВОЙ МИР", journalTopicOneTitle: "Что происходит до того, как загорится экран?", journalTopicOneText: "Транзисторы, чипы, процессоры, память, серверы и сети — физические слои цифрового мира.",
-  journalTopicTwoLabel: "02 · КАК УЧАТСЯ МАШИНЫ", journalTopicTwoTitle: "Что на самом деле делает языковая модель?", journalTopicTwoText: "Нейронные сети, трансформеры, внимание, эмбеддинги и контекст — шаг за шагом, с источниками и проверками.",
-  journalTopicThreeLabel: "03 · АГЕНТЫ И ИНЖЕНЕРИЯ", journalTopicThreeTitle: "Когда модель становится системой?", journalTopicThreeText: "Вызов инструментов, MCP, память, RAG, n8n и API — и решения, которые помогают агентам работать надёжно.",
-  journalTopicFourLabel: "04 · НЕВИДИМЫЙ СЛОЙ", journalTopicFourTitle: "Что может пойти не так за интерфейсом?", journalTopicFourText: "Приватность, безопасность, инфраструктура, расходы, доступ и сбои — детали, от которых зависит, кто получит пользу и кто сохранит контроль.",
+  journalTopicOneLabel: "01 · ЦИФРОВОЙ МИР", journalTopicOneTitle: "Что происходит до того, как загорится экран?", journalTopicOneText: "Транзисторы, чипы, процессоры, память, серверы и сети: физические слои цифрового мира.",
+  journalTopicTwoLabel: "02 · КАК УЧАТСЯ МАШИНЫ", journalTopicTwoTitle: "Что на самом деле делает языковая модель?", journalTopicTwoText: "Нейронные сети, трансформеры, внимание, эмбеддинги и контекст: шаг за шагом, с источниками и проверками.",
+  journalTopicThreeLabel: "03 · АГЕНТЫ И ИНЖЕНЕРИЯ", journalTopicThreeTitle: "Когда модель становится системой?", journalTopicThreeText: "Вызов инструментов, MCP, память, RAG, n8n и API, и решения, которые помогают агентам работать надёжно.",
+  journalTopicFourLabel: "04 · НЕВИДИМЫЙ СЛОЙ", journalTopicFourTitle: "Что может пойти не так за интерфейсом?", journalTopicFourText: "Приватность, безопасность, инфраструктура, расходы, доступ и сбои: детали, от которых зависит, кто получит пользу и кто сохранит контроль.",
   journalBeyondLabel: "И ЧЕЛОВЕЧЕСКАЯ ИСТОРИЯ ВОКРУГ", journalBeyondText: "Психология, перевоплощение, путешествия и хитроумные планы на следующую главу. Заметки человека мира, который всё ещё меняется.",
   journalSupportText: "Нравятся мои заметки? Добровольные чаевые помогают мне продолжать независимую работу.", journalSupportCta: "Оставить чаевые",
   footerCredit: "Создано в Милане с любопытством."
