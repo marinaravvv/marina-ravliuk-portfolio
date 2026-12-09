@@ -19,9 +19,9 @@ export async function onRequestPost({ request, env }) {
   const message = String(data.message || "").trim().slice(0, MAX.message);
   const lang = String(data.lang || "").slice(0, 5);
   const Q = {
-    q_task: ["Що забирає час", { messages: "Листи й повідомлення клієнтам", leads: "Заявки й CRM", docs: "Документи й звіти", data: "Перенесення даних між сервісами", other: "Інше" }],
-    q_people: ["Хто займається", { "1": "тільки сама людина", "2-5": "2–5 людей", "6+": "6+ людей" }],
-    q_freq: ["Як часто", { daily: "Щодня", weekly: "Щотижня", monthly: "Щомісяця" }],
+    q_task: ["Що потрібно", { agent: "AI-агент або асистент", automation: "Автоматизувати процес", platform: "Платформа чи вебзастосунок", strategy: "AI-стратегія чи навчання команди", unsure: "Ще не знає", messages: "Листи й повідомлення клієнтам", leads: "Заявки й CRM", docs: "Документи й звіти", data: "Перенесення даних між сервісами", other: "Інше" }],
+    q_people: ["Розмір команди", { "1": "1 людина", "2-5": "2–5 людей", "6+": "6+ людей" }],
+    q_freq: ["Коли почати", { now: "Зараз", month: "Протягом місяця", exploring: "Поки дивиться", daily: "Щодня", weekly: "Щотижня", monthly: "Щомісяця" }],
   };
   const answers = Object.entries(Q).map(([k, [label, opts]]) => [label, Object.hasOwn(opts, String(data[k] || "")) ? opts[String(data[k])] : ""]).filter(([, v]) => v);
   const quick = answers.map(([l, v]) => `${l}: ${v}`).join("\n");

@@ -69,10 +69,10 @@ const newsletter = {
 };
 
 const themes = {
-  uk: { roots: 'Коріння', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
-  en: { roots: 'Roots', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
-  it: { roots: 'Radici', start: 'Il primo progetto', debt: 'Debiti', choice: 'Scelta', health: 'Corpo', voice: 'Voce', team: 'Team', burnout: 'Stanchezza', move: 'Trasferimento', home: 'Casa', letgo: 'Lasciare andare', next: 'Il nuovo', strategy: 'Strategia', money: 'Denaro', psychology: 'Psicologia', philosophy: 'Filosofia' },
-  ru: { roots: 'Корни', start: 'Первое дело', debt: 'Долги', choice: 'Выбор', health: 'Тело', voice: 'Голос', team: 'Команда', burnout: 'Усталость', move: 'Переезд', home: 'Дом', letgo: 'Отпустить', next: 'Новое', strategy: 'Стратегия', money: 'Деньги', psychology: 'Психология', philosophy: 'Философия' },
+  uk: { roots: 'Коріння', path: 'Шлях', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
+  en: { roots: 'Roots', path: 'The road', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
+  it: { roots: 'Radici', path: 'La strada', start: 'Il primo progetto', debt: 'Debiti', choice: 'Scelta', health: 'Corpo', voice: 'Voce', team: 'Team', burnout: 'Stanchezza', move: 'Trasferimento', home: 'Casa', letgo: 'Lasciare andare', next: 'Il nuovo', strategy: 'Strategia', money: 'Denaro', psychology: 'Psicologia', philosophy: 'Filosofia' },
+  ru: { roots: 'Корни', path: 'Путь', start: 'Первое дело', debt: 'Долги', choice: 'Выбор', health: 'Тело', voice: 'Голос', team: 'Команда', burnout: 'Усталость', move: 'Переезд', home: 'Дом', letgo: 'Отпустить', next: 'Новое', strategy: 'Стратегия', money: 'Деньги', psychology: 'Психология', philosophy: 'Философия' },
 };
 
 const esc = (v) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');

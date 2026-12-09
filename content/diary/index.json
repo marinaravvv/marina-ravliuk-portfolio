@@ -6,6 +6,12 @@
   "image": "perestaty-movchaty"
  },
  {
+  "slug": "doroha-yaku-obraly-za-mene",
+  "section": "story",
+  "theme": "path",
+  "image": "doroha-yaku-obraly-za-mene"
+ },
+ {
   "slug": "moya-istoriia",
   "section": "story",
   "theme": "start",

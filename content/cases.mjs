@@ -1,7 +1,7 @@
 // Case studies. Facts only from client folders and handover documents.
 export const cases = [
   {
-    id: 'aura-arc', link: 'https://aura-arc.com', instagram: 'sochnikova.olena', project: 'AURA ARC', stack: 'Lovable · Supabase · Stripe · Resend',
+    id: 'aura-arc', services: [2, 3], link: 'https://aura-arc.com', instagram: 'sochnikova.olena', project: 'AURA ARC', stack: 'Lovable · Supabase · Stripe · Resend',
     uk: {
       kicker: 'Навчальна платформа · працює, на супроводі', title: 'AURA ARC: навчання, яке відкривається саме',
       client: 'Олена Сочнікова, авторка методології Neuro-Identity',
@@ -32,7 +32,7 @@ export const cases = [
     },
   },
   {
-    id: 'rodosy', link: 'https://rodosy.it', project: 'RòDoSy', stack: 'Web app · Supabase · UA / IT',
+    id: 'rodosy', services: [3], link: 'https://rodosy.it', project: 'RòDoSy', stack: 'Web app · Supabase · UA / IT',
     uk: {
       kicker: 'Платформа для курсів · працює, на супроводі', title: 'RòDoSy: без жодних Google Forms',
       client: 'Культурно-освітній проєкт SupportUAchildren APS при Casa Ucraina di Milano',
@@ -63,38 +63,38 @@ export const cases = [
     },
   },
   {
-    id: 'zefiro', link: 'https://zefiroinfiore.com', instagram: 'zefiro_in_fiore', project: 'Zefiro in fiore', stack: 'Brand · Instagram · Website · Print',
+    id: 'zefiro', services: [3], link: 'https://zefiroinfiore.com', instagram: 'zefiro_in_fiore', project: 'Zefiro in fiore', stack: 'Brand · Instagram · Website · Print',
     uk: {
       kicker: 'Запуск бренду · працює, на супроводі', title: 'Zefiro in fiore: від консультації до першої вітрини',
       client: 'Олена, зефірна флористика в Італії',
       before: 'Олена робила квіти із зефіру, але для цього напряму не було ні профілю, ні сайту, ні впізнаваного стилю, а рекламний кабінет плутав усе ще більше.',
       did: ['Консультацію й поетапний план запуску', 'Бренд-бук: палітру, шрифти, знак квітки, правила для фото й текстів', 'Оформлення Instagram і контент-план на 30 днів із текстами італійською', 'Фото її справжнього зефіру з новими фонами, де продукт лишається її власним', 'Файли для друку: візитку, бирку, наклейки, а ще сайт zefiroinfiore.com і налаштування Meta'],
-      after: 'Бренд запущено в листопаді, а з 1 грудня Олена на супроводі. Результати в цифрах додам сюди, коли вони будуть підтверджені.',
+      after: 'Бренд запущено в листопаді, а з 1 грудня Олена на супроводі.',
     },
     en: {
       kicker: 'Brand launch · live, on Digital Care', title: 'Zefiro in fiore: from a consultation to a first shop window',
       client: 'Olena, marshmallow floristry in Italy',
       before: 'Olena made flowers out of marshmallow, but this new line had no profile, no website and no recognisable style, and the ad account only made things more confusing.',
       did: ['A consultation and a step-by-step launch plan', 'A brand book: palette, type, a flower mark, rules for photos and texts', 'An Instagram look and a 30-day content plan with Italian copy', 'Photos of her real marshmallow with new backgrounds, so the product always stays her own', 'Print files for a business card, tag and stickers, plus the zefiroinfiore.com website and Meta setup'],
-      after: 'The brand launched in November, and since 1 December Olena has been on Digital Care. I’ll add results in numbers here once they are confirmed.',
+      after: 'The brand launched in November, and since 1 December Olena has been on Digital Care.',
     },
     it: {
       kicker: 'Lancio di un brand · attivo, in Digital Care', title: 'Zefiro in fiore: da una consulenza alla prima vetrina',
       client: 'Olena, floristica di marshmallow in Italia',
       before: 'Olena creava fiori di marshmallow, ma questa nuova linea non aveva né un profilo, né un sito, né uno stile riconoscibile, e l’account pubblicitario confondeva ancora di più le cose.',
       did: ['Una consulenza e un piano di lancio per fasi', 'Un brand book: palette, font, un marchio a forma di fiore, regole per foto e testi', 'L’aspetto del profilo Instagram e un piano editoriale di 30 giorni con testi in italiano', 'Foto del suo vero marshmallow con nuovi sfondi, così il prodotto resta sempre il suo', 'File di stampa per biglietto da visita, cartellino e adesivi, più il sito zefiroinfiore.com e la configurazione di Meta'],
-      after: 'Il brand è partito a novembre e dal 1° dicembre Olena è in Digital Care. Aggiungerò qui i risultati in numeri quando saranno confermati.',
+      after: 'Il brand è partito a novembre e dal 1° dicembre Olena è in Digital Care.',
     },
     ru: {
       kicker: 'Запуск бренда · работает, на сопровождении', title: 'Zefiro in fiore: от консультации до первой витрины',
       client: 'Елена, зефирная флористика в Италии',
       before: 'Елена делала цветы из зефира, но у этого направления не было ни профиля, ни сайта, ни узнаваемого стиля, а рекламный кабинет запутывал всё ещё больше.',
       did: ['Консультацию и поэтапный план запуска', 'Бренд-бук: палитру, шрифты, знак цветка, правила для фото и текстов', 'Оформление Instagram и контент-план на 30 дней с текстами на итальянском', 'Фото её настоящего зефира с новыми фонами, где продукт остаётся её собственным', 'Файлы для печати: визитку, бирку, наклейки, а ещё сайт zefiroinfiore.com и настройку Meta'],
-      after: 'Бренд запущен в ноябре, а с 1 декабря Елена на сопровождении. Результаты в цифрах добавлю сюда, когда они будут подтверждены.',
+      after: 'Бренд запущен в ноябре, а с 1 декабря Елена на сопровождении.',
     },
   },
   {
-    id: 'moi-kordony', link: 'https://moi-kordony.lovable.app/gra.html', instagram: 'psycho_lo.ve', project: 'Мої кордони', stack: 'Game design · Web · Launch kit',
+    id: 'moi-kordony', services: [3], link: 'https://moi-kordony.lovable.app/gra.html', instagram: 'psycho_lo.ve', project: 'Мої кордони', stack: 'Game design · Web · Launch kit',
     uk: {
       kicker: 'Інтерактивна гра · працює', title: '«Мої кордони»: гра замість ще одного поста',
       client: 'Наталія Гавриленко, психологиня й КПТ-консультантка, @psycho_lo.ve',
@@ -125,7 +125,7 @@ export const cases = [
     },
   },
   {
-    id: 'pleasure-map', link: 'https://pleasuremap.pages.dev/online', project: 'Pleasure Map', stack: 'Game design · Web · Print kit',
+    id: 'pleasure-map', services: [3], link: 'https://pleasuremap.pages.dev/online', project: 'Pleasure Map', stack: 'Game design · Web · Print kit',
     uk: {
       kicker: 'Гра онлайн і наживо · передано авторці', title: 'Pleasure Map: жива гра, яка тепер живе й онлайн',
       client: 'Олександра, сексологиня, авторка гри',
@@ -157,7 +157,7 @@ export const cases = [
   },
 ];
 
-export const nova = {
+export const nova = { services: [1, 2],
   stack: 'n8n · Telegram · Notion · Threads · LinkedIn · AI',
   uk: { kicker: 'Власна система · працює щодня', title: 'NOVA: моя команда агентів у Telegram', client: 'Для себе. Тут я перевіряю на собі те, що потім пропоную клієнтам',
     before: 'Пошта, Threads, LinkedIn, календар і Notion з’їдали день дрібницями, які не потребують мене, але й без нагляду їх не залишиш.',

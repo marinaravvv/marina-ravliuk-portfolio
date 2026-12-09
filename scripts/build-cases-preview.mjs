@@ -85,6 +85,12 @@ const leadDemo = {
   }
 };
 
+const serviceNames = {
+  uk: { label: 'Послуга', 1: '01 · AI-агенти', 2: '02 · Автоматизація та API', 3: '03 · AI-системи і платформи', 4: '04 · AI-стратегія і навчання' },
+  en: { label: 'Service', 1: '01 · AI Agents', 2: '02 · Automation & APIs', 3: '03 · AI Systems & Platforms', 4: '04 · AI Strategy & Workshops' },
+  it: { label: 'Servizio', 1: '01 · Agenti AI', 2: '02 · Automazione e API', 3: '03 · Sistemi AI e piattaforme', 4: '04 · Strategia AI e formazione' },
+  ru: { label: 'Услуга', 1: '01 · AI-агенты', 2: '02 · Автоматизация и API', 3: '03 · AI-системы и платформы', 4: '04 · AI-стратегия и обучение' },
+};
 const labels = { uk: 'UA', en: 'EN', it: 'IT', ru: 'RU' };
 const supportUrl = 'https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05';
 
@@ -92,6 +98,7 @@ const css = `
 .cases-list{display:grid;gap:clamp(28px,4vw,44px);margin:0;padding:0;list-style:none}
 .case{background:var(--milk);border:1px solid var(--line);padding:clamp(22px,4vw,44px)}
 .case .kicker{display:block;font:500 12px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--blue-ink)}
+.case-services{display:block;margin-top:6px;font:500 12px/1.4 var(--sans);letter-spacing:.04em;color:var(--brown)}
 .case h2{margin:10px 0 6px;font:800 clamp(24px,3.2vw,36px)/1.1 var(--display);letter-spacing:-.03em;color:var(--chocolate)}
 .case .client{margin:0 0 22px;font:italic 400 18px/1.45 var(--serif);color:var(--brown)}
 .case h3{margin:22px 0 8px;font:800 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--caramel)}
@@ -130,6 +137,7 @@ for (const [lang, page] of Object.entries(pages)) {
     ].join('');
     return `<li class="case" id="${c.id}">
   <span class="kicker">${esc(t.kicker)}</span>
+  ${c.services ? `<span class="case-services">${esc(serviceNames[lang].label)}: ${c.services.map((n) => esc(serviceNames[lang][n])).join(' + ')}</span>` : ''}
   <h2>${esc(t.title)}</h2>
   <p class="client">${esc(t.client)}</p>
   <h3>${esc(page.before)}</h3>
