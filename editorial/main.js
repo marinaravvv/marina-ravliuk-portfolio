@@ -428,6 +428,10 @@ Object.assign(translations.uk,{heroNow:"2027: мій рік навчання"});
 Object.assign(translations.en,{heroNow:"2027: my year of learning"});
 Object.assign(translations.it,{heroNow:"2027: il mio anno di studio"});
 Object.assign(translations.ru,{heroNow:"2027: мой год учёбы"});
+Object.assign(translations.uk,{navNow:"2027",servicesTitle:"Чотири способи зробити<br /><em>роботу простішою</em>",serviceFourTitle:"AI-стратегія<br />і навчання команди",serviceFour:"Знаходжу, де AI та автоматизація справді допоможуть вашому бізнесу, а потім навчаю команду впевнено ними користуватися.",serviceFourTags:"АУДИТ · ПЛАН · НАВЧАННЯ"});
+Object.assign(translations.en,{navNow:"2027",servicesTitle:"Four ways to make<br /><em>work flow better</em>",serviceFourTitle:"AI Strategy<br />& Team Workshops",serviceFour:"I map where AI and automation genuinely help your business, then teach your team to use them with confidence.",serviceFourTags:"AUDIT · ROADMAP · TRAINING"});
+Object.assign(translations.it,{navNow:"2027",servicesTitle:"Quattro modi per rendere<br /><em>il lavoro più semplice</em>",serviceFourTitle:"Strategia AI<br />e formazione del team",serviceFour:"Individuo dove l’AI e l’automazione aiutano davvero la tua azienda, poi insegno al team a usarle con sicurezza.",serviceFourTags:"ANALISI · PIANO · FORMAZIONE"});
+Object.assign(translations.ru,{navNow:"2027",servicesTitle:"Четыре способа сделать<br /><em>работу проще</em>",serviceFourTitle:"AI-стратегия<br />и обучение команды",serviceFour:"Нахожу, где AI и автоматизация действительно помогут вашему бизнесу, а затем обучаю команду уверенно ими пользоваться.",serviceFourTags:"АУДИТ · ПЛАН · ОБУЧЕНИЕ"});
 
 function setLanguage(language) {
   const copy = translations[language] || translations.en;
