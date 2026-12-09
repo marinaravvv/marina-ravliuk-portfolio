@@ -1,10 +1,10 @@
-# Quando non volevo più insegnare
+# Quando ho lasciato andare l’istruzione
 
-^ Ricordo la cucina, una tazza di tè freddo e la lista delle cose da fare sul portatile. Mi aggrappavo all’insegnamento da molto tempo.
+^ Ricordo la cucina, una tazza di tè freddo e la lista delle cose da fare sul portatile. Mi aggrappavo all’istruzione da molto tempo.
 
 Era il lavoro da cui era nata la mia indipendenza, e le persone intorno a me si erano abituate a vederci la mia vocazione. «Ma ti sei impegnata così tanto», dicevano. Me lo ripetevo anch’io, soprattutto nei giorni in cui avevo più voglia di tirare il fiato.
 
-Più anni investivo nell’insegnamento, più era difficile ammettere con me stessa che non lo volevo più. Gli economisti la chiamano fallacia dei costi irrecuperabili: continuiamo a fare qualcosa solo perché ci abbiamo già investito tanto. Conoscevo il termine. Questo non mi ha impedito di esserne per anni l’esempio perfetto.
+Più anni investivo nell’istruzione, più era difficile ammettere con me stessa che non lo volevo più. Gli economisti la chiamano fallacia dei costi irrecuperabili: continuiamo a fare qualcosa solo perché ci abbiamo già investito tanto. Conoscevo il termine. Questo non mi ha impedito di esserne per anni l’esempio perfetto.
 
 ## Una decisione silenziosa
 

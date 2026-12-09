@@ -1,10 +1,10 @@
-# When I no longer wanted to teach
+# When I let go of education
 
-^ I remember the kitchen, a cup of cold tea and a to-do list on the laptop. I had been holding on to teaching for a long time.
+^ I remember the kitchen, a cup of cold tea and a to-do list on the laptop. I had been holding on to education for a long time.
 
 It was the work my independence grew out of, and the people around me were used to seeing it as my calling. “But you worked so hard,” they said. I kept telling myself the same, especially on the days when I most wanted to breathe out.
 
-The more years I put into teaching, the harder it was to admit to myself that I didn’t want it anymore. Economists call this the sunk cost fallacy: we keep doing something only because we’ve already invested a lot in it. I knew the term. That didn’t stop me from being a perfect example of it for years.
+The more years I put into education, the harder it was to admit to myself that I didn’t want it anymore. Economists call this the sunk cost fallacy: we keep doing something only because we’ve already invested a lot in it. I knew the term. That didn’t stop me from being a perfect example of it for years.
 
 ## A quiet decision
 

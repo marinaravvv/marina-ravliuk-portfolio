@@ -18,7 +18,7 @@ I agreed, because back then I didn't see another way. In 2016 I got married, the
 
 In 2018 I started teaching English at a state lyceum in Kyiv. I didn't want to be a teacher, so I immediately began looking for something of my own: private lessons, classes at home in the kitchen, the first students who came specifically to me. I have already written about that in the story of the kitchen table.
 
-And around me people said more or less the same thing: you're not from a rich family, who needs you, sit quietly. My mother asked me not to leave the state school, and I stayed for a long time in a job I had wanted to leave for ages. When I finally quit, it came with scandals. I walked into my own fear, took on debt because there was no help, and opened my own school.
+And around me people said more or less the same thing: you're not from a rich family, who needs you, sit quietly. I walked into my own fear anyway: I took on debt because there was no help, and opened my own school. My mother asked me not to leave the state school, so for almost a year I carried both jobs. When I finally quit, it came with scandals.
 
 Psychologists say people rarely change direction with a single decision. More often they take small steps sideways for years, until one day they notice they are already standing on a different road. That is how it was for me: I didn't leap, I simply kept building my own thing until it became bigger than the one that wasn't mine.
 

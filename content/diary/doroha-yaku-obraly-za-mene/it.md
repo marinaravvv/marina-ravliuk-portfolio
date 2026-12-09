@@ -18,7 +18,7 @@ Ho accettato, perché allora non vedevo un'altra via. Nel 2016 mi sono sposata, 
 
 Nel 2018 ho iniziato a insegnare inglese in un liceo statale a Kyiv. Non volevo fare l'insegnante, quindi ho subito cominciato a cercare qualcosa di mio: lezioni private, lezioni a casa in cucina, i primi studenti che venivano proprio da me. Ne ho già scritto nella storia del tavolo di cucina.
 
-E intorno a me dicevano più o meno sempre la stessa cosa: non vieni da una famiglia ricca, a chi servi, stai zitta. Mia madre mi chiedeva di non lasciare la scuola statale, e io ho continuato a lungo un lavoro che volevo lasciare da tempo. Quando finalmente me ne sono andata, è stato tra le liti. Sono entrata nella mia paura, ho fatto debiti perché aiuto non ce n'era, e ho aperto la mia scuola.
+E intorno a me dicevano più o meno sempre la stessa cosa: non vieni da una famiglia ricca, a chi servi, stai zitta. Sono entrata comunque nella mia paura: ho fatto debiti perché aiuto non ce n'era, e ho aperto la mia scuola. Mia madre mi chiedeva di non lasciare la scuola statale, così per quasi un anno ho portato avanti entrambi i lavori. Quando finalmente me ne sono andata, è stato tra le liti.
 
 Gli psicologi dicono che raramente si cambia direzione con una sola decisione. Più spesso si fanno per anni piccoli passi di lato, finché un giorno ci si accorge di essere già su un'altra strada. Per me è andata così: non ho fatto un salto, ho semplicemente continuato a costruire il mio, finché il mio non è diventato più grande di ciò che non lo era.
 
