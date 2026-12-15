@@ -86,10 +86,10 @@ const leadDemo = {
 };
 
 const serviceNames = {
-  uk: { label: 'Послуга', 1: '01 · AI-агенти', 2: '02 · Автоматизація та API', 3: '03 · AI-системи і платформи', 4: '04 · AI-стратегія і навчання' },
-  en: { label: 'Service', 1: '01 · AI Agents', 2: '02 · Automation & APIs', 3: '03 · AI Systems & Platforms', 4: '04 · AI Strategy & Workshops' },
-  it: { label: 'Servizio', 1: '01 · Agenti AI', 2: '02 · Automazione e API', 3: '03 · Sistemi AI e piattaforme', 4: '04 · Strategia AI e formazione' },
-  ru: { label: 'Услуга', 1: '01 · AI-агенты', 2: '02 · Автоматизация и API', 3: '03 · AI-системы и платформы', 4: '04 · AI-стратегия и обучение' },
+  uk: { label: 'Кроки', 1: '01 · Розбір процесу', 2: '02 · Створення системи', 3: '03 · Супровід Digital Care' },
+  en: { label: 'Steps', 1: '01 · Process review', 2: '02 · Building the system', 3: '03 · Digital Care support' },
+  it: { label: 'Passi', 1: '01 · Analisi del processo', 2: '02 · Realizzazione del sistema', 3: '03 · Assistenza Digital Care' },
+  ru: { label: 'Шаги', 1: '01 · Разбор процесса', 2: '02 · Создание системы', 3: '03 · Сопровождение Digital Care' },
 };
 const labels = { uk: 'UA', en: 'EN', it: 'IT', ru: 'RU' };
 const supportUrl = 'https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05';

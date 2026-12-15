@@ -32,7 +32,7 @@ export const cases = [
     },
   },
   {
-    id: 'rodosy', services: [3], link: 'https://rodosy.it', project: 'RòDoSy', stack: 'Web app · Supabase · UA / IT',
+    id: 'rodosy', services: [2, 3], link: 'https://rodosy.it', project: 'RòDoSy', stack: 'Web app · Supabase · UA / IT',
     uk: {
       kicker: 'Платформа для курсів · працює, на супроводі', title: 'RòDoSy: без жодних Google Forms',
       client: 'Культурно-освітній проєкт SupportUAchildren APS при Casa Ucraina di Milano',
@@ -63,7 +63,7 @@ export const cases = [
     },
   },
   {
-    id: 'moi-kordony', services: [3], link: 'https://moi-kordony.lovable.app/gra.html', instagram: 'psycho_lo.ve', project: 'Мої кордони', stack: 'Game design · Web · Launch kit',
+    id: 'moi-kordony', services: [2], link: 'https://moi-kordony.lovable.app/gra.html', instagram: 'psycho_lo.ve', project: 'Мої кордони', stack: 'Game design · Web · Launch kit',
     uk: {
       kicker: 'Інтерактивна гра · працює', title: '«Мої кордони»: гра замість ще одного поста',
       client: 'Наталія Гавриленко, психологиня й КПТ-консультантка, @psycho_lo.ve',
@@ -94,7 +94,7 @@ export const cases = [
     },
   },
   {
-    id: 'pleasure-map', services: [3], link: 'https://pleasuremap.pages.dev/online', project: 'Pleasure Map', stack: 'Game design · Web · Print kit',
+    id: 'pleasure-map', services: [2], link: 'https://pleasuremap.pages.dev/online', project: 'Pleasure Map', stack: 'Game design · Web · Print kit',
     uk: {
       kicker: 'Гра онлайн і наживо · передано авторці', title: 'Pleasure Map: жива гра, яка тепер живе й онлайн',
       client: 'Олександра, сексологиня, авторка гри',
@@ -125,7 +125,7 @@ export const cases = [
     },
   },
   {
-    id: 'zefiro', services: [3], link: 'https://zefiroinfiore.com', instagram: 'zefiro_in_fiore', project: 'Zefiro in fiore', stack: 'Brand · Instagram · Website · Print',
+    id: 'zefiro', services: [2, 3], link: 'https://zefiroinfiore.com', instagram: 'zefiro_in_fiore', project: 'Zefiro in fiore', stack: 'Brand · Instagram · Website · Print',
     uk: {
       kicker: 'Запуск бренду · працює, на супроводі', title: 'Zefiro in fiore: від консультації до першої вітрини',
       client: 'Олена, зефірна флористика в Італії',
@@ -157,7 +157,7 @@ export const cases = [
   },
 ];
 
-export const nova = { services: [1, 2],
+export const nova = { services: [2],
   stack: 'n8n · Telegram · Notion · Threads · LinkedIn · AI',
   uk: { kicker: 'Власна система · працює щодня', title: 'NOVA: моя команда агентів у Telegram', client: 'Для себе. Тут я перевіряю на собі те, що потім пропоную клієнтам',
     before: 'Пошта, Threads, LinkedIn, календар і Notion з’їдали день дрібницями, які не потребують мене, але й без нагляду їх не залишиш.',
