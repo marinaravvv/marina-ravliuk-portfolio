@@ -8,6 +8,6 @@ Nell'attesa ho visto un altro po' d'Italia. Mi attirava in modo strano, anche se
 
 C'è una certa ironia nell'aver insegnato inglese per anni e cercare ora semplici parole italiane nel mezzo di una conversazione. Milano mi ricorda ogni giorno che un adulto può essere esperto in un campo e completamente principiante in un altro.
 
-Ora voglio studiare seriamente: italiano, inglese, business e gestione dell'innovazione. Mi interessa non solo vivere in questa città, ma capire come funziona, conoscere persone, aziende e abitudini.
+Mi piace, e allo stesso tempo mi spaventa un po', dover ricominciare a studiare qui. Italiano, inglese, forse un'altra laurea. A volte sarebbe più facile restare in ciò che conosci già. Ma come fai allora a scoprire di cos'altro sei capace? Non voglio soltanto vivere a Milano. Voglio sentirmi parte della città.
 
 Le mie valigie sono state svuotate da tempo. I miei piani, a quanto pare, no.

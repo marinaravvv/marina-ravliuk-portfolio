@@ -1,15 +1,9 @@
-# Before blaming a person, check the process
+# What if she was simply tired?
 
-^ One day I accidentally stepped in front of a woman in a queue. We argued, and I kept thinking about that one-minute dispute. How much we decide about people while knowing so little about them!
+^ One day I accidentally stepped in front of a woman in a queue. We argued, and I kept thinking about that minute-long quarrel. Why did two strangers need to ruin their own day like that?
 
-Business can be similar. A customer didn't receive a reply, a teacher made a scheduling mistake, an order was lost. It's easy to say that someone wasn't paying attention.
+I knew nothing about her. How her morning had started, where she was rushing to, what was happening in her life. She knew nothing about me either. One minute was enough for us both to reach conclusions about each other.
 
-## Three questions I would ask first
+When you're responsible for a team, I think much the same thing happens. A teacher mixes up the schedule, someone doesn't answer a customer. Sometimes it really is carelessness. Sometimes they simply don't have enough time, lack information or have been tired for a long time. In fact, I don't always give myself permission to be tired either.
 
-Did the person have the information they needed? Could they complete the task in the available time? Was it clear who owned the next action?
-
-These questions don't remove accountability for mistakes. They help distinguish an isolated error from a problem with the way work is organised.
-
-If different people repeatedly lose the same kind of inquiry, another instruction to “be more careful” may not change much. Perhaps the channels need to be consolidated, the handoff adjusted or ownership clarified. Only then decide whether automation is necessary.
-
-I like the idea of technology that makes people's work easier rather than adding yet another window to their screens.
+I don't want to excuse every mistake. I just want to leave more room for questions I don't yet know the answer to. Perhaps there was something behind that minute in the queue that I'll never know.

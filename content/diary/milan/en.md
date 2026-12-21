@@ -8,6 +8,6 @@ While waiting, I saw a little more of Italy. I felt strangely drawn to it, despi
 
 There's a certain irony in having taught English for years and now looking for simple Italian words in the middle of a conversation. Milan reminds me every day that an adult can be experienced in one field and a complete beginner in another.
 
-Now I want to study seriously: Italian, English, business and innovation management. I'm interested not just in living in this city but understanding how it works, its people, companies and habits.
+I like, and am a little frightened by, having to learn all over again here. Italian, English, perhaps another university degree. Sometimes it seems easier to stick with what you already know. But how else do you discover what you're capable of? I don't just want to live in Milan. I want to become part of it.
 
 My suitcases were unpacked long ago. My plans, apparently, weren't.

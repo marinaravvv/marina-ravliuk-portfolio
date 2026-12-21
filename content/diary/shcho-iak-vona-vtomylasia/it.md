@@ -1,15 +1,9 @@
-# Prima di incolpare una persona, controlla il processo
+# E se fosse soltanto stanca?
 
-^ Un giorno mi sono messa per sbaglio davanti a una signora in fila. Abbiamo discusso e io ho ripensato a lungo a quel minuto. Quante cose decidiamo sulle persone sapendo così poco di loro!
+^ Un giorno mi sono messa per sbaglio davanti a una signora in fila. Abbiamo discusso e io ho ripensato a lungo a quel breve litigio. Perché mai due estranee dovevano rovinarsi così la giornata?
 
-Nel business può succedere qualcosa di simile. Un cliente non riceve risposta, un insegnante sbaglia l'orario, un ordine si perde. È facile dire che qualcuno è stato disattento.
+Non sapevo nulla di lei. Com'era iniziata la sua mattina, dove avesse fretta di andare, cosa stesse succedendo nella sua vita. Anche lei non sapeva nulla di me. A entrambe è bastato un minuto per farci un'idea l'una dell'altra.
 
-## Tre domande che farei per prime
+Quando sei responsabile di un team, credo che succeda la stessa cosa. Un insegnante confonde gli orari, qualcuno non risponde a un cliente. A volte è davvero distrazione. Altre volte mancano il tempo, le informazioni necessarie, oppure la persona è stanca da un pezzo. A dire il vero, anch'io non mi concedo sempre il diritto di essere stanca.
 
-La persona aveva le informazioni necessarie? Poteva svolgere il compito nel tempo disponibile? Era chiaro chi fosse responsabile dell'azione successiva?
-
-Queste domande non eliminano la responsabilità degli errori. Aiutano a distinguere un errore isolato da un problema nell'organizzazione del lavoro.
-
-Se persone diverse perdono ripetutamente lo stesso tipo di richiesta, un'altra istruzione a «fare più attenzione» potrebbe cambiare poco. Forse occorre unificare i canali, modificare il passaggio delle richieste o chiarire le responsabilità. Solo dopo decidere se serva l'automazione.
-
-Mi piace l'idea di una tecnologia che semplifica il lavoro delle persone invece di aggiungere un'altra finestra sullo schermo.
+Non voglio giustificare ogni errore. Vorrei semplicemente lasciare più spazio alle domande a cui non so ancora rispondere. Forse dietro quel minuto in fila c'era qualcosa che non saprò mai.

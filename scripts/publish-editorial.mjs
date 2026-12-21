@@ -3,10 +3,10 @@ await cp('editorial', 'dist', { recursive: true });
 const home = await readFile('dist/index.html', 'utf8');
 const origin = 'https://marinaravliuk.com';
 const pages = {
-  en: ["en","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan by Marina Ravliuk: digital innovation management, business strategy, business journal, projects and a learning journey in Italy."],
-  ua: ["uk","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan від Марини Равлюк: управління цифровими інноваціями, бізнес-стратегія, бізнес-журнал, проєкти й навчання в Італії."],
-  it: ["it","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan di Marina Ravliuk: gestione dell’innovazione digitale, strategia aziendale, journal di business, progetti e studio in Italia."],
-  ru: ["ru","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan от Марины Равлюк: управление цифровыми инновациями, бизнес-стратегия, бизнес-журнал, проекты и учёба в Италии."],
+  en: ["en","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan by Marina Ravliuk: digital innovation management, business strategy, personal journal, projects and a learning journey in Italy."],
+  ua: ["uk","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan від Марини Равлюк: управління цифровими інноваціями, бізнес-стратегія, особистий щоденник, проєкти й навчання в Італії."],
+  it: ["it","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan di Marina Ravliuk: gestione dell’innovazione digitale, strategia aziendale, diario personale, progetti e studio in Italia."],
+  ru: ["ru","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan от Марины Равлюк: управление цифровыми инновациями, бизнес-стратегия, личный дневник, проекты и учёба в Италии."],
 };
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const alternates = Object.entries(pages).map(([route, [lang]]) =>

@@ -1,15 +1,9 @@
-# A strategy that makes it to Monday
+# My grand plan and Monday morning
 
-^ In the evening I can plan the next ten years. In the morning I sometimes lose to my own alarm clock. Well, there's a small but important step between making a decision and carrying it out.
+^ In the evening I can plan the next ten years. In the morning I sometimes lose to my own alarm clock. I doubt even the cleverest AI could help me with that.
 
-When I managed the schools I wanted them to operate without my constant presence. Wanting it changed nothing by itself. We needed clear responsibilities for timetables, payments and communication, and information the team could access.
+I love plans. What I'll study, what I'll work on, where I'll go. I can spend an hour organising everything and then put off the simplest thing, the whole reason I made the plan in the first place. Sound familiar?
 
-## How to tell whether a decision works
+When I ran the schools, I wanted them to work without me being there all the time. At first I thought I just had to organise everything well. But that began not with my grand idea, but with specific arrangements: who handled schedules, who handled payments, and where people found the information they needed.
 
-Imagine a manager spending too much time counting teachers' hours. Before buying a new service, I would map the current process: who supplies the data, how long the report takes and where errors occur.
-
-Then we could change the workflow, assign responsibilities or introduce a tool. After an agreed period, compare reporting time, errors and usability for the team. Technology might help. Or perhaps the first step is to remove an unnecessary task.
-
-That's what interests me about innovation management: not the number of new tools in a company, but what changes for people and the business.
-
-A plan that can be put into action on Monday is now more interesting to me than a perfect ten-year plan.
+I still love dreaming ten years ahead. But now I try to ask myself afterwards: what can I do about it tomorrow? Sometimes the answer is very ordinary: open a book, learn a few words, write an email. Or, first of all, actually get out of bed.

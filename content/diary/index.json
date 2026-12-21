@@ -7,7 +7,7 @@
   },
   {
     "slug": "moya-istoriia",
-    "section": "case",
+    "section": "story",
     "theme": "start",
     "image": "moya-istoriia"
   },
@@ -19,7 +19,7 @@
   },
   {
     "slug": "dvi-shkoly",
-    "section": "case",
+    "section": "story",
     "theme": "team",
     "image": "dvi-shkoly"
   },
@@ -43,7 +43,7 @@
   },
   {
     "slug": "vid-podorozhei-do-ai",
-    "section": "case",
+    "section": "story",
     "theme": "next",
     "image": "vid-podorozhei-do-ai"
   },

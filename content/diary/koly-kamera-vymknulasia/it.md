@@ -1,4 +1,4 @@
-# La parte interessante iniziava dopo la pausa
+# Quello che restava fuori campo
 
 ^ Ho registrato quattro episodi di un podcast per insegnanti. All'inizio volevo fare tutte le domande; alla fine ho capito che alcune era meglio non farle affatto.
 
@@ -8,4 +8,4 @@ Dietro le quinte calcolavo i costi del montaggio, dell'attrezzatura e della pubb
 
 Se un giorno tornerò davanti alla telecamera con un ospite, lascerò meno domande nel copione e più spazio alla conversazione. Forse è la cosa più utile che mi hanno insegnato quei quattro episodi.
 
-Anche con i clienti voglio ascoltare di più prima di offrire risposte pronte. Si può passare un mese a creare un prodotto meraviglioso, senza aver capito nei primi dieci minuti se serva a qualcuno.
+Mi piace pensare che le conversazioni più interessanti inizino dove finisce il copione. Soprattutto quando ti concedi di non sapere che cosa verrà dopo.

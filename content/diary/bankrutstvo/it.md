@@ -4,8 +4,8 @@
 
 Ero orgogliosa di avere due spazi didattici e due team. Eppure continuavo a vivere come se una pausa potesse distruggere tutto. Ricordo un caffè al mattino che all'improvviso non aveva più sapore e una giornata che procedeva secondo il programma. Riuscivo a fare tutto. La gioia era sempre meno.
 
-Ho dovuto imparare a fermarmi. Non per sempre, non in modo drammatico. Solo accettare che un'ora libera non deve necessariamente diventare un altro progetto.
+Mi ero abituata così tanto a trovare qualcosa da fare per ogni ora libera che a volte, quando non c'erano impegni, non sapevo nemmeno cosa fare. Mi sembrava di dover essere sempre utile.
 
-Ora non considero un calendario pieno una prova di successo. Quando lavoro con le persone voglio ricordarmi del carico reale, e non valutare la mia efficacia solo con il numero di attività completate.
+Ora, se la mattina inizia con un buon caffè, cerco di non aprire subito il calendario. Non mi riesce sempre, a dire la verità. Ma sto imparando a notare non solo quello che ho fatto, ma anche come mi sento.
 
 E se stasera ho voglia di leggere a casa, non la chiamo più una serata sprecata.

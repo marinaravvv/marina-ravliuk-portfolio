@@ -1,15 +1,9 @@
-# Una strategia che arriva fino a lunedì
+# Il mio grande piano e il lunedì mattina
 
-^ La sera riesco a pianificare i prossimi dieci anni. La mattina a volte perdo contro la sveglia. Tra una decisione e la sua esecuzione c'è un passaggio piccolo, ma importante.
+^ La sera riesco a pianificare i prossimi dieci anni. La mattina a volte perdo contro la sveglia. Su questo, temo, nemmeno l'AI più intelligente potrebbe aiutarmi.
 
-Quando gestivo le scuole volevo che funzionassero senza la mia presenza costante. Il desiderio da solo non cambiava nulla. Servivano responsabilità chiare per orari, pagamenti e comunicazione, e informazioni accessibili al team.
+Amo fare programmi. Cosa studierò, a cosa lavorerò, dove andrò. Posso passare un'ora a mettere tutto in ordine, per poi rimandare proprio la cosa più semplice per cui avevo fatto il piano. Ti suona familiare?
 
-## Come capire se una decisione funziona
+Quando gestivo le scuole, desideravo che funzionassero anche senza la mia presenza costante. All'inizio pensavo che bastasse organizzare bene tutto. Ma questo non cominciava dal mio grande progetto, bensì da accordi concreti: chi gestiva gli orari, chi i pagamenti e dove trovare le informazioni necessarie.
 
-Immaginiamo una responsabile che dedica troppo tempo a contare le ore degli insegnanti. Prima di acquistare un nuovo servizio, descriverei il processo attuale: chi fornisce i dati, quanto tempo richiede il report e dove si verificano gli errori.
-
-Poi si può modificare il flusso, assegnare responsabilità o introdurre uno strumento. Dopo un periodo concordato, confrontare tempi del report, errori e facilità d'uso per il team. Forse la tecnologia aiuterà. O forse prima conviene eliminare un passaggio inutile.
-
-È questo che mi interessa della gestione dell'innovazione: non quanti strumenti nuovi si usano in azienda, ma cosa cambia per le persone e per il business.
-
-Un piano che si può mettere in pratica lunedì mi interessa più di un piano perfetto per dieci anni.
+Amo ancora sognare pensando ai prossimi dieci anni. Ma adesso cerco di chiedermi: cosa posso già fare domani? A volte la risposta è molto semplice: aprire un libro, imparare qualche parola, scrivere un'email. O, prima di tutto, alzarmi davvero dal letto.

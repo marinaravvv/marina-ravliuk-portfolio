@@ -4,12 +4,8 @@
 
 It was always easier for me to add another hour of work, another bonus or another service than to leave the price as I'd calculated it. Eventually I realised that an unrequested discount was often my way of negotiating not with the client, but with my own anxiety.
 
-## What actually costs money?
+It's strange how easily I can spend an entire evening on someone else's project and how hard it can be to name a price for that same evening. Behind it are years of experience, studying, mistakes I've already paid for myself, and ordinary time, of which I have as much as anyone else.
 
-When pricing a digital project, the technology explains only part of the cost. There is problem analysis, development, integrations, testing, team preparation and support. Some costs are one-off; others recur monthly.
+I want people to understand what they're paying for. And my price may not suit them. But that doesn't mean I have to rush back to the calculator, look for a mistake and work out what else I can throw in for free.
 
-But the client has another question: why do I need this? I want to learn to discuss that specifically. If a solution is meant to reduce manual work, for example, agree beforehand on what to measure and verify the result after launch. Don't promise a return no one has calculated.
-
-A particular client may find the price unsuitable. That's a normal part of negotiation, not a reason to immediately devalue your work. Sometimes the silence after a price means nothing unusual: the client is simply thinking.
-
-Sometimes that's exactly what I should do, too.
+Maybe the person is just thinking in that silence after the price. I'm finally letting myself do the same instead of answering for them.

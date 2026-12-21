@@ -1,28 +1,28 @@
 (() => {
   const copy = {
+  "uk": [
+    "",
+    "Mari in Milan · Щоденник",
+    "Я Марина. Живу в Мілані, багато вчуся, цікавлюся людьми, бізнесом і технологіями. Тут пишу про те, що зі мною відбувалося, і про те, над чим думаю зараз. З цікавістю, іноді з гумором і без готових відповідей на все.",
+    "Читати щоденник"
+  ],
   "en": [
     "",
     "Mari in Milan · Journal",
-    "I write about business, people and decisions that change the way we work. Stories from my own entrepreneurial experience, observations from Milan and questions about digital innovation I am still exploring.",
+    "I'm Marina. I live in Milan, study a lot and am curious about people, business and technology. Here I write about things that have happened to me and the questions I'm thinking about now. With curiosity, sometimes with humour, and without claiming to have all the answers.",
     "Read the journal"
-  ],
-  "uk": [
-    "",
-    "Mari in Milan · Журнал",
-    "Я пишу про бізнес, людей і рішення, які змінюють те, як ми працюємо. Історії з мого підприємницького досвіду, спостереження з Мілана й питання про цифрові інновації, на які я шукаю відповіді.",
-    "Читати журнал"
   ],
   "it": [
     "",
-    "Mari in Milan · Journal",
-    "Scrivo di business, persone e decisioni che cambiano il nostro modo di lavorare. Storie della mia esperienza imprenditoriale, osservazioni da Milano e domande sull’innovazione digitale che sto ancora esplorando.",
-    "Leggi il journal"
+    "Mari in Milan · Diario",
+    "Sono Marina. Vivo a Milano, studio molto e sono curiosa di capire le persone, il business e la tecnologia. Qui scrivo di quello che mi è successo e delle domande che mi pongo oggi. Con curiosità, a volte con ironia e senza pretendere di avere tutte le risposte.",
+    "Leggi il diario"
   ],
   "ru": [
     "",
-    "Mari in Milan · Журнал",
-    "Пишу о бизнесе, людях и решениях, которые меняют наш способ работать. Истории из моего предпринимательского опыта, наблюдения из Милана и вопросы о цифровых инновациях, на которые ищу ответы.",
-    "Читать журнал"
+    "Mari in Milan · Дневник",
+    "Я Марина. Живу в Милане, много учусь, интересуюсь людьми, бизнесом и технологиями. Здесь пишу о том, что со мной происходило, и о том, над чем думаю сейчас. С любопытством, иногда с юмором и без готовых ответов на всё.",
+    "Читать дневник"
   ]
 };
   const title = document.querySelector("[data-diary-title]");

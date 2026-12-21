@@ -4,12 +4,8 @@
 
 Per me era sempre più facile aggiungere un'ora di lavoro, un bonus o un servizio che lasciare il prezzo com'era. Poi ho capito che uno sconto non richiesto era spesso il mio modo di negoziare non con il cliente, ma con la mia ansia.
 
-## Che cosa costa davvero?
+È strano quanto facilmente riesca a dedicare una serata intera al progetto di qualcun altro e quanto a volte sia difficile dare un prezzo a quella stessa serata. Dietro ci sono anni di esperienza, studio, errori che ho già pagato di tasca mia e del normalissimo tempo, di cui dispongo quanto tutti gli altri.
 
-Nel valutare un progetto digitale, la tecnologia spiega solo una parte del prezzo. Ci sono analisi del problema, sviluppo, integrazioni, verifica, preparazione del team e assistenza. Alcuni costi sono una tantum, altri si ripetono ogni mese.
+Per me è importante che una persona capisca per cosa sta pagando. Il mio prezzo potrebbe non andarle bene. Ma questo non significa che debba correre alla calcolatrice, cercare un errore e pensare a cos'altro offrire gratis.
 
-Ma il cliente ha un'altra domanda: a che cosa mi serve? Voglio imparare a parlarne in modo concreto. Se una soluzione deve ridurre il lavoro manuale, per esempio, conviene concordare in anticipo cosa misurare e verificare il risultato dopo il lancio. Non promettere un ritorno che nessuno ha calcolato.
-
-Il prezzo può non andare bene a un cliente. È una parte normale della trattativa, non un motivo per svalutare immediatamente il proprio lavoro. A volte il silenzio dopo il prezzo non ha niente di particolare: il cliente sta semplicemente pensando.
-
-A volte dovrei farlo anch'io.
+Forse, nel silenzio che segue il prezzo, la persona sta semplicemente pensando. Finalmente mi concedo di fare lo stesso, invece di rispondere al posto suo.

@@ -16,8 +16,6 @@ const ui = {
     prev: 'Попередня частина', next: 'Далі в історії', all: 'Усі тексти щоденника', author: 'Марина Равлюк',
     untranslated: 'укр.', start: 'Почати з першої частини',
     title: 'Щоденник Марини Равлюк', kicker: 'Марина Равлюк',
-    intro: 'Тут дві частини. Моя історія від Сокирян до Мілана і колонка, яку я пишу щочетверга: про роботу, гроші, людей і рішення, після яких життя вже не таке, як раніше.',
-    storyIntro: 'Тринадцять розділів про дитинство, дорогу, яку обрали за мене, власну школу, лікування, переїзд і шлях до AI. Історія починається в Сокирянах.',
     support: 'Якщо мої тексти вам близькі, можете підтримати мене.', supportCta: 'Підтримати авторку',
     contact: 'Написати мені', floatSupport: 'Підтримати авторку', pfKicker: 'Листівка', pfLine: 'з Мілана з любов’ю,', pfSign: 'ваша Марина', notesTitle: 'Колонка', chapters: 'розділів історії', notesCount: 'нотаток', signoff: 'З Мілана з любов’ю. Ваша Марина',
   },
@@ -26,8 +24,6 @@ const ui = {
     prev: 'Previous chapter', next: 'Next in the story', all: 'All diary entries', author: 'Marina Ravliuk',
     untranslated: 'UA', start: 'Start from the first chapter',
     title: 'Marina Ravliuk’s Diary', kicker: "Marina Ravliuk",
-    intro: "There are two parts here. My story from Sokyriany to Milan, and a column I write every Thursday about work, money, people and the decisions after which life is never quite the same.",
-    storyIntro: "Thirteen chapters about growing up, the road someone else chose for me, my own school, treatment, moving abroad and the path to AI. The story starts in Sokyriany.",
     support: 'If my writing resonates with you, you can support it.', supportCta: 'Support the author',
     contact: 'Write to me', floatSupport: 'Support the author', pfKicker: 'A postcard', pfLine: 'from Milan, with love,', pfSign: 'yours, Marina', notesTitle: "Column", chapters: 'chapters', notesCount: 'notes', signoff: 'From Milan, with love. Marina',
   },
@@ -36,8 +32,6 @@ const ui = {
     prev: 'Capitolo precedente', next: 'Continua la storia', all: 'Tutti i testi del diario', author: 'Marina Ravliuk',
     untranslated: 'UA', start: 'Inizia dal primo capitolo',
     title: 'Il diario di Marina Ravliuk', kicker: "Marina Ravliuk",
-    intro: "Qui ci sono due parti. La mia storia da Sokyriany a Milano e una rubrica che scrivo ogni giovedì su lavoro, soldi, persone e decisioni dopo le quali la vita non è più la stessa.",
-    storyIntro: "Tredici capitoli sull’infanzia, la strada che altri hanno scelto per me, la mia scuola, le cure, il trasferimento e il percorso verso l’AI. La storia inizia a Sokyriany.",
     support: 'Se ti ritrovi in quello che scrivo, puoi sostenermi.', supportCta: 'Sostieni l’autrice',
     contact: 'Scrivimi', floatSupport: 'Sostieni l’autrice', pfKicker: 'Una cartolina', pfLine: 'da Milano, con amore,', pfSign: 'la vostra Marina', notesTitle: "Rubrica", chapters: 'capitoli', notesCount: 'appunti', signoff: 'Da Milano, con amore. Marina',
   },
@@ -46,101 +40,118 @@ const ui = {
     prev: 'Предыдущая часть', next: 'Дальше в истории', all: 'Все записи дневника', author: 'Марина Равлюк',
     untranslated: 'укр.', start: 'Начать с первой части',
     title: 'Дневник Марины Равлюк', kicker: "Марина Равлюк",
-    intro: "Здесь две части. Моя история от Сокирян до Милана и колонка, которую я пишу каждый четверг: о работе, деньгах, людях и решениях, после которых жизнь уже не та, что прежде.",
-    storyIntro: "Тринадцать глав о детстве, дороге, которую выбрали за меня, собственной школе, лечении, переезде и пути к AI. История начинается в Сокирянах.",
     support: 'Если вам близко то, о чём я пишу, можете поддержать меня.', supportCta: 'Поддержать автора',
     contact: 'Написать мне', floatSupport: 'Поддержать автора', pfKicker: 'Открытка', pfLine: 'из Милана с любовью,', pfSign: 'ваша Марина', notesTitle: "Колонка", chapters: 'глав истории', notesCount: 'заметок', signoff: 'Из Милана с любовью. Ваша Марина',
   },
 };
 
-Object.assign(ui.en, {"title":"Mari in Milan: Diary","intro":"A personal diary about starting over in Milan: my story from Sokyriany to Italy, reflections on identity, work and family, and a new chapter of learning about business, strategy and digital innovation.","storyIntro":"Thirteen chapters about growing up, education, entrepreneurship, difficult decisions and moving to Milan. They tell the story of how I arrived at this next chapter."});
-Object.assign(ui.uk, {"title":"Mari in Milan: щоденник","intro":"Особистий щоденник про новий початок у Мілані: моя історія від Сокирян до Італії, роздуми про ідентичність, роботу й родину та новий етап навчання про бізнес, стратегію й цифрові інновації.","storyIntro":"Тринадцять розділів про дорослішання, освіту, підприємництво, складні рішення й переїзд до Мілана. Історія про те, як я прийшла до наступного етапу життя."});
-Object.assign(ui.it, {"title":"Mari in Milan: diario","intro":"Un diario personale su un nuovo inizio a Milano: la mia storia da Sokyriany all’Italia, riflessioni su identità, lavoro e famiglia, e un nuovo capitolo di studio su business, strategia e innovazione digitale.","storyIntro":"Tredici capitoli sulla crescita, l’istruzione, l’imprenditoria, le decisioni difficili e il trasferimento a Milano. La storia di come sono arrivata al mio prossimo capitolo."});
-Object.assign(ui.ru, {"title":"Mari in Milan: дневник","intro":"Личный дневник о новом начале в Милане: моя история от Сокирян до Италии, размышления об идентичности, работе и семье и новый этап учёбы о бизнесе, стратегии и цифровых инновациях.","storyIntro":"Тринадцать глав о взрослении, образовании, предпринимательстве, сложных решениях и переезде в Милан. История о том, как я пришла к следующему этапу жизни."});
-
-const editorialScope = {
+const diaryCopy = {
+  "uk": {
+    "diary": "Щоденник",
+    "title": "Mari in Milan · Щоденник",
+    "intro": "Я Марина. Живу в Мілані, багато вчуся, цікавлюся людьми, бізнесом і технологіями. Тут пишу про те, що зі мною відбувалося, і про те, над чим думаю зараз. З цікавістю, іноді з гумором і без готових відповідей на все.",
+    "storyIntro": "Від Сокирян до Мілана: про викладання, свою справу, людей, переїзд і життя, яке не завжди йде за планом.",
+    "storyTitle": "Моя історія · Mari in Milan",
+    "storyText": "Це історія про дівчинку із Сокирян, яка не знала, ким хоче стати, але дуже хотіла щось створювати. І про мене сьогодні. Між цими двома версіями Марини було чимало цікавого.",
+    "all": "Розділи",
+    "archived": "Цей текст більше не доступний.",
+    "learning": "Що я вивчаю зараз",
+    "work": "Робота зі мною",
+    "startHere": "З чого почати",
+    "labels": [
+      "Моя історія",
+      "Життя в Італії",
+      "Колонка"
+    ],
+    "read": "Читати щоденник",
+    "cols": "Колонки",
+    "featured": "Вибрана колонка",
+    "earlier": "Інші колонки",
+    "management": "Люди",
+    "strategy": "Плани",
+    "money": "Гроші й час"
+  },
   "en": {
     "diary": "Journal",
     "title": "Mari in Milan · Journal",
-    "intro": "Business, strategy and digital innovation, seen through the eyes of an entrepreneur in Milan. I explore real business cases, customer experience, management decisions and the value of technology. I distinguish observation from evidence and hypotheses from results.",
-    "storyIntro": "Selected chapters about education, entrepreneurship, moving to Milan and finding a new professional direction.",
+    "intro": "I'm Marina. I live in Milan, study a lot and am curious about people, business and technology. Here I write about things that have happened to me and the questions I'm thinking about now. With curiosity, sometimes with humour, and without claiming to have all the answers.",
+    "storyIntro": "From Sokyriany to Milan: teaching, my own business, people, moving countries and a life that doesn't always go to plan.",
     "storyTitle": "My story · Mari in Milan",
-    "storyText": "From Sokyriany to Milan, from teaching to entrepreneurship, and now towards digital innovation management. These are selected chapters of my personal and professional journey.",
-    "topics": [
-      "Business & strategy",
-      "Digital innovation",
-      "Marketing & customer experience",
-      "Management & leadership",
-      "Business through my eyes"
+    "storyText": "This is the story of a girl from Sokyriany who didn't know what she wanted to become but was eager to create something. And the story of me today. Quite a lot happened between those two versions of Marina.",
+    "all": "Chapters",
+    "archived": "This piece is no longer available.",
+    "learning": "What I'm learning now",
+    "work": "Work with me",
+    "startHere": "Start here",
+    "labels": [
+      "My story",
+      "Life in Italy",
+      "Column"
     ],
-    "topicTitle": "What I write about",
-    "caseLabel": "Entrepreneurial experience",
-    "all": "All chapters",
-    "learning": "Follow my learning journey",
-    "archived": "This article is no longer published."
-  },
-  "uk": {
-    "diary": "Журнал",
-    "title": "Mari in Milan · Журнал",
-    "intro": "Бізнес, стратегія та цифрові інновації очима підприємниці в Мілані. Досліджую реальні бізнес-кейси, клієнтський досвід, управлінські рішення та цінність технологій. Відокремлюю спостереження від доказів, а гіпотези від результатів.",
-    "storyIntro": "Вибрані розділи про освіту, підприємництво, переїзд до Мілана та пошук нового професійного напряму.",
-    "storyTitle": "Моя історія · Mari in Milan",
-    "storyText": "Від Сокирян до Мілана, від викладання до підприємництва, а тепер до управління цифровими інноваціями. Це вибрані розділи мого особистого та професійного шляху.",
-    "topics": [
-      "Бізнес і стратегія",
-      "Цифрові інновації",
-      "Маркетинг і клієнтський досвід",
-      "Менеджмент і лідерство",
-      "Бізнес моїми очима"
-    ],
-    "topicTitle": "Про що я пишу",
-    "caseLabel": "Підприємницький досвід",
-    "all": "Усі розділи",
-    "learning": "Мій шлях навчання",
-    "archived": "Цей текст більше не публікується."
+    "read": "Read the journal",
+    "cols": "Columns",
+    "featured": "Featured column",
+    "earlier": "More columns",
+    "management": "People",
+    "strategy": "Plans",
+    "money": "Money & time"
   },
   "it": {
-    "diary": "Journal",
-    "title": "Mari in Milan · Journal",
-    "intro": "Business, strategia e innovazione digitale attraverso lo sguardo di un’imprenditrice a Milano. Esploro casi aziendali reali, esperienza del cliente, decisioni manageriali e valore della tecnologia. Distinguo osservazioni, evidenze, ipotesi e risultati.",
-    "storyIntro": "Capitoli selezionati su istruzione, imprenditoria, trasferimento a Milano e una nuova direzione professionale.",
+    "diary": "Diario",
+    "title": "Mari in Milan · Diario",
+    "intro": "Sono Marina. Vivo a Milano, studio molto e sono curiosa di capire le persone, il business e la tecnologia. Qui scrivo di quello che mi è successo e delle domande che mi pongo oggi. Con curiosità, a volte con ironia e senza pretendere di avere tutte le risposte.",
+    "storyIntro": "Da Sokyriany a Milano: l'insegnamento, la mia attività, le persone, il trasferimento e una vita che non va sempre secondo i piani.",
     "storyTitle": "La mia storia · Mari in Milan",
-    "storyText": "Da Sokyriany a Milano, dall’insegnamento all’imprenditoria e ora verso la gestione dell’innovazione digitale. Alcuni capitoli del mio percorso personale e professionale.",
-    "topics": [
-      "Business e strategia",
-      "Innovazione digitale",
-      "Marketing ed esperienza del cliente",
-      "Management e leadership",
-      "Il business con i miei occhi"
+    "storyText": "Questa è la storia di una bambina di Sokyriany che non sapeva cosa volesse diventare, ma desiderava creare qualcosa. Ed è la storia di chi sono oggi. Tra queste due versioni di Marina è successo parecchio.",
+    "all": "Capitoli",
+    "archived": "Questo testo non è più disponibile.",
+    "learning": "Cosa sto studiando",
+    "work": "Lavora con me",
+    "startHere": "Da dove iniziare",
+    "labels": [
+      "La mia storia",
+      "Vita in Italia",
+      "Rubrica"
     ],
-    "topicTitle": "Di cosa scrivo",
-    "caseLabel": "Esperienza imprenditoriale",
-    "all": "Tutti i capitoli",
-    "learning": "Il mio percorso di studio",
-    "archived": "Questo articolo non è più pubblicato."
+    "read": "Leggi il diario",
+    "cols": "Rubriche",
+    "featured": "Articolo in evidenza",
+    "earlier": "Altri articoli",
+    "management": "Persone",
+    "strategy": "Progetti e piani",
+    "money": "Soldi e tempo"
   },
   "ru": {
-    "diary": "Журнал",
-    "title": "Mari in Milan · Журнал",
-    "intro": "Бизнес, стратегия и цифровые инновации глазами предпринимательницы в Милане. Исследую реальные бизнес-кейсы, клиентский опыт, управленческие решения и ценность технологий. Различаю наблюдения, доказательства, гипотезы и результаты.",
-    "storyIntro": "Избранные главы об образовании, предпринимательстве, переезде в Милан и новом профессиональном направлении.",
+    "diary": "Дневник",
+    "title": "Mari in Milan · Дневник",
+    "intro": "Я Марина. Живу в Милане, много учусь, интересуюсь людьми, бизнесом и технологиями. Здесь пишу о том, что со мной происходило, и о том, над чем думаю сейчас. С любопытством, иногда с юмором и без готовых ответов на всё.",
+    "storyIntro": "От Сокирян до Милана: преподавание, своё дело, люди, переезд и жизнь, которая не всегда идёт по плану.",
     "storyTitle": "Моя история · Mari in Milan",
-    "storyText": "От Сокирян до Милана, от преподавания к предпринимательству, а теперь к управлению цифровыми инновациями. Избранные главы моего личного и профессионального пути.",
-    "topics": [
-      "Бизнес и стратегия",
-      "Цифровые инновации",
-      "Маркетинг и клиентский опыт",
-      "Менеджмент и лидерство",
-      "Бизнес моими глазами"
+    "storyText": "Это история о девочке из Сокирян, которая не знала, кем хочет стать, но очень хотела что-то создавать. И обо мне сегодняшней. Между этими двумя версиями Марины произошло немало интересного.",
+    "all": "Главы",
+    "archived": "Этот текст больше недоступен.",
+    "learning": "Что я изучаю сейчас",
+    "work": "Работа со мной",
+    "startHere": "С чего начать",
+    "labels": [
+      "Моя история",
+      "Жизнь в Италии",
+      "Колонка"
     ],
-    "topicTitle": "О чём я пишу",
-    "caseLabel": "Предпринимательский опыт",
-    "all": "Все главы",
-    "learning": "Мой путь обучения",
-    "archived": "Этот текст больше не публикуется."
+    "read": "Читать дневник",
+    "cols": "Колонки",
+    "featured": "Избранная колонка",
+    "earlier": "Другие колонки",
+    "management": "Люди",
+    "strategy": "Планы",
+    "money": "Деньги и время"
   }
 };
-for (const lang of langs) Object.assign(ui[lang], editorialScope[lang]);
+for (const lang of langs) {
+  const {diary,title,intro,storyIntro,storyTitle,storyText,all,archived,learning,work} = diaryCopy[lang];
+  Object.assign(ui[lang], {diary,title,intro,storyIntro,storyTitle,storyText,all,archived,learning,work});
+}
+
 const column = {
   uk: { name: 'Колонка', featured: 'Нова колонка', latest: 'Остання колонка', weekly: 'Новий текст щочетверга', read: 'Читати', archive: 'Усі колонки', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
   en: { name: 'Column', featured: 'New column', latest: 'Latest column', weekly: 'A new piece every Thursday', read: 'Read', archive: 'All columns', earlier: 'More columns', follow: 'Keep up with new writing', followText: 'I plan to write every week. Follow new pieces on Threads or in your RSS reader.', share: 'Share this piece', copy: 'Copy link', copied: 'Link copied', related: 'Read next' },
@@ -155,56 +166,6 @@ const newsletter = {
   ru: { title:'Новая колонка на вашу почту', intro:'Оставьте email, и я буду раз в неделю присылать вам ссылку на новый текст.', email:'Ваш email', consent:'Хочу получать новые тексты Марины Равлюк по электронной почте.', button:'Подписаться', sent:'Если вы ещё не подписаны, проверьте почту и подтвердите подписку.', error:'Не удалось оформить подписку. Попробуйте чуть позже.', preview:'Это предварительная версия. Письмо не отправлено.', privacy:'О подписке и приватности', details:'Я храню email, язык и дату согласия, чтобы отправлять колонку через Resend. Неподтверждённые адреса не используются для рассылки. Отписаться можно в каждом письме. По вопросам доступа или удаления данных: info@marinaravliuk.com.', threads:'Также можно следить в Threads' },
 };
 
-const professional = {
-  "en": {
-    "title": "Business & innovation in practice",
-    "intro": "Start with the stories behind my work: building an education business, redesigning its operations and creating new products.",
-    "projects": "Explore my completed projects",
-    "contact": "Discuss a business challenge",
-    "labels": [
-      "Testing demand before launching",
-      "Managing two locations and digitising operations",
-      "Product thinking and building a community"
-    ]
-  },
-  "uk": {
-    "title": "Бізнес та інновації на практиці",
-    "intro": "Почніть з історій про мій реальний досвід: створення освітнього бізнесу, зміни операційних процесів і запуск нових продуктів.",
-    "projects": "Переглянути реалізовані проєкти",
-    "contact": "Обговорити бізнес-задачу",
-    "labels": [
-      "Перевірка попиту перед запуском",
-      "Управління двома локаціями та цифровізація процесів",
-      "Продуктове мислення й розвиток спільноти"
-    ]
-  },
-  "it": {
-    "title": "Business e innovazione nella pratica",
-    "intro": "Parti dalle storie dietro il mio lavoro: costruire un’attività educativa, ripensare i processi e creare nuovi prodotti.",
-    "projects": "Scopri i progetti realizzati",
-    "contact": "Parliamo di una sfida aziendale",
-    "labels": [
-      "Verificare la domanda prima del lancio",
-      "Gestire due sedi e digitalizzare i processi",
-      "Product thinking e crescita di una comunità"
-    ]
-  },
-  "ru": {
-    "title": "Бизнес и инновации на практике",
-    "intro": "Начните с историй о моём реальном опыте: создание образовательного бизнеса, изменение процессов и запуск новых продуктов.",
-    "projects": "Посмотреть реализованные проекты",
-    "contact": "Обсудить бизнес-задачу",
-    "labels": [
-      "Проверка спроса перед запуском",
-      "Управление двумя локациями и цифровизация процессов",
-      "Продуктовое мышление и развитие сообщества"
-    ]
-  }
-};
-const professionalSlugs = ['moya-istoriia','dvi-shkoly','vid-podorozhei-do-ai'];
-const professionalArticleSlugs = new Set([...professionalSlugs,'tsina-moho-chasu','hraty-v-dovhu','shcho-iak-vona-vtomylasia']);
-const professionalLinks = (lang) => '<p><a href="' + prefix[lang] + '/cases">' + esc(professional[lang].projects) + ' →</a> · <a href="' + homePath[lang] + '/#project-form">' + esc(professional[lang].contact) + ' →</a></p>';
-
 const themes = {
   uk: { roots: 'Коріння', path: 'Шлях', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
   en: { roots: 'Roots', path: 'The road', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
@@ -212,22 +173,11 @@ const themes = {
   ru: { roots: 'Корни', path: 'Путь', start: 'Первое дело', debt: 'Долги', choice: 'Выбор', health: 'Тело', voice: 'Голос', team: 'Команда', burnout: 'Усталость', move: 'Переезд', home: 'Дом', letgo: 'Отпустить', next: 'Новое', strategy: 'Стратегия', money: 'Деньги', psychology: 'Психология', philosophy: 'Философия' },
 };
 
-Object.assign(ui.uk,{"intro": "Я пишу про бізнес, людей і рішення, які змінюють те, як ми працюємо. Історії з мого підприємницького досвіду, спостереження з Мілана й питання про цифрові інновації, на які я шукаю відповіді.", "storyIntro": "П’ять особистих розділів: від Сокирян і першої професії до Мілана та нового етапу навчання.", "storyText": "Я Марина Равлюк. Тут п’ять невеликих розділів про те, як змінювалися мої плани, робота й уявлення про себе."});
-Object.assign(professional.uk,{"title": "Історії з бізнесу", "intro": "Три історії про мої власні проєкти: як я починала, розвивала справу та вирішувала, що робити далі."});
-Object.assign(themes.uk,{"management": "Управління людьми", "money": "Бізнес і ціна"});
-Object.assign(column.uk,{"name": "Авторські колонки", "featured": "Вибрана колонка", "weekly": ""});
-Object.assign(ui.en,{"intro": "I write about business, people and decisions that change the way we work. Stories from my own entrepreneurial experience, observations from Milan and questions about digital innovation I am still exploring.", "storyIntro": "Five personal chapters: from Sokyriany and my first profession to Milan and a new chapter of learning.", "storyText": "I’m Marina Ravliuk. These five short chapters tell the story of how my plans, work and sense of identity have changed."});
-Object.assign(professional.en,{"title": "Stories from business", "intro": "Three stories from my own projects: starting out, growing a business and deciding what to do next."});
-Object.assign(themes.en,{"management": "People management", "money": "Business & pricing"});
-Object.assign(column.en,{"name": "Personal columns", "featured": "Featured column", "weekly": ""});
-Object.assign(ui.it,{"intro": "Scrivo di business, persone e decisioni che cambiano il nostro modo di lavorare. Storie della mia esperienza imprenditoriale, osservazioni da Milano e domande sull’innovazione digitale che sto ancora esplorando.", "storyIntro": "Cinque capitoli personali: da Sokyriany e dalla mia prima professione a Milano e a un nuovo percorso di studio.", "storyText": "Sono Marina Ravliuk. Questi cinque brevi capitoli raccontano come sono cambiati i miei progetti, il mio lavoro e la mia identità."});
-Object.assign(professional.it,{"title": "Storie di business", "intro": "Tre storie dei miei progetti: come ho iniziato, fatto crescere un’attività e deciso cosa fare dopo."});
-Object.assign(themes.it,{"management": "Gestione delle persone", "money": "Business e prezzi"});
-Object.assign(column.it,{"name": "Rubriche d’autrice", "featured": "Articolo in evidenza", "weekly": ""});
-Object.assign(ui.ru,{"intro": "Пишу о бизнесе, людях и решениях, которые меняют наш способ работать. Истории из моего предпринимательского опыта, наблюдения из Милана и вопросы о цифровых инновациях, на которые ищу ответы.", "storyIntro": "Пять личных глав: от Сокирян и первой профессии до Милана и нового этапа учёбы.", "storyText": "Я Марина Равлюк. Здесь пять небольших глав о том, как менялись мои планы, работа и представление о себе."});
-Object.assign(professional.ru,{"title": "Истории из бизнеса", "intro": "Три истории о моих проектах: как я начинала, развивала дело и решала, что делать дальше."});
-Object.assign(themes.ru,{"management": "Управление людьми", "money": "Бизнес и цена"});
-Object.assign(column.ru,{"name": "Авторские колонки", "featured": "Избранная колонка", "weekly": ""});
+for (const lang of langs) {
+  const p = diaryCopy[lang];
+  Object.assign(themes[lang], {management:p.management,strategy:p.strategy,money:p.money});
+  Object.assign(column[lang], {name:p.cols,featured:p.featured,earlier:p.earlier,weekly:''});
+}
 
 const esc = (v) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const exists = (p) => access(p).then(() => true, () => false);
@@ -261,15 +211,6 @@ function renderBody(blocks, lang) {
     </aside>`;
 }
 
-// Whole sentences selected from the entries for the column index.
-const excerpts = {
-  'tsina-moho-chasu': {
-    uk: 'Я назвала ціну за свою роботу й почула: «Ого, дорого».',
-    en: 'I named my price and heard: “Wow, that’s expensive.”',
-    it: 'Ho detto quanto chiedevo per il mio lavoro e mi sono sentita rispondere: «Caspita, è caro».',
-    ru: 'Я назвала цену за свою работу и услышала: «Ого, дорого».',
-  },
-};
 const columnExcerpt = (lang, slug, lead) => clip(lead, 180);
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
@@ -372,7 +313,6 @@ for (const item of index) {
   entries.push({ ...item, versions, available: Object.keys(versions) });
 }
 const story = entries.filter((e) => e.section === 'story');
-const cases = entries.filter((e) => e.section === 'case');
 const archivedSlugs = ["avtobus-proikhav-povz", "mriia-v-kredyt", "rik-koly-vse-zminylosia", "rozluchennia-i-viina", "sim-dniv", "perestaty-movchaty", "zminy-bazhan"];
 const notes = entries.filter((e) => e.section === 'notes').sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
 for (const entry of notes) if (entry.published && (!/^\d{4}-\d{2}-\d{2}$/.test(entry.published) || !Number.isFinite(Date.parse(entry.published)))) throw new Error(`Invalid publication date: ${entry.slug}`);
@@ -389,7 +329,7 @@ for (const lang of langs) {
   for (const entry of entries) {
     const page = entry.versions[lang];
     if (!page) continue;
-    const list = entry.section === 'story' ? story : entry.section === 'case' ? cases : notes;
+    const list = entry.section === 'story' ? story : notes;
     const position = list.indexOf(entry);
     const near = (i) => {
       const e = list[i];
@@ -404,7 +344,7 @@ for (const lang of langs) {
     alternates.push(['x-default', url(entry.available.includes('en') ? 'en' : 'uk', entry.slug)]);
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
-      : entry.section === 'case' ? t.caseLabel : c.name;
+      : c.name;
     const html = head({ lang, title: page.title + ' · Mari in Milan', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg`, published: entry.published })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
@@ -419,7 +359,6 @@ for (const lang of langs) {
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
   </article>
-  ${entry.section === 'case' ? `<p class="back"><a href="${path(lang, 'cases')}">${esc(professional[lang].projects)} →</a></p>` : ''}
   ${shareBlock(lang, url(lang, entry.slug))}
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
     ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)} · ${prev.num}</small><em>${esc(prev.theme)}</em><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
@@ -463,7 +402,7 @@ for (const lang of langs) {
     <h1>${esc(t.title)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
-  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=cases.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
+  <section class="column-section" id="story"><h2 class="shelf-title">${esc(t.story)}</h2><p class="shelf-intro">${esc(t.storyIntro)}</p><p><a class="column-action" href="${path(lang, 'my-story')}">${esc(t.story)} →</a></p></section>
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
@@ -477,7 +416,6 @@ for (const lang of langs) {
     <h3 class="column-archive-heading">${esc(c.earlier)}</h3>
     <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>
   </section>
-  <section class="column-section" id="story"><h2 class="shelf-title">${esc(t.story)}</h2><p class="shelf-intro">${esc(t.storyIntro)}</p><p><a class="column-action" href="${path(lang, 'my-story')}">${esc(t.story)} →</a></p><p><a href="${path(lang, 'now')}">${esc(t.learning)} →</a></p></section>
   ${followBlock(lang)}
   ${supportBlock(lang)}
 </main>
