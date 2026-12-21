@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#a9c5e2" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
-    <meta name="description" content="Mari in Milan by Marina Ravliuk: digital innovation management, business strategy, personal journal, projects and a learning journey in Italy." />
-    <title>Mari in Milan | Marina Ravliuk · Digital Innovation Manager</title>
+    <meta name="description" content="Marina Ravliuk in Milan: digital innovation, business strategy, digital products, projects and a personal journal." />
+    <title>Marina Ravliuk | Digital Innovation Manager · Mari in Milan</title>
     <!-- localized-home-metadata -->
     <link rel="preload" href="assets/fonts/Manrope-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/theme.css?v=1" />
-    <link rel="stylesheet" href="footer.css?v=13" />
+    <link rel="stylesheet" href="footer.css?v=14" />
     <link rel="stylesheet" href="styles.css?v=33" />
       </head>
   <body>
@@ -140,16 +140,17 @@
 
         <section class="contact-section section-pad" id="contact">
           <img class="rav-contact-photo" src="assets/images/rav-gloves.jpg" alt="Marina Ravliuk" loading="lazy"><div class="contact-text">
-            <div class="section-kicker"><span>05</span><span data-i18n="contactKicker">A GOOD PLACE TO START</span></div>
-            <h2 data-i18n="contactTitle">Let’s discuss<br /><em>your next business challenge.</em></h2>
-            <p data-i18n="contactText">Are you improving a process, launching a digital product or exploring where technology can genuinely help? Tell me about your situation. We can start with one concrete problem and decide what makes sense together.</p>
-            <form id="project-form" class="contact-form" data-contact-form tabindex="-1" novalidate>
-              <div class="cf-quick cf-wide"><p class="cf-quick-intro" data-i18n="qIntro">Quick review in three clicks</p><fieldset class="cf-q"><legend data-i18n="qTaskLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_task" value="agent"><span data-i18n="qTask1">An AI agent or assistant</span></label><label class="cf-pill"><input type="radio" name="q_task" value="automation"><span data-i18n="qTask2">Automating a process</span></label><label class="cf-pill"><input type="radio" name="q_task" value="platform"><span data-i18n="qTask3">A platform or web app</span></label><label class="cf-pill"><input type="radio" name="q_task" value="assessment"><span data-i18n="qTask4">Start with a process review</span></label><label class="cf-pill"><input type="radio" name="q_task" value="unsure"><span data-i18n="qTask5">Not sure yet</span></label></div></fieldset><fieldset class="cf-q"><legend data-i18n="qPeopleLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_people" value="1"><span data-i18n="qPeople1">1</span></label><label class="cf-pill"><input type="radio" name="q_people" value="2-5"><span data-i18n="qPeople2">2–5</span></label><label class="cf-pill"><input type="radio" name="q_people" value="6+"><span data-i18n="qPeople3">6+</span></label></div></fieldset><fieldset class="cf-q"><legend data-i18n="qFreqLabel">?</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_freq" value="now"><span data-i18n="qFreq1">Now</span></label><label class="cf-pill"><input type="radio" name="q_freq" value="month"><span data-i18n="qFreq2">Within a month</span></label><label class="cf-pill"><input type="radio" name="q_freq" value="exploring"><span data-i18n="qFreq3">Just exploring</span></label></div></fieldset></div>
+            <div class="section-kicker"><span data-i18n="contactKicker">LET’S TALK</span></div>
+            <h2 data-i18n="contactTitle">Let’s find out<br /><em>what makes sense.</em></h2>
+            <p data-i18n="contactText">Have a business challenge, a digital project or an idea for collaboration? Tell me a little about it. We’ll see where I can help.</p>
+            <form id="project-form" class="contact-form" method="post" action="/api/contact" data-contact-form tabindex="-1" novalidate>
+              <input type="hidden" name="form_version" value="2">
+              <fieldset class="cf-q cf-wide"><legend data-i18n="qTaskLabel">What would you like to discuss? (optional)</legend><div class="cf-pills"><label class="cf-pill"><input type="radio" name="q_task" value="assessment"><span data-i18n="qTask1">Business processes & strategy</span></label><label class="cf-pill"><input type="radio" name="q_task" value="platform"><span data-i18n="qTask2">Digital product or website</span></label><label class="cf-pill"><input type="radio" name="q_task" value="automation"><span data-i18n="qTask3">Automation & AI</span></label><label class="cf-pill"><input type="radio" name="q_task" value="care"><span data-i18n="qTask4">Implementation & support</span></label><label class="cf-pill"><input type="radio" name="q_task" value="collaboration"><span data-i18n="qTask5">Collaboration</span></label><label class="cf-pill"><input type="radio" name="q_task" value="unsure"><span data-i18n="qTask6">Something else</span></label></div></fieldset>
               <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" required maxlength="120"></label>
               <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-              <label class="cf-wide"><span data-i18n="formMessage">What takes too much time?</span><textarea name="message" rows="4" maxlength="4000"></textarea></label>
+              <label class="cf-wide"><span data-i18n="formMessage">Tell me a little about your idea or task</span><textarea name="message" rows="4" maxlength="4000" required></textarea></label>
               <input class="cf-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <div class="cf-row"><button class="button button-light" type="submit"><span data-i18n="formSend">Send</span><span aria-hidden="true">↗</span></button><a class="cf-wa" href="https://wa.me/393514635461" target="_blank" rel="noopener noreferrer" data-i18n="formOr">or write on WhatsApp</a></div>
+              <div class="cf-row"><button class="button button-light" type="submit"><span data-i18n="formSend">Send message</span><span aria-hidden="true">↗</span></button><a class="cf-wa" href="https://wa.me/393514635461" target="_blank" rel="noopener noreferrer" data-i18n="formOr">or message me on WhatsApp</a></div>
               <p class="cf-status" role="status" aria-live="polite"></p>
             </form>
           </div>
@@ -160,15 +161,15 @@
       <footer class="mini-foot">
         <div class="mf-row">
           <p class="mf-sign"><a class="mf-mark" href="#top">MARI IN <em>Milan</em></a><span><span data-i18n="footerLine">From Milan, with love,</span> <span data-i18n="footerSign">Marina</span></span></p>
-          <nav class="mf-nav" aria-label="Site"><a href="#services" data-i18n="navServices">Services</a><a href="/journal" data-diary-path data-i18n="journalTitle">Journal</a><a href="/cases" data-cases-path data-i18n="navWork">Projects</a><a href="/now" data-now-path data-i18n="navNow">Learning</a></nav>
+          <nav class="mf-nav" aria-label="Site"><a href="#services" data-i18n="navServices">Services</a><a href="/cases" data-cases-path data-i18n="navWork">Projects</a><a href="/journal" data-diary-path data-i18n="journalTitle">Journal</a><a href="/my-story" data-story-entry data-i18n="footerStory">My story</a><a href="/now" data-now-path data-i18n="navNow">Learning</a><a href="#project-form" data-i18n="footerContact">Contact</a></nav>
           <nav class="mf-social" aria-label="Social"><a href="https://www.instagram.com/marinaravvv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg></a><a href="https://www.threads.com/@marinaravvv" target="_blank" rel="noopener noreferrer" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 11.2c-.3-3-2.2-4.6-5.1-4.6-3.2 0-5.3 2.3-5.3 5.6 0 3.4 2.1 5.7 5.4 5.7 2.6 0 4.6-1.4 4.6-3.6 0-2-1.6-3.1-4-3.1-1.9 0-3.1.9-3.1 2.2 0 1.2 1 2 2.4 2 2.2 0 3.3-1.6 3.3-4.4"/></svg></a><a href="https://www.linkedin.com/in/marina-rav-609504b9/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16"/></svg></a><a href="https://wa.me/393514635461" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.9A8 8 0 1 1 8.6 18.6l-4.1.9Z"/><path d="M9.2 8.6c.2-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .7-.5.9-.6.3-1.6.5-3.4-.4a9 9 0 0 1-3.6-3.6c-.9-1.8-.7-2.8-.4-3.3Z"/></svg></a><a href="mailto:info@marinaravliuk.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></nav>
         </div>
         <p class="mf-copy">© 2026 Marina Ravliuk</p>
       </footer>
     </div>
-    <script src="site-language.js?v=2" defer></script><script src="main.js?v=20261221f" defer></script>
+    <script src="site-language.js?v=2" defer></script><script src="main.js?v=20261221g" defer></script>
     <script src="diary-home.js?v=20261221f" defer></script>
-      <script src="contact-form.js?v=2" defer></script>
+      <script src="contact-form.js?v=3" defer></script>
       
       
       <script src="/web-analytics.js" defer></script>

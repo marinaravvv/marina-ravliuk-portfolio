@@ -1,18 +1,13 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { siteMeta } from './site-meta.mjs';
 
 // Cloudflare Pages serves these static HTML shells at /ua, /en, and /it.
 // React supplies the page; search crawlers can read localized SEO metadata
 // without waiting for the JavaScript bundle to execute.
 const root = process.cwd();
-const content = await readFile(resolve(root, 'src/content.ts'), 'utf8');
 const builtHTML = await readFile(resolve(root, 'dist/index.html'), 'utf8');
-const matches = [...content.matchAll(/metaTitle: '([^']+)', metaDescription: '([^']+)'/g)];
-if (matches.length !== 3) throw new Error('Expected metadata for UA, EN and IT in src/content.ts');
-const meta = Object.fromEntries(['ua', 'en', 'it'].map((lang, i) =>
-  [lang, { title: matches[i][1], description: matches[i][2] }]
-));
-meta.ru = { title: 'Marina Ravliuk | AI-агенты, автоматизация и цифровые системы', description: 'Марина Равлюк, независимая разработчица AI-агентов и автоматизаций. AI-агенты, автоматизация бизнес-процессов, API-интеграции и дневник о технологиях и людях.' };
+const meta = { ua: siteMeta.uk, en: siteMeta.en, it: siteMeta.it, ru: siteMeta.ru };
 
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function substitute(html, pattern, value, label) {

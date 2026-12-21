@@ -5,7 +5,7 @@
 .mf-mark{font:800 clamp(26px,3.2vw,38px)/1 Montserrat,Arial,sans-serif;letter-spacing:-.03em;color:#302219;text-decoration:none}
 .mf-mark em{font:italic 400 1.08em/1 Playfair,Georgia,serif;letter-spacing:-.02em;color:#365774}
 .mf-sign > span{font:italic 400 clamp(15px,1.5vw,17px)/1.4 Playfair,Georgia,serif;color:#4a3428}
-.mf-nav{display:flex;gap:22px;font-size:13px;letter-spacing:.04em}
+.mf-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 22px;font-size:13px;letter-spacing:.04em}
 .mf-nav a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
 .mf-nav a:hover{border-bottom-color:#a9c5e2}
 .mf-social{display:flex;gap:6px}
@@ -35,3 +35,6 @@ body:has(.float-support) .mini-foot{padding-bottom:calc(72px + env(safe-area-ins
 :lang(en) .mf-sign > span{quotes:"“" "”"}
 .mf-sign > span::before{content:open-quote}
 .mf-sign > span::after{content:close-quote}
+
+.mf-support{font-size:12px;color:inherit;text-underline-offset:3px}
+.mf-social{flex-wrap:wrap;justify-content:center}

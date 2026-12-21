@@ -88,15 +88,15 @@ translations.ru = {
 };
 
 translations.en.languageLabel = "Language";
-translations.en.pageTitle = "Marina Ravliuk: AI Agents & Automation Developer";
-translations.en.metaDescription = "Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer based in Milan, Italy.";
+translations.en.pageTitle = "Marina Ravliuk | Digital Innovation Manager · Mari in Milan";
+translations.en.metaDescription = "Marina Ravliuk in Milan: digital innovation, business strategy, digital products, projects and a personal journal.";
 translations.it.languageLabel = "Lingua";
-translations.it.pageTitle = "Marina Ravliuk: Agenti AI e automazioni";
-translations.it.metaDescription = "Marina Ravliuk, sviluppatrice indipendente a Milano. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali.";
-translations.uk.pageTitle = "Marina Ravliuk: AI Agents та автоматизація";
-translations.uk.metaDescription = "Марина Равлюк, незалежна розробниця з Мілана. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи.";
-translations.ru.pageTitle = "Marina Ravliuk: AI Agents и автоматизация";
-translations.ru.metaDescription = "Марина Равлюк, независимая разработчица из Милана. Создаю ИИ-агентов и цифровые системы, автоматизирую бизнес-процессы.";
+translations.it.pageTitle = "Marina Ravliuk | Digital Innovation Manager · Mari in Milan";
+translations.it.metaDescription = "Marina Ravliuk a Milano: innovazione digitale, strategia aziendale, prodotti digitali, progetti e diario personale.";
+translations.uk.pageTitle = "Марина Равлюк | Digital Innovation Manager · Mari in Milan";
+translations.uk.metaDescription = "Марина Равлюк у Мілані: цифрові інновації, бізнес-стратегія, цифрові продукти, проєкти й особистий щоденник.";
+translations.ru.pageTitle = "Марина Равлюк | Digital Innovation Manager · Mari in Milan";
+translations.ru.metaDescription = "Марина Равлюк в Милане: цифровые инновации, бизнес-стратегия, цифровые продукты, проекты и личный дневник.";
 
 Object.assign(translations.en, {
   navAbout: "About", heroSecondary: "Get to know me", scrollCue: "SCROLL TO EXPLORE ↓", roleShort: "AI AGENTS · AUTOMATION",
@@ -479,6 +479,11 @@ Object.assign(translations.en,{"navJournal":"Journal","journalTitle":"Journal","
 Object.assign(translations.it,{"navJournal":"Diario","journalTitle":"Diario","heroSecondary":"Leggi il diario","journalIntro":"Sono Marina. Vivo a Milano, studio molto e sono curiosa di capire le persone, il business e la tecnologia. Qui scrivo di quello che mi è successo e delle domande che mi pongo oggi. Con curiosità, a volte con ironia e senza pretendere di avere tutte le risposte.","startHere":"Da dove iniziare","startK1":"La mia storia","startK2":"Vita in Italia","startK3":"Rubrica","startT1":"E io, cosa volevo diventare davvero?","startT2":"Due valigie e una città che non era nei piani","startT3":"Il silenzio dopo il prezzo"});
 Object.assign(translations.ru,{"navJournal":"Дневник","journalTitle":"Дневник","heroSecondary":"Читать дневник","journalIntro":"Я Марина. Живу в Милане, много учусь, интересуюсь людьми, бизнесом и технологиями. Здесь пишу о том, что со мной происходило, и о том, над чем думаю сейчас. С любопытством, иногда с юмором и без готовых ответов на всё.","startHere":"С чего начать","startK1":"Моя история","startK2":"Жизнь в Италии","startK3":"Колонка","startT1":"А кем я хотела стать на самом деле?","startT2":"Два чемодана и город, которого не было в планах","startT3":"Тишина после цены"});
 
+Object.assign(translations.en,{"contactKicker":"LET’S TALK","contactTitle":"Let’s find out<br /><em>what makes sense.</em>","contactText":"Have a business challenge, a digital project or an idea for collaboration? Tell me a little about it. We’ll see where I can help.","qTaskLabel":"What would you like to discuss? (optional)","qTask1":"Business processes & strategy","qTask2":"Digital product or website","qTask3":"Automation & AI","qTask4":"Implementation & support","qTask5":"Collaboration","qTask6":"Something else","formName":"Name","formEmail":"Email","formMessage":"Tell me a little about your idea or task","formInvalid":"Please enter your name, a valid email and a short message.","formPending":"Sending…","formSend":"Send message","formOk":"Thank you! Your message has been sent.","formErr":"The message couldn’t be sent. Please try again or email me directly.","formOr":"or message me on WhatsApp","footerStory":"My story","footerContact":"Contact","footerLine":"From Milan, with love,","footerSign":"Marina"});
+Object.assign(translations.uk,{"contactKicker":"ДАВАЙ ПОГОВОРИМО","contactTitle":"Давай розберемося,<br /><em>що можна зробити.</em>","contactText":"Маєш бізнес-завдання, цифровий проєкт чи ідею для співпраці? Розкажи трохи про неї. Подивимося, чим я можу допомогти.","qTaskLabel":"Про що хочеш поговорити? (необов’язково)","qTask1":"Бізнес-процеси та стратегія","qTask2":"Цифровий продукт або сайт","qTask3":"Автоматизація та AI","qTask4":"Впровадження та супровід","qTask5":"Співпраця","qTask6":"Щось інше","formName":"Ім’я","formEmail":"Email","formMessage":"Розкажи трохи про свою ідею або завдання","formInvalid":"Вкажи ім’я, дійсну електронну адресу та додай коротке повідомлення.","formPending":"Надсилаю…","formSend":"Надіслати повідомлення","formOk":"Дякую! Повідомлення надіслано.","formErr":"Не вдалося надіслати повідомлення. Спробуй ще раз або напиши мені на email.","formOr":"або напиши мені у WhatsApp","footerStory":"Моя історія","footerContact":"Контакти","footerLine":"З Мілана, з любов’ю,","footerSign":"Марина"});
+Object.assign(translations.it,{"contactKicker":"PARLIAMONE","contactTitle":"Capiamo insieme<br /><em>cosa si può fare.</em>","contactText":"Hai una sfida aziendale, un progetto digitale o un’idea di collaborazione? Raccontami qualcosa. Vediamo come posso aiutarti.","qTaskLabel":"Di cosa vorresti parlare? (facoltativo)","qTask1":"Processi e strategia aziendale","qTask2":"Prodotto digitale o sito web","qTask3":"Automazione e AI","qTask4":"Implementazione e supporto","qTask5":"Collaborazione","qTask6":"Altro","formName":"Nome","formEmail":"Email","formMessage":"Raccontami la tua idea o esigenza","formInvalid":"Inserisci il tuo nome, un’email valida e un breve messaggio.","formPending":"Invio in corso…","formSend":"Invia messaggio","formOk":"Grazie! Il tuo messaggio è stato inviato.","formErr":"Non è stato possibile inviare il messaggio. Riprova o scrivimi via email.","formOr":"oppure scrivimi su WhatsApp","footerStory":"La mia storia","footerContact":"Contatti","footerLine":"Da Milano, con amore,","footerSign":"Marina"});
+Object.assign(translations.ru,{"contactKicker":"ДАВАЙ ПОГОВОРИМ","contactTitle":"Давай разберёмся,<br /><em>что можно сделать.</em>","contactText":"Есть бизнес-задача, цифровой проект или идея для сотрудничества? Расскажи немного об этом. Посмотрим, чем я могу помочь.","qTaskLabel":"О чём хочешь поговорить? (необязательно)","qTask1":"Бизнес-процессы и стратегия","qTask2":"Цифровой продукт или сайт","qTask3":"Автоматизация и AI","qTask4":"Внедрение и поддержка","qTask5":"Сотрудничество","qTask6":"Что-то другое","formName":"Имя","formEmail":"Email","formMessage":"Расскажи о своей идее или задаче","formInvalid":"Укажи имя, действующий email и добавь короткое сообщение.","formPending":"Отправляю…","formSend":"Отправить сообщение","formOk":"Спасибо! Сообщение отправлено.","formErr":"Не удалось отправить сообщение. Попробуй ещё раз или напиши мне на email.","formOr":"или напиши мне в WhatsApp","footerStory":"Моя история","footerContact":"Контакты","footerLine":"Из Милана, с любовью,","footerSign":"Марина"});
+
 function setLanguage(language) {
   const copy = translations[language] || translations.en;
   document.documentElement.lang = language;
@@ -491,9 +496,9 @@ function setLanguage(language) {
     if (value) element.setAttribute("aria-label", value);
   });
   languageSelect.value = language;
-  const storyEntry = document.querySelector("[data-story-entry]");
+  
   const diaryRoot = language === "uk" ? "" : "/" + language;
-  if (storyEntry) storyEntry.href = diaryRoot + "/my-story";
+  document.querySelectorAll("[data-story-entry]").forEach(link => { link.href = diaryRoot + "/my-story"; });
   document.querySelectorAll("a[data-diary-path]").forEach((link) => {
     link.href = diaryRoot + "/journal";
   });
@@ -517,8 +522,14 @@ function setLanguage(language) {
       link.href = samePage + target.hash;
     }
   });
-  document.title = copy.pageTitle || translations.en.pageTitle;
-  document.querySelector('meta[name="description"]').content = copy.metaDescription || translations.en.metaDescription;
+  let metadata = null;
+  try { metadata = JSON.parse(document.getElementById('home-meta')?.textContent || '{}')[language]; } catch {}
+  const title = metadata?.title || copy.pageTitle || translations.en.pageTitle;
+  const description = metadata?.description || copy.metaDescription || translations.en.metaDescription;
+  document.title = title;
+  for (const [selector,value] of [['meta[name="description"]',description],['meta[property="og:title"]',title],['meta[property="og:description"]',description],['meta[name="twitter:title"]',title],['meta[name="twitter:description"]',description]]) {
+    const tag = document.querySelector(selector); if (tag) tag.content = value;
+  }
 }
 
 languageSelect.addEventListener("change", (event) => {

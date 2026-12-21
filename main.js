@@ -66,15 +66,15 @@ translations.ru = {
 };
 
 translations.en.languageLabel = "Language";
-translations.en.pageTitle = "Marina Ravliuk — AI Agents & Automation Developer";
-translations.en.metaDescription = "Independent AI Agents & Automation Developer in Milan. AI agents, business automation, API integrations and AI systems development and care.";
+translations.en.pageTitle = "Marina Ravliuk | Digital Innovation Manager · Mari in Milan";
+translations.en.metaDescription = "Marina Ravliuk in Milan: digital innovation, business strategy, digital products, projects and a personal journal.";
 translations.it.languageLabel = "Lingua";
-translations.it.pageTitle = "Marina Ravliuk — Agenti AI e automazioni";
-translations.it.metaDescription = "Sviluppatrice indipendente di agenti AI e automazioni a Milano. Agenti AI, automazione aziendale, integrazioni API e sviluppo e supporto di sistemi AI.";
-translations.uk.pageTitle = "Marina Ravliuk — AI Agents та автоматизація";
-translations.uk.metaDescription = "Незалежна розробниця AI Agents та автоматизацій у Мілані. AI-агенти, автоматизація бізнесу, API-інтеграції та розробка й підтримка AI-систем.";
-translations.ru.pageTitle = "Marina Ravliuk — AI Agents и автоматизация";
-translations.ru.metaDescription = "Независимая разработчица AI-агентов и автоматизаций в Милане. AI-агенты, автоматизация бизнес-процессов, интеграции API, разработка и поддержка AI-систем.";
+translations.it.pageTitle = "Marina Ravliuk | Digital Innovation Manager · Mari in Milan";
+translations.it.metaDescription = "Marina Ravliuk a Milano: innovazione digitale, strategia aziendale, prodotti digitali, progetti e diario personale.";
+translations.uk.pageTitle = "Марина Равлюк | Digital Innovation Manager · Mari in Milan";
+translations.uk.metaDescription = "Марина Равлюк у Мілані: цифрові інновації, бізнес-стратегія, цифрові продукти, проєкти й особистий щоденник.";
+translations.ru.pageTitle = "Марина Равлюк | Digital Innovation Manager · Mari in Milan";
+translations.ru.metaDescription = "Марина Равлюк в Милане: цифровые инновации, бизнес-стратегия, цифровые продукты, проекты и личный дневник.";
 
 Object.assign(translations.en, {
   navAbout: "About", heroSecondary: "Get to know me", scrollCue: "SCROLL TO EXPLORE ↓", roleShort: "AI AGENTS · AUTOMATION",

@@ -1,4 +1,5 @@
 import { writeFile } from 'node:fs/promises';
+import { renderFooter } from './shared-footer.mjs';
 
 // "Now learning" page: what Marina is studying right now. Update `updated` and the lists once a month.
 const origin = 'https://marinaravliuk.com';
@@ -52,7 +53,7 @@ const pages = {
   "uk": {
     "path": "",
     "homePath": "/ua/",
-    "diary": "Журнал",
+    "diary": "Щоденник",
     "work": "Працювати зі мною",
     "follow": "Як іде навчання, пишу в журналі",
     "whyTitle": "Навіщо",
@@ -95,7 +96,7 @@ const pages = {
   "it": {
     "path": "/it",
     "homePath": "/it/",
-    "diary": "Journal",
+    "diary": "Diario",
     "work": "Lavora con me",
     "follow": "Racconto come va nel mio journal",
     "whyTitle": "Perché",
@@ -138,7 +139,7 @@ const pages = {
   "ru": {
     "path": "/ru",
     "homePath": "/ru/",
-    "diary": "Журнал",
+    "diary": "Дневник",
     "work": "Работать со мной",
     "follow": "О том, как идёт учёба, пишу в журнале",
     "whyTitle": "Зачем",
@@ -217,7 +218,7 @@ ${alternates}
 <meta property="og:url" content="${canonical}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="stylesheet" href="/theme.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=13">
+<link rel="stylesheet" href="/footer.css?v=14">
 <link rel="stylesheet" href="/diary.css?v=18">
 <style>${css}</style>
 <script src="/web-analytics.js" defer></script>
@@ -241,6 +242,7 @@ ${items}
   <section class="now-block"><h2>${esc(page.roadTitle)}</h2><ol class="now-road">${road}</ol></section>
   <a class="now-follow" href="${page.path}/journal">${esc(page.follow)} →</a>
 </main>
+${renderFooter(lang)}
 </body>
 </html>
 `;

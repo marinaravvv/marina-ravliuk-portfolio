@@ -2,6 +2,7 @@
 // Not linked from navigation and not indexed: Marina sends the link to clients herself.
 // Submissions go to /api/review and arrive by email; nothing is published automatically.
 import { writeFile, mkdir } from 'node:fs/promises';
+import { renderFooter } from './shared-footer.mjs';
 
 const langs = ['uk', 'en', 'it', 'ru'];
 const prefix = { uk: '', en: '/en', it: '/it', ru: '/ru' };
@@ -97,7 +98,7 @@ for (const lang of langs) {
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <meta name="theme-color" content="#a9c5e2">
 <link rel="stylesheet" href="/theme.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=13">
+<link rel="stylesheet" href="/footer.css?v=14">
 <link rel="stylesheet" href="/diary.css?v=18">
 <style>${css}</style>
 </head>
@@ -132,12 +133,7 @@ for (const lang of langs) {
     <p class="rv-status" role="status" aria-live="polite"></p>
   </form>
 </main>
-<footer class="mini-foot">
-  <div class="mf-row">
-    <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARI IN <em>Milan</em></a></p>
-  </div>
-  <p class="mf-copy">© ${new Date().getFullYear()} Marina Ravliuk</p>
-</footer>
+${renderFooter(lang)}
 <script>
 (() => {
   const form = document.querySelector('[data-review-form]');
