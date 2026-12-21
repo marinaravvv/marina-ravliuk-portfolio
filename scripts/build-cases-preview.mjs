@@ -30,6 +30,10 @@ Object.assign(pages.en, {"intro":"These projects show my practical experience wi
 Object.assign(pages.uk, {"intro":"Ці проєкти показують мій практичний досвід роботи з бізнес-процесами, цифровими продуктами й технологіями. Клієнтські проєкти та власні експерименти подано окремо, з реальними роботами й результатами, а не гіпотетичними досягненнями клієнтів.","next":"Мій наступний етап — бізнес-стратегія та цифрові інновації. Готуюся до вступу на магістратуру в Мілані й планую публікувати самостійні бізнес-дослідження, чітко відокремлені від клієнтських проєктів.","research":"Бізнес-дослідження · навчання в процесі","researchText":"Планую досліджувати, як компанії створюють цінність, покращують шлях клієнта, управляють операціями та впроваджують технології. Це будуть самостійні навчальні роботи, а не клієнтські проєкти чи заяви про виміряні результати."});
 Object.assign(pages.it, {"intro":"Questi progetti mostrano la mia esperienza pratica con processi aziendali, prodotti digitali e tecnologia. I progetti per clienti e i miei esperimenti sono presentati separatamente, con lavori e risultati reali.","next":"Il mio prossimo capitolo riguarda la strategia aziendale e l’innovazione digitale. Mi preparo a candidarmi a una laurea magistrale a Milano e intendo pubblicare analisi aziendali indipendenti, distinte dai progetti commissionati.","research":"Ricerca aziendale · percorso di studio","researchText":"Intendo studiare come le aziende creano valore, migliorano il percorso del cliente, gestiscono le operazioni e adottano tecnologie. Saranno esercizi indipendenti, non incarichi per clienti né affermazioni di risultati misurati."});
 Object.assign(pages.ru, {"intro":"Эти проекты показывают мой практический опыт работы с бизнес-процессами, цифровыми продуктами и технологиями. Клиентские проекты и собственные эксперименты представлены отдельно, с реальными работами и результатами.","next":"Мой следующий этап — бизнес-стратегия и цифровые инновации. Готовлюсь к поступлению в магистратуру в Милане и планирую публиковать самостоятельные бизнес-исследования, отдельно от клиентских проектов.","research":"Бизнес-исследования · обучение в процессе","researchText":"Планирую изучать, как компании создают ценность, улучшают путь клиента, управляют операциями и внедряют технологии. Это будут самостоятельные учебные работы, а не клиентские проекты или заявления об измеренных результатах."});
+pages.uk.title = "Проєкти та дослідження";
+pages.en.title = "Projects & research";
+pages.it.title = "Progetti e ricerca";
+pages.ru.title = "Проекты и исследования";
 const leadDemo = {
   "uk": {
     "label": "ВЛАСНА ДЕМОНСТРАЦІЯ · AI AUTOMATION",
@@ -172,12 +176,12 @@ for (const [lang, page] of Object.entries(pages)) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(page.title)} | Marina Ravliuk</title>
+<title>${esc(page.title)} | Mari in Milan</title>
 <meta name="description" content="${esc(page.desc)}">
 <link rel="canonical" href="${canonical}">
 ${alternates}
 <meta property="og:type" content="website">
-<meta property="og:title" content="${esc(page.title)} | Marina Ravliuk">
+<meta property="og:title" content="${esc(page.title)} | Mari in Milan">
 <meta property="og:description" content="${esc(page.desc)}">
 <meta property="og:url" content="${canonical}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
@@ -190,7 +194,7 @@ ${alternates}
 </head>
 <body>
 <header class="topbar">
-  <a class="wordmark" href="${page.homePath}">MARINA <span>RAVLIUK</span></a>
+  <a class="wordmark" href="${page.homePath}">MARI IN <span>MILAN</span></a>
   <nav class="topnav"><a href="${page.path}/journal">${esc(page.diary)}</a><a href="${page.homePath}#services">${esc(page.work)}</a></nav>
   <nav class="langs" aria-label="Language">${languageLinks}</nav>
 </header>

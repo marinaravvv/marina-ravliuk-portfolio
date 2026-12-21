@@ -34,7 +34,7 @@ Anche se all'inizio era diverso. Ero come un agnellino che per tanto tempo aveva
 
 ## Dieci anni e un anno
 
-Per dieci anni ho cresciuto mia figlia, costruito un'attività, attraversato un divorzio, la guerra, un trasferimento a Milano con due valigie, e ho ricominciato. Oggi creo agenti AI per le aziende, e dichiaro il 2027 il mio anno di studio. Torno all'università, e questa volta non perché sia più tranquillo, ma perché ho scelto io chi voglio diventare: una persona che costruisce sistemi tecnologici e guida i team che li creano.
+Per dieci anni ho cresciuto mia figlia, costruito un’attività, attraversato un divorzio, la guerra, un trasferimento a Milano con due valigie, e ho ricominciato. Oggi lavoro con l’AI e le soluzioni digitali per le aziende, e dichiaro il 2027 il mio anno di studio e identità. Mi preparo a candidarmi all’università perché questa volta ho scelto io la mia direzione: gestione dell’innovazione digitale, strategia aziendale e sviluppo delle organizzazioni.
 
 Sartre scriveva che l'uomo è condannato a essere libero, perché anche rinunciare a scegliere è una scelta. Mi ci sono voluti dieci anni per smettere di vivere questa libertà come una condanna e cominciare a usarla come uno strumento. Il piano di mia madre non era un errore. Era semplicemente scritto per un'altra persona, e gli sono grata almeno per questo: percorrendo quella strada, ho capito con precisione cosa non voglio.
 

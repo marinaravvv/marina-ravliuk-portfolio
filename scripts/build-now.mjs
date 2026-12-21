@@ -207,12 +207,12 @@ for (const [lang, page] of Object.entries(pages)) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(page.title)} | Marina Ravliuk</title>
+<title>${esc(page.title)} | Mari in Milan</title>
 <meta name="description" content="${esc(page.desc)}">
 <link rel="canonical" href="${canonical}">
 ${alternates}
 <meta property="og:type" content="website">
-<meta property="og:title" content="${esc(page.title)} | Marina Ravliuk">
+<meta property="og:title" content="${esc(page.title)} | Mari in Milan">
 <meta property="og:description" content="${esc(page.desc)}">
 <meta property="og:url" content="${canonical}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
@@ -224,7 +224,7 @@ ${alternates}
 </head>
 <body>
 <header class="topbar">
-  <a class="wordmark" href="${page.homePath}">MARINA <span>RAVLIUK</span></a>
+  <a class="wordmark" href="${page.homePath}">MARI IN <span>MILAN</span></a>
   <nav class="topnav"><a href="${page.path}/journal">${esc(page.diary)}</a><a href="${page.homePath}#services">${esc(page.work)}</a></nav>
   <nav class="langs" aria-label="Language">${languageLinks}</nav>
 </header>

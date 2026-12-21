@@ -3,10 +3,10 @@ await cp('editorial', 'dist', { recursive: true });
 const home = await readFile('dist/index.html', 'utf8');
 const origin = 'https://marinaravliuk.com';
 const pages = {
-  en: ["en","Marina Ravliuk | Digital Innovation Manager","Marina Ravliuk in Milan. Entrepreneurship, business strategy, digital innovation, current digital projects and a personal learning journey."],
-  ua: ["uk","Марина Равлюк | Digital Innovation Manager","Марина Равлюк у Мілані. Підприємництво, бізнес-стратегія, цифрові інновації, поточні цифрові проєкти та особистий шлях навчання."],
-  it: ["it","Marina Ravliuk | Digital Innovation Manager","Marina Ravliuk a Milano. Imprenditoria, strategia aziendale, innovazione digitale, progetti digitali e un percorso personale di studio."],
-  ru: ["ru","Марина Равлюк | Digital Innovation Manager","Марина Равлюк в Милане. Предпринимательство, бизнес-стратегия, цифровые инновации, текущие цифровые проекты и личный путь учёбы."],
+  en: ["en","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan by Marina Ravliuk: digital innovation management, business strategy, personal diary, projects and a learning journey in Italy."],
+  ua: ["uk","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan від Марини Равлюк: управління цифровими інноваціями, бізнес-стратегія, особистий щоденник, проєкти й навчання в Італії."],
+  it: ["it","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan di Marina Ravliuk: gestione dell’innovazione digitale, strategia aziendale, diario personale, progetti e studio in Italia."],
+  ru: ["ru","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan от Марины Равлюк: управление цифровыми инновациями, бизнес-стратегия, личный дневник, проекты и учёба в Италии."],
 };
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const alternates = Object.entries(pages).map(([route, [lang]]) =>
@@ -19,6 +19,7 @@ for (const route of ['', ...Object.keys(pages)]) {
     '<link rel="canonical" href="' + url + '">',
     ...alternates,
     '<meta property="og:type" content="website">',
+    '<meta property="og:site_name" content="Mari in Milan">',
     '<meta property="og:url" content="' + url + '">',
     '<meta property="og:title" content="' + escape(title) + '">',
     '<meta property="og:description" content="' + escape(description) + '">',
@@ -31,7 +32,7 @@ for (const route of ['', ...Object.keys(pages)]) {
         '@type': 'Person',
         '@id': origin + '/#marina-ravliuk',
         name: lang === 'uk' || lang === 'ru' ? 'Марина Равлюк' : 'Marina Ravliuk',
-        alternateName: ['Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
+        alternateName: ['Mari in Milan', 'Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
         url: origin + '/',
         sameAs: ['https://www.instagram.com/marinaravvv/', 'https://www.threads.com/@marinaravvv', 'https://www.linkedin.com/in/marina-rav-609504b9/'],
         knowsAbout: ['Entrepreneurship', 'Business Strategy', 'Digital Innovation', 'Business Automation'],
