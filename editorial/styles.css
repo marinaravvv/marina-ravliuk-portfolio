@@ -520,17 +520,7 @@ button,input,textarea,select{font-family:var(--sans)}
 .service-item{transition:background .3s}
 .service-item:hover{background:rgba(246,242,234,.35)}
 @media(prefers-reduced-motion:reduce){.js-motion .rv{opacity:1!important;transform:none!important}}
-
-/* Hero: one photo, copy on the white wall */
-.rav-cover{display:block;min-height:0;background:#fbfbfb}
-.rav-cover-photo{width:100%;height:auto;aspect-ratio:1376/768;max-height:none;object-fit:cover;object-position:center;mix-blend-mode:normal}
-.rav-cover h1{color:#302219;opacity:.9}
-.rav-cover-copy{position:absolute;top:clamp(28px,7%,90px);right:3.5%;width:min(40%,560px);padding:0}
-.rav-cover-title{font-size:clamp(28px,3.3vw,56px)}
-.rav-cover-links{margin-top:clamp(18px,2.4vw,34px)}
-@media(max-width:720px){
-  .rav-cover{background:#fbfbfb}
-  .rav-cover-photo{aspect-ratio:1/1;object-fit:cover;object-position:28% 30%}
-  .rav-cover-copy{position:relative;top:auto;right:auto;width:auto;padding:24px;background:#fbfbfb}
-}
-.rav-cover h1{top:44%;left:2.5%;font-size:clamp(26px,4.2vw,70px)}
+#services .approach-quote{margin-top:clamp(56px,8vw,110px)}
+.about-story{margin:18px 0 0}
+.about-story a{color:var(--brown);font-size:15px;text-decoration:underline;text-decoration-color:rgba(48,34,25,.4);text-underline-offset:4px}
+.about-story a:hover{text-decoration-color:currentColor}

@@ -59,9 +59,8 @@ for (const route of ['', ...Object.keys(pages)]) {
 }
 
 await import('./build-cases-preview.mjs');
-await import('./build-now.mjs');
 
 // Include public portfolio and learning pages in the sitemap alongside the home and editorial pages.
 const sitemap = await readFile('dist/sitemap.xml','utf8');
-const mainRoutes = ['', '/en', '/it', '/ru'].flatMap(prefix => ['cases','now'].map(slug => origin + prefix + '/' + slug));
+const mainRoutes = ['', '/en', '/it', '/ru'].flatMap(prefix => ['cases'].map(slug => origin + prefix + '/' + slug));
 await writeFile('dist/sitemap.xml',sitemap.replace('</urlset>',mainRoutes.filter(url => !sitemap.includes('<loc>'+url+'</loc>')).map(url => '  <url><loc>'+url+'</loc></url>').join('\n')+'\n</urlset>'));
