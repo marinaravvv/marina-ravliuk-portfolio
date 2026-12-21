@@ -6,78 +6,178 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const labels = { uk: 'UA', en: 'EN', it: 'IT', ru: 'RU' };
 
 const pages = {
-  uk: {
-    path: '', homePath: '/ua/', diary: 'Щоденник', work: 'Працювати зі мною',
-    title: 'Зараз вчуся',
-    desc: '2027 рік навчання Марини Равлюк: технічні основи AI-систем, італійська і повернення до університету в Мілані.',
-    intro: '10 років я ростила доньку і будувала бізнес. 2027 стає моїм роком навчання: технічна база, університет і нова роль. Сторінка оновлюється раз на місяць.',
-    updated: 'Оновлено 9 грудня 2026',
-    whyTitle: 'Навіщо',
-    why: 'Я вже будую AI-агентів для бізнесу. Тепер хочу глибоко розуміти, як вони влаштовані всередині, і вести команди, які їх створюють.',
-    nowTitle: 'Цього сезону',
-    now: [
-      ['Технічні основи', 'Як працюють API, ключі та вебхуки. Python двічі на тиждень. Правило: не запускаю код, який не можу пояснити.'],
-      ['Італійська', 'Тричі на тиждень, з фокусом на роботу.'],
-      ['Університет', 'Готуюся повернутися до університету в Мілані. Подробиці розповім, коли подам документи.'],
+  "en": {
+    "path": "/en",
+    "homePath": "/en/",
+    "diary": "Diary",
+    "work": "Work with me",
+    "follow": "I write about how it is going in my diary",
+    "whyTitle": "Why",
+    "title": "2027: a year of learning & identity",
+    "desc": "Marina Ravliuk’s preparation for management and digital innovation studies in Milan: business fundamentals, languages and independent research.",
+    "intro": "After building and selling my own business, I want to understand the foundations behind business decisions. 2027 is a year of learning and finding my next professional direction.",
+    "updated": "Updated 21 December 2026",
+    "why": "I am preparing to apply for Management of Innovation and Entrepreneurship at the University of Milan. My intended specialisation is Digital Innovation. Admission is not yet confirmed. My goal is to connect business knowledge, technology and the ability to lead change.",
+    "nowTitle": "My preparation plan",
+    "now": [
+      [
+        "Financial accounting & economics",
+        "Understand how a business earns, spends and creates value. Read financial statements and learn basic economic concepts."
+      ],
+      [
+        "Management & strategy",
+        "Learn how organisations work, make decisions, lead teams and compete."
+      ],
+      [
+        "Marketing & statistics",
+        "Understand customers, market research and how to interpret data rather than guess."
+      ],
+      [
+        "Digital innovation & entrepreneurship",
+        "Explore how companies adopt technology, develop products and test business ideas."
+      ],
+      [
+        "Academic English & Italian",
+        "Improve English from B1 toward B2 and build Italian from A1 toward A2. Practise business vocabulary, reading, writing and speaking."
+      ]
     ],
-    roadTitle: 'Технічний маршрут на рік',
-    road: ['Python + Git/GitHub', 'SQL + Supabase', 'LangGraph + MCP', 'Langfuse', 'Azure/Foundry + Copilot Studio'],
-    follow: 'Як іде навчання, пишу в щоденнику',
+    "roadTitle": "How I plan to learn",
+    "road": [
+      "Build the foundations, starting with financial accounting.",
+      "Connect theory to real companies through independent business analysis.",
+      "Practise explaining ideas in English and Italian.",
+      "Prepare admission documents and verify the university’s requirements."
+    ]
   },
-  en: {
-    path: '/en', homePath: '/en/', diary: 'Diary', work: 'Work with me',
-    title: 'Now learning',
-    desc: '2027 is Marina Ravliuk’s year of learning: the technical foundations of AI systems, Italian, and going back to university in Milan.',
-    intro: 'For ten years I raised my daughter and built a business. 2027 is my year of learning: technical foundations, university and a new role. This page is updated once a month.',
-    updated: 'Updated 9 December 2026',
-    whyTitle: 'Why',
-    why: 'I already build AI agents for businesses. Now I want to understand how they work inside, and to lead the teams that build them.',
-    nowTitle: 'This season',
-    now: [
-      ['Technical foundations', 'How APIs, keys and webhooks work. Python twice a week. My rule: I don’t run code I can’t explain.'],
-      ['Italian', 'Three times a week, with a focus on work.'],
-      ['University', 'I’m preparing to go back to university in Milan. I’ll share the details once my application is in.'],
+  "uk": {
+    "path": "",
+    "homePath": "/ua/",
+    "diary": "Щоденник",
+    "work": "Працювати зі мною",
+    "follow": "Як іде навчання, пишу в щоденнику",
+    "whyTitle": "Навіщо",
+    "title": "2027: рік навчання та ідентичності",
+    "desc": "Підготовка Марини Равлюк до навчання з управління й цифрових інновацій у Мілані: основи бізнесу, мови та самостійні дослідження.",
+    "intro": "Після створення та продажу власного бізнесу хочу розібратися у фундаменті бізнес-рішень. 2027 для мене є роком навчання та пошуку наступного професійного напряму.",
+    "updated": "Оновлено 21 грудня 2026",
+    "why": "Готуюся до вступу на Management of Innovation and Entrepreneurship у Міланському університеті. Бажана спеціалізація: Digital Innovation. Вступ ще не підтверджено. Моя мета — поєднати бізнес-знання, технології та здатність керувати змінами.",
+    "nowTitle": "Мій план підготовки",
+    "now": [
+      [
+        "Фінансовий облік та економіка",
+        "Зрозуміти, як бізнес заробляє, витрачає кошти й створює цінність. Читати фінансові звіти та вивчити базові економічні поняття."
+      ],
+      [
+        "Менеджмент і стратегія",
+        "Зрозуміти, як організації працюють, ухвалюють рішення, керують командами й конкурують."
+      ],
+      [
+        "Маркетинг і статистика",
+        "Досліджувати клієнтів, ринок і вчитися інтерпретувати дані, а не здогадуватися."
+      ],
+      [
+        "Цифрові інновації та підприємництво",
+        "Дослідити, як компанії впроваджують технології, створюють продукти й перевіряють бізнес-ідеї."
+      ],
+      [
+        "Академічна англійська та італійська",
+        "Рухатися від B1 до B2 в англійській та від A1 до A2 в італійській. Практикувати бізнес-лексику, читання, письмо й усне мовлення."
+      ]
     ],
-    roadTitle: 'Technical route for the year',
-    road: ['Python + Git/GitHub', 'SQL + Supabase', 'LangGraph + MCP', 'Langfuse', 'Azure/Foundry + Copilot Studio'],
-    follow: 'I write about how it is going in my diary',
+    "roadTitle": "Як планую вчитися",
+    "road": [
+      "Побудувати фундамент, почавши з фінансового обліку.",
+      "Поєднувати теорію з самостійним аналізом реальних компаній.",
+      "Практикувати пояснення ідей англійською та італійською.",
+      "Готувати документи та уточнювати вимоги університету."
+    ]
   },
-  it: {
-    path: '/it', homePath: '/it/', diary: 'Diario', work: 'Lavora con me',
-    title: 'Cosa sto studiando',
-    desc: 'Il 2027 è l’anno di studio di Marina Ravliuk: le basi tecniche dei sistemi AI, l’italiano e il ritorno all’università a Milano.',
-    intro: 'Per dieci anni ho cresciuto mia figlia e costruito un’attività. Il 2027 è il mio anno di studio: basi tecniche, università e un nuovo ruolo. La pagina si aggiorna una volta al mese.',
-    updated: 'Aggiornato il 9 dicembre 2026',
-    whyTitle: 'Perché',
-    why: 'Creo già agenti AI per le aziende. Ora voglio capire a fondo come funzionano dentro e guidare i team che li costruiscono.',
-    nowTitle: 'In questa stagione',
-    now: [
-      ['Basi tecniche', 'Come funzionano API, chiavi e webhook. Python due volte a settimana. La mia regola: non eseguo codice che non so spiegare.'],
-      ['Italiano', 'Tre volte a settimana, con un focus sul lavoro.'],
-      ['Università', 'Mi preparo a tornare all’università a Milano. Racconterò i dettagli quando avrò presentato la domanda.'],
+  "it": {
+    "path": "/it",
+    "homePath": "/it/",
+    "diary": "Diario",
+    "work": "Lavora con me",
+    "follow": "Racconto come va nel mio diario",
+    "whyTitle": "Perché",
+    "title": "2027: un anno di studio e identità",
+    "desc": "Il percorso di preparazione di Marina Ravliuk per studiare management e innovazione digitale a Milano: basi aziendali, lingue e ricerca indipendente.",
+    "intro": "Dopo aver creato e venduto la mia attività, voglio capire le basi delle decisioni aziendali. Il 2027 è un anno di studio e di ricerca della mia prossima direzione professionale.",
+    "updated": "Aggiornato il 21 dicembre 2026",
+    "why": "Mi preparo a candidarmi al corso Management of Innovation and Entrepreneurship all’Università degli Studi di Milano. La specializzazione che desidero è Digital Innovation. L’ammissione non è ancora confermata. Voglio unire conoscenze aziendali, tecnologia e capacità di guidare il cambiamento.",
+    "nowTitle": "Il mio piano di preparazione",
+    "now": [
+      [
+        "Contabilità ed economia",
+        "Capire come un’azienda guadagna, spende e crea valore. Leggere i bilanci e imparare le basi dell’economia."
+      ],
+      [
+        "Management e strategia",
+        "Capire come funzionano le organizzazioni, prendono decisioni, guidano i team e competono."
+      ],
+      [
+        "Marketing e statistica",
+        "Studiare i clienti, il mercato e imparare a interpretare i dati."
+      ],
+      [
+        "Innovazione digitale e imprenditoria",
+        "Esplorare come le aziende adottano tecnologie, sviluppano prodotti e verificano idee di business."
+      ],
+      [
+        "Inglese accademico e italiano",
+        "Migliorare l’inglese da B1 verso B2 e l’italiano da A1 verso A2. Praticare il lessico aziendale, la lettura, la scrittura e la conversazione."
+      ]
     ],
-    roadTitle: 'Il percorso tecnico dell’anno',
-    road: ['Python + Git/GitHub', 'SQL + Supabase', 'LangGraph + MCP', 'Langfuse', 'Azure/Foundry + Copilot Studio'],
-    follow: 'Racconto come va nel mio diario',
+    "roadTitle": "Come intendo studiare",
+    "road": [
+      "Costruire le basi, iniziando dalla contabilità.",
+      "Collegare la teoria all’analisi indipendente di aziende reali.",
+      "Esercitarmi a spiegare le idee in inglese e italiano.",
+      "Preparare i documenti e verificare i requisiti dell’università."
+    ]
   },
-  ru: {
-    path: '/ru', homePath: '/ru/', diary: 'Дневник', work: 'Работать со мной',
-    title: 'Сейчас учусь',
-    desc: '2027 год учёбы Марины Равлюк: технические основы AI-систем, итальянский и возвращение в университет в Милане.',
-    intro: '10 лет я растила дочь и строила бизнес. 2027 становится моим годом учёбы: техническая база, университет и новая роль. Страница обновляется раз в месяц.',
-    updated: 'Обновлено 9 декабря 2026',
-    whyTitle: 'Зачем',
-    why: 'Я уже создаю AI-агентов для бизнеса. Теперь хочу глубоко понимать, как они устроены внутри, и вести команды, которые их создают.',
-    nowTitle: 'В этом сезоне',
-    now: [
-      ['Технические основы', 'Как работают API, ключи и вебхуки. Python два раза в неделю. Правило: не запускаю код, который не могу объяснить.'],
-      ['Итальянский', 'Три раза в неделю, с фокусом на работу.'],
-      ['Университет', 'Готовлюсь вернуться в университет в Милане. Подробности расскажу, когда подам документы.'],
+  "ru": {
+    "path": "/ru",
+    "homePath": "/ru/",
+    "diary": "Дневник",
+    "work": "Работать со мной",
+    "follow": "О том, как идёт учёба, пишу в дневнике",
+    "whyTitle": "Зачем",
+    "title": "2027: год учёбы и идентичности",
+    "desc": "Подготовка Марины Равлюк к изучению управления и цифровых инноваций в Милане: основы бизнеса, языки и самостоятельные исследования.",
+    "intro": "После создания и продажи собственного бизнеса хочу разобраться в основах бизнес-решений. 2027 для меня — год учёбы и поиска следующего профессионального направления.",
+    "updated": "Обновлено 21 декабря 2026",
+    "why": "Готовлюсь к поступлению на Management of Innovation and Entrepreneurship в Миланском университете. Желаемая специализация: Digital Innovation. Поступление пока не подтверждено. Моя цель — объединить знания о бизнесе, технологии и способность управлять изменениями.",
+    "nowTitle": "Мой план подготовки",
+    "now": [
+      [
+        "Финансовый учёт и экономика",
+        "Понять, как бизнес зарабатывает, расходует деньги и создаёт ценность. Читать финансовую отчётность и изучать основы экономики."
+      ],
+      [
+        "Менеджмент и стратегия",
+        "Понять, как организации работают, принимают решения, руководят командами и конкурируют."
+      ],
+      [
+        "Маркетинг и статистика",
+        "Изучать клиентов, рынок и учиться интерпретировать данные."
+      ],
+      [
+        "Цифровые инновации и предпринимательство",
+        "Исследовать, как компании внедряют технологии, создают продукты и проверяют бизнес-идеи."
+      ],
+      [
+        "Академический английский и итальянский",
+        "Двигаться от B1 к B2 в английском и от A1 к A2 в итальянском. Практиковать бизнес-лексику, чтение, письмо и устную речь."
+      ]
     ],
-    roadTitle: 'Технический маршрут на год',
-    road: ['Python + Git/GitHub', 'SQL + Supabase', 'LangGraph + MCP', 'Langfuse', 'Azure/Foundry + Copilot Studio'],
-    follow: 'О том, как идёт учёба, пишу в дневнике',
-  },
+    "roadTitle": "Как планирую учиться",
+    "road": [
+      "Создать фундамент, начав с финансового учёта.",
+      "Соединять теорию с самостоятельным анализом реальных компаний.",
+      "Практиковаться объяснять идеи на английском и итальянском.",
+      "Готовить документы и уточнять требования университета."
+    ]
+  }
 };
 
 const css = `
@@ -107,12 +207,12 @@ for (const [lang, page] of Object.entries(pages)) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(page.title)} | Marina Ravliuk</title>
+<title>${esc(page.title)} | Mari in Milan</title>
 <meta name="description" content="${esc(page.desc)}">
 <link rel="canonical" href="${canonical}">
 ${alternates}
 <meta property="og:type" content="website">
-<meta property="og:title" content="${esc(page.title)} | Marina Ravliuk">
+<meta property="og:title" content="${esc(page.title)} | Mari in Milan">
 <meta property="og:description" content="${esc(page.desc)}">
 <meta property="og:url" content="${canonical}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
@@ -124,7 +224,7 @@ ${alternates}
 </head>
 <body>
 <header class="topbar">
-  <a class="wordmark" href="${page.homePath}">MARINA <span>RAVLIUK</span></a>
+  <a class="wordmark" href="${page.homePath}">MARI IN <span>MILAN</span></a>
   <nav class="topnav"><a href="${page.path}/journal">${esc(page.diary)}</a><a href="${page.homePath}#services">${esc(page.work)}</a></nav>
   <nav class="langs" aria-label="Language">${languageLinks}</nav>
 </header>

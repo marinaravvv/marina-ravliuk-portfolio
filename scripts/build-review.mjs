@@ -93,7 +93,7 @@ for (const lang of langs) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>${esc(c.title)} · Marina Ravliuk</title>
+<title>${esc(c.title)} · Mari in Milan</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <meta name="theme-color" content="#a9c5e2">
 <link rel="stylesheet" href="/theme.css?v=1">
@@ -103,7 +103,7 @@ for (const lang of langs) {
 </head>
 <body>
 <header class="topbar">
-  <a class="wordmark" href="${homePath[lang]}">MARINA <span>RAVLIUK</span></a>
+  <a class="wordmark" href="${homePath[lang]}">MARI IN <span>MILAN</span></a>
   <nav class="topnav" aria-label="Site"><a href="${homePath[lang]}">${esc(c.home)}</a></nav>
   <nav class="langs" aria-label="Language">${switches}</nav>
 </header>
@@ -134,7 +134,7 @@ for (const lang of langs) {
 </main>
 <footer class="mini-foot">
   <div class="mf-row">
-    <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARINA <em>Rav</em></a></p>
+    <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARI IN <em>Milan</em></a></p>
   </div>
   <p class="mf-copy">© ${new Date().getFullYear()} Marina Ravliuk</p>
 </footer>

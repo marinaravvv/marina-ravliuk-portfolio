@@ -24,7 +24,7 @@ Per questo ho chiuso il progetto consapevolmente. Organizzare eventi richiedeva 
 
 Oggi creo agenti AI e automazioni per le aziende. Campi estivi, viaggi e agenti sembrano tre professioni diverse, ma in realtà sono una sola: guardare come è organizzato il lavoro delle persone e togliere l'attrito inutile. L'unica differenza è che ora lo faccio con la tecnologia e posso scalare ciò che un tempo si reggeva solo su di me.
 
-Questa esperienza mi ha anche fatto pensare alla crescita. Costruendo da sola, ho visto con chiarezza dove finiscono le mie conoscenze: mi mancano la profondità tecnica e le basi manageriali per costruire sistemi più grandi e guidare dei team. Per questo dichiaro il 2027 il mio anno di studio e torno all'università.
+Questa esperienza mi ha anche fatto pensare alla crescita. Ho capito che voglio fare più che creare soluzioni digitali: capire perché servono alle aziende, come cambiano i processi e come valutarne il valore. Per questo dichiaro il 2027 il mio anno di studio e mi preparo a candidarmi alla laurea magistrale in gestione dell’innovazione a Milano. Digital Innovation Management è la mia prossima direzione professionale.
 
 > Ogni progetto che ho costruito mi ha insegnato il successivo. Questo mi ha insegnato a costruire senza un team, mi ha portata all'AI e mi ha mostrato dove crescere.
 

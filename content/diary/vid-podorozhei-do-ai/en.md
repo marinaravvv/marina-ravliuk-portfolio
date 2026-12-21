@@ -24,7 +24,7 @@ So I closed the project deliberately. Organising events took too much manual wor
 
 Today I build AI agents and automations for businesses. Camps, trips and agents look like three different professions, but in fact they are one: looking at how people's work is organised and removing unnecessary friction from it. The only difference is that now I do it with technology, and I can scale what once rested on me alone.
 
-This experience also made me think about growth. Building on my own, I saw clearly where my knowledge ends: I lack the technical depth and the management foundation to build bigger systems and lead teams. That is why I am declaring 2027 my year of learning and going back to university.
+This experience also made me think about growth. I realised I want to do more than build digital solutions: I want to understand why a business needs them, how they change processes and how to assess the value they create. That is why I am declaring 2027 my year of learning and preparing to apply for a master’s in innovation management in Milan. Digital Innovation Management is my next professional direction.
 
 > Every project I built taught me the next one. This one taught me to build without a team, led me to AI and showed me where to grow next.
 

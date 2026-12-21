@@ -53,6 +53,10 @@ const ui = {
   },
 };
 
+Object.assign(ui.en, {"title":"Mari in Milan: Diary","intro":"A personal diary about starting over in Milan: my story from Sokyriany to Italy, reflections on identity, work and family, and a new chapter of learning about business, strategy and digital innovation.","storyIntro":"Thirteen chapters about growing up, education, entrepreneurship, difficult decisions and moving to Milan. They tell the story of how I arrived at this next chapter."});
+Object.assign(ui.uk, {"title":"Mari in Milan: щоденник","intro":"Особистий щоденник про новий початок у Мілані: моя історія від Сокирян до Італії, роздуми про ідентичність, роботу й родину та новий етап навчання про бізнес, стратегію й цифрові інновації.","storyIntro":"Тринадцять розділів про дорослішання, освіту, підприємництво, складні рішення й переїзд до Мілана. Історія про те, як я прийшла до наступного етапу життя."});
+Object.assign(ui.it, {"title":"Mari in Milan: diario","intro":"Un diario personale su un nuovo inizio a Milano: la mia storia da Sokyriany all’Italia, riflessioni su identità, lavoro e famiglia, e un nuovo capitolo di studio su business, strategia e innovazione digitale.","storyIntro":"Tredici capitoli sulla crescita, l’istruzione, l’imprenditoria, le decisioni difficili e il trasferimento a Milano. La storia di come sono arrivata al mio prossimo capitolo."});
+Object.assign(ui.ru, {"title":"Mari in Milan: дневник","intro":"Личный дневник о новом начале в Милане: моя история от Сокирян до Италии, размышления об идентичности, работе и семье и новый этап учёбы о бизнесе, стратегии и цифровых инновациях.","storyIntro":"Тринадцать глав о взрослении, образовании, предпринимательстве, сложных решениях и переезде в Милан. История о том, как я пришла к следующему этапу жизни."});
 
 const column = {
   uk: { name: 'Колонка', featured: 'Нова колонка', latest: 'Остання колонка', weekly: 'Новий текст щочетверга', read: 'Читати', archive: 'Усі колонки', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
@@ -146,7 +150,7 @@ const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+
 
 function head({ lang, title, description, canonical, alternates, type, image = origin + '/assets/images/rav-cover.jpg', published }) {
   const c = column[lang];
-  const articleMeta = type === 'article' ? `<meta property="article:author" content="${origin}/#marina-ravliuk">${published ? `\n<meta property="article:published_time" content="${published}">` : ''}\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title.replace(' · Marina Ravliuk', ''), description, image, inLanguage: lang, mainEntityOfPage: canonical, author: { '@type': 'Person', name: ui[lang].author, url: origin }, ...(published ? { datePublished: published } : {}) }).replaceAll('<', '\\u003c')}</script>` : '';
+  const articleMeta = type === 'article' ? `<meta property="article:author" content="${origin}/#marina-ravliuk">${published ? `\n<meta property="article:published_time" content="${published}">` : ''}\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title.replace(' · Mari in Milan', ''), description, image, inLanguage: lang, mainEntityOfPage: canonical, author: { '@type': 'Person', name: ui[lang].author, url: origin }, ...(published ? { datePublished: published } : {}) }).replaceAll('<', '\\u003c')}</script>` : '';
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -155,12 +159,12 @@ function head({ lang, title, description, canonical, alternates, type, image = o
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
-<link rel="alternate" type="application/rss+xml" title="${esc(c.name)} · Marina Ravliuk" href="${origin}${prefix[lang]}/column.xml">
+<link rel="alternate" type="application/rss+xml" title="${esc(c.name)} · Mari in Milan" href="${origin}${prefix[lang]}/column.xml">
 ${alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${href}">`).join('\n')}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <meta name="theme-color" content="#a9c5e2">
 <meta property="og:type" content="${type}">
-<meta property="og:site_name" content="Marina Ravliuk">
+<meta property="og:site_name" content="Mari in Milan">
 <meta property="og:locale" content="${ogLocale[lang]}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
@@ -181,7 +185,7 @@ ${articleMeta}
 function topbar(lang, switches) {
   const t = ui[lang];
   return `<header class="topbar">
-  <a class="wordmark" href="${homePath[lang]}">MARINA <span>RAVLIUK</span></a>
+  <a class="wordmark" href="${homePath[lang]}">MARI IN <span>MILAN</span></a>
   <nav class="topnav" aria-label="${esc(t.diary)}">
     <a href="${path(lang, 'journal')}">${esc(t.diary)}</a>
     <a href="${homePath[lang]}#services">${esc(t.work)}</a>
@@ -210,7 +214,7 @@ function footer(lang) {
   return `<a class="float-support" href="https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05" target="_blank" rel="noopener noreferrer"><span>${esc(t.floatSupport)}</span></a>
 <footer class="mini-foot">
   <div class="mf-row">
-    <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARINA <em>Rav</em></a><span>${esc(t.pfLine)} ${esc(t.pfSign)}</span></p>
+    <p class="mf-sign"><a class="mf-mark" href="${homePath[lang]}">MARI IN <em>Milan</em></a><span>${esc(t.pfLine)} ${esc(t.pfSign)}</span></p>
     <nav class="mf-nav" aria-label="Site"><a href="${path(lang, 'journal')}">${esc(t.diary)}</a><a href="${homePath[lang]}#services">${esc(t.work)}</a></nav>
     <nav class="mf-social" aria-label="Social">${social}</nav>
   </div>
@@ -273,7 +277,7 @@ for (const lang of langs) {
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
       : c.name;
-    const html = head({ lang, title: page.title + ' · Marina Ravliuk', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg`, published: entry.published })
+    const html = head({ lang, title: page.title + ' · Mari in Milan', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg`, published: entry.published })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
 <div class="progress" aria-hidden="true"><span></span></div>
@@ -327,7 +331,7 @@ for (const lang of langs) {
 <main class="journal">
   <header class="journal-head">
     <p class="kicker">${esc(t.kicker)}</p>
-    <h1>${esc(t.diary)}</h1>
+    <h1>${esc(t.title)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
   <section class="column-section" id="notes" aria-labelledby="column-title">
@@ -359,7 +363,7 @@ for (const lang of langs) {
   await writeFile(`dist${prefix[lang]}/journal.html`, journal);
   sitemap.push(url(lang, 'journal'));
   const feed = [featuredNote, ...notes.filter(e => e !== featuredNote)].filter(e => e.versions[lang]);
-  await writeFile(`dist${prefix[lang]}/column.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(c.name + ' · Marina Ravliuk')}</title><link>${url(lang, 'journal')}#notes</link><description>${esc(t.intro)}</description><language>${lang}</language><atom:link href="${origin}${prefix[lang]}/column.xml" rel="self" type="application/rss+xml"/>${feed.map(e => `<item><title>${esc(e.versions[lang].title)}</title><link>${url(lang, e.slug)}</link><guid isPermaLink="true">${url(lang, e.slug)}</guid><description>${esc(columnExcerpt(lang, e.slug, e.versions[lang].blocks[0].text))}</description>${e.published ? `<pubDate>${new Date(e.published + 'T00:00:00Z').toUTCString()}</pubDate>` : ''}</item>`).join('')}</channel></rss>\n`);
+  await writeFile(`dist${prefix[lang]}/column.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(c.name + ' · Mari in Milan')}</title><link>${url(lang, 'journal')}#notes</link><description>${esc(t.intro)}</description><language>${lang}</language><atom:link href="${origin}${prefix[lang]}/column.xml" rel="self" type="application/rss+xml"/>${feed.map(e => `<item><title>${esc(e.versions[lang].title)}</title><link>${url(lang, e.slug)}</link><guid isPermaLink="true">${url(lang, e.slug)}</guid><description>${esc(columnExcerpt(lang, e.slug, e.versions[lang].blocks[0].text))}</description>${e.published ? `<pubDate>${new Date(e.published + 'T00:00:00Z').toUTCString()}</pubDate>` : ''}</item>`).join('')}</channel></rss>\n`);
 }
 
 const xml = await readFile('dist/sitemap.xml', 'utf8');

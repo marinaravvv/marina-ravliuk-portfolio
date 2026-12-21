@@ -34,7 +34,7 @@ Although at first it was different. I was like a lamb that had pulled a balloon 
 
 ## Ten years and one year
 
-For ten years I raised my daughter, built a business, went through divorce, war, a move to Milan with two suitcases, and started again. Now I build AI agents for businesses, and I am declaring 2027 my year of learning. I am going back to university, and this time not because it is calmer, but because I chose for myself who I want to become: someone who builds technological systems and leads the teams that create them.
+For ten years I raised my daughter, built a business, went through divorce, war, a move to Milan with two suitcases, and started again. Today I work with AI and digital solutions for businesses, and I am declaring 2027 my year of learning and identity. I am preparing to apply to university because this time I have chosen my own direction: digital innovation management, business strategy and the growth of organisations.
 
 Sartre wrote that we are condemned to be free, because even refusing to choose is a choice. It took me ten years to stop seeing that freedom as a sentence and start using it as a tool. My mother's plan was not a mistake. It was simply written for a different person, and I am grateful to it at least for this: walking that road, I understood exactly what I don't want.
 

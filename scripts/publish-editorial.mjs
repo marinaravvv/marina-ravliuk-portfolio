@@ -3,10 +3,10 @@ await cp('editorial', 'dist', { recursive: true });
 const home = await readFile('dist/index.html', 'utf8');
 const origin = 'https://marinaravliuk.com';
 const pages = {
-  ua: ['uk', 'Марина Равлюк | AI-агенти, автоматизація та цифрові системи', 'Марина Равлюк, незалежна розробниця з Мілана. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи.'],
-  en: ['en', 'Marina Ravliuk | AI Agents, Automation & Digital Systems', 'Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer based in Milan, Italy.'],
-  it: ['it', 'Marina Ravliuk | Agenti AI, automazione e sistemi digitali', 'Marina Ravliuk, sviluppatrice indipendente a Milano. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali.'],
-  ru: ['ru', 'Марина Равлюк | ИИ-агенты, автоматизация и цифровые системы', 'Марина Равлюк, независимая разработчица из Милана. Создаю ИИ-агентов и цифровые системы, автоматизирую бизнес-процессы.'],
+  en: ["en","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan by Marina Ravliuk: digital innovation management, business strategy, personal diary, projects and a learning journey in Italy."],
+  ua: ["uk","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan від Марини Равлюк: управління цифровими інноваціями, бізнес-стратегія, особистий щоденник, проєкти й навчання в Італії."],
+  it: ["it","Mari in Milan | Marina Ravliuk · Digital Innovation Manager","Mari in Milan di Marina Ravliuk: gestione dell’innovazione digitale, strategia aziendale, diario personale, progetti e studio in Italia."],
+  ru: ["ru","Mari in Milan | Марина Равлюк · Digital Innovation Manager","Mari in Milan от Марины Равлюк: управление цифровыми инновациями, бизнес-стратегия, личный дневник, проекты и учёба в Италии."],
 };
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const alternates = Object.entries(pages).map(([route, [lang]]) =>
@@ -19,6 +19,7 @@ for (const route of ['', ...Object.keys(pages)]) {
     '<link rel="canonical" href="' + url + '">',
     ...alternates,
     '<meta property="og:type" content="website">',
+    '<meta property="og:site_name" content="Mari in Milan">',
     '<meta property="og:url" content="' + url + '">',
     '<meta property="og:title" content="' + escape(title) + '">',
     '<meta property="og:description" content="' + escape(description) + '">',
@@ -31,10 +32,10 @@ for (const route of ['', ...Object.keys(pages)]) {
         '@type': 'Person',
         '@id': origin + '/#marina-ravliuk',
         name: lang === 'uk' || lang === 'ru' ? 'Марина Равлюк' : 'Marina Ravliuk',
-        alternateName: ['Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
+        alternateName: ['Mari in Milan', 'Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
         url: origin + '/',
         sameAs: ['https://www.instagram.com/marinaravvv/', 'https://www.threads.com/@marinaravvv', 'https://www.linkedin.com/in/marina-rav-609504b9/'],
-        jobTitle: 'AI Agents & Automation Developer',
+        knowsAbout: ['Entrepreneurship', 'Business Strategy', 'Digital Innovation', 'Business Automation'],
         description,
       },
     }) + '</script>',
