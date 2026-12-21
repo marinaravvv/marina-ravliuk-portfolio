@@ -207,7 +207,7 @@ ${alternates}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="stylesheet" href="/theme.css?v=1">
 <link rel="stylesheet" href="/footer.css?v=14">
-<link rel="stylesheet" href="/diary.css?v=18">
+<link rel="stylesheet" href="/diary.css?v=19">
 <link rel="stylesheet" href="/lead-case.css">
 <style>${css}</style>
 <script src="/web-analytics.js" defer></script>
