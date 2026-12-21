@@ -22,6 +22,11 @@ A volte un cliente vede solo uno strumento digitale e chiede del prezzo, senza v
 
 Nei progetti digitali il prezzo dovrebbe dipendere non dal numero di strumenti AI usati, ma dal lavoro concordato, dalla complessità dell’implementazione e dal valore aziendale atteso. Voglio discutere con il cliente cosa misurare dopo il lancio: tempi di lavoro, errori, velocità del servizio o un altro indicatore concordato. Senza promettere un risultato non ancora verificato.
 
+
+## Come valutare un progetto digitale
+
+Prima di concordare il budget, distinguerei i costi iniziali di implementazione dai costi ricorrenti di assistenza, abbonamenti e formazione. Poi definirei benefici misurabili: tempo risparmiato, meno errori o servizio più rapido. È una base per valutare il ritorno, non una promessa di risultati.
+
 + Uno sconto che nessuno ha chiesto risponde alla tua paura, non al cliente.
 
 + Il «no» di un cliente non è un verdetto sul tuo prezzo.

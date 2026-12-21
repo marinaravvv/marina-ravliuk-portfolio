@@ -1,110 +1,80 @@
 [
- {
-  "slug": "perestaty-movchaty",
-  "section": "story",
-  "theme": "roots",
-  "image": "perestaty-movchaty"
- },
- {
-  "slug": "doroha-yaku-obraly-za-mene",
-  "section": "story",
-  "theme": "path",
-  "image": "doroha-yaku-obraly-za-mene"
- },
- {
-  "slug": "moya-istoriia",
-  "section": "story",
-  "theme": "start",
-  "image": "moya-istoriia"
- },
- {
-  "slug": "mriia-v-kredyt",
-  "section": "story",
-  "theme": "debt",
-  "image": "mriia-v-kredyt"
- },
- {
-  "slug": "rozluchennia-i-viina",
-  "section": "story",
-  "theme": "choice",
-  "image": "rozluchennia-i-viina"
- },
- {
-  "slug": "rik-koly-vse-zminylosia",
-  "section": "story",
-  "theme": "health",
-  "image": "rik-koly-vse-zminylosia"
- },
- {
-  "slug": "koly-kamera-vymknulasia",
-  "section": "story",
-  "theme": "voice",
-  "image": "koly-kamera-vymknulasia"
- },
- {
-  "slug": "dvi-shkoly",
-  "section": "story",
-  "theme": "team",
-  "image": "dvi-shkoly"
- },
- {
-  "slug": "bankrutstvo",
-  "section": "story",
-  "theme": "burnout",
-  "image": "bankrutstvo"
- },
- {
-  "slug": "milan",
-  "section": "story",
-  "theme": "move",
-  "image": "milan"
- },
- {
-  "slug": "avtobus-proikhav-povz",
-  "section": "story",
-  "theme": "home",
-  "image": "avtobus-proikhav-povz"
- },
- {
-  "slug": "yakshcho-vzhe-ne-poklykannia",
-  "section": "story",
-  "theme": "letgo",
-  "image": "yakshcho-vzhe-ne-poklykannia"
- },
- {
-  "slug": "vid-podorozhei-do-ai",
-  "section": "story",
-  "theme": "next",
-  "image": "vid-podorozhei-do-ai"
- },
- {
-  "slug": "hraty-v-dovhu",
-  "section": "notes",
-  "theme": "strategy",
-  "image": "hraty-v-dovhu"
- },
- {
-  "slug": "sim-dniv",
-  "section": "notes",
-  "theme": "money",
-  "image": "sim-dniv"
- },
- {
-  "slug": "tsina-moho-chasu",
-  "section": "notes",
-  "theme": "money",
-  "image": "tsina-moho-chasu"
- },
- {
-  "slug": "shcho-iak-vona-vtomylasia",
-  "section": "notes",
-  "theme": "psychology",
-  "image": "shcho-iak-vona-vtomylasia"
- },
- {
-  "slug": "zminy-bazhan",
-  "section": "notes",
-  "theme": "philosophy",
-  "image": "zminy-bazhan"
- }
+  {
+    "slug": "perestaty-movchaty",
+    "section": "story",
+    "theme": "roots",
+    "image": "perestaty-movchaty"
+  },
+  {
+    "slug": "doroha-yaku-obraly-za-mene",
+    "section": "story",
+    "theme": "path",
+    "image": "doroha-yaku-obraly-za-mene"
+  },
+  {
+    "slug": "moya-istoriia",
+    "section": "case",
+    "theme": "start",
+    "image": "moya-istoriia"
+  },
+  {
+    "slug": "koly-kamera-vymknulasia",
+    "section": "story",
+    "theme": "voice",
+    "image": "koly-kamera-vymknulasia"
+  },
+  {
+    "slug": "dvi-shkoly",
+    "section": "case",
+    "theme": "team",
+    "image": "dvi-shkoly"
+  },
+  {
+    "slug": "bankrutstvo",
+    "section": "story",
+    "theme": "burnout",
+    "image": "bankrutstvo"
+  },
+  {
+    "slug": "milan",
+    "section": "story",
+    "theme": "move",
+    "image": "milan"
+  },
+  {
+    "slug": "yakshcho-vzhe-ne-poklykannia",
+    "section": "story",
+    "theme": "letgo",
+    "image": "yakshcho-vzhe-ne-poklykannia"
+  },
+  {
+    "slug": "vid-podorozhei-do-ai",
+    "section": "case",
+    "theme": "next",
+    "image": "vid-podorozhei-do-ai"
+  },
+  {
+    "slug": "hraty-v-dovhu",
+    "section": "notes",
+    "theme": "strategy",
+    "image": "hraty-v-dovhu"
+  },
+  {
+    "slug": "tsina-moho-chasu",
+    "section": "notes",
+    "theme": "money",
+    "image": "tsina-moho-chasu"
+  },
+  {
+    "slug": "shcho-iak-vona-vtomylasia",
+    "section": "notes",
+    "theme": "psychology",
+    "image": "shcho-iak-vona-vtomylasia"
+  },
+  {
+    "slug": "zminy-bazhan",
+    "section": "story",
+    "theme": "philosophy",
+    "image": "zminy-bazhan"
+  }
 ]

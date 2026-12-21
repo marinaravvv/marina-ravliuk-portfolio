@@ -58,6 +58,89 @@ Object.assign(ui.uk, {"title":"Mari in Milan: щоденник","intro":"Осо�
 Object.assign(ui.it, {"title":"Mari in Milan: diario","intro":"Un diario personale su un nuovo inizio a Milano: la mia storia da Sokyriany all’Italia, riflessioni su identità, lavoro e famiglia, e un nuovo capitolo di studio su business, strategia e innovazione digitale.","storyIntro":"Tredici capitoli sulla crescita, l’istruzione, l’imprenditoria, le decisioni difficili e il trasferimento a Milano. La storia di come sono arrivata al mio prossimo capitolo."});
 Object.assign(ui.ru, {"title":"Mari in Milan: дневник","intro":"Личный дневник о новом начале в Милане: моя история от Сокирян до Италии, размышления об идентичности, работе и семье и новый этап учёбы о бизнесе, стратегии и цифровых инновациях.","storyIntro":"Тринадцать глав о взрослении, образовании, предпринимательстве, сложных решениях и переезде в Милан. История о том, как я пришла к следующему этапу жизни."});
 
+const editorialScope = {
+  "en": {
+    "diary": "Journal",
+    "title": "Mari in Milan · Journal",
+    "intro": "Business, strategy and digital innovation, seen through the eyes of an entrepreneur in Milan. I explore real business cases, customer experience, management decisions and the value of technology. I distinguish observation from evidence and hypotheses from results.",
+    "storyIntro": "Selected chapters about education, entrepreneurship, moving to Milan and finding a new professional direction.",
+    "storyTitle": "My story · Mari in Milan",
+    "storyText": "From Sokyriany to Milan, from teaching to entrepreneurship, and now towards digital innovation management. These are selected chapters of my personal and professional journey.",
+    "topics": [
+      "Business & strategy",
+      "Digital innovation",
+      "Marketing & customer experience",
+      "Management & leadership",
+      "Business through my eyes"
+    ],
+    "topicTitle": "What I write about",
+    "caseLabel": "Entrepreneurial experience",
+    "all": "All chapters",
+    "learning": "Follow my learning journey",
+    "archived": "This article is no longer published."
+  },
+  "uk": {
+    "diary": "Журнал",
+    "title": "Mari in Milan · Журнал",
+    "intro": "Бізнес, стратегія та цифрові інновації очима підприємниці в Мілані. Досліджую реальні бізнес-кейси, клієнтський досвід, управлінські рішення та цінність технологій. Відокремлюю спостереження від доказів, а гіпотези від результатів.",
+    "storyIntro": "Вибрані розділи про освіту, підприємництво, переїзд до Мілана та пошук нового професійного напряму.",
+    "storyTitle": "Моя історія · Mari in Milan",
+    "storyText": "Від Сокирян до Мілана, від викладання до підприємництва, а тепер до управління цифровими інноваціями. Це вибрані розділи мого особистого та професійного шляху.",
+    "topics": [
+      "Бізнес і стратегія",
+      "Цифрові інновації",
+      "Маркетинг і клієнтський досвід",
+      "Менеджмент і лідерство",
+      "Бізнес моїми очима"
+    ],
+    "topicTitle": "Про що я пишу",
+    "caseLabel": "Підприємницький досвід",
+    "all": "Усі розділи",
+    "learning": "Мій шлях навчання",
+    "archived": "Цей текст більше не публікується."
+  },
+  "it": {
+    "diary": "Journal",
+    "title": "Mari in Milan · Journal",
+    "intro": "Business, strategia e innovazione digitale attraverso lo sguardo di un’imprenditrice a Milano. Esploro casi aziendali reali, esperienza del cliente, decisioni manageriali e valore della tecnologia. Distinguo osservazioni, evidenze, ipotesi e risultati.",
+    "storyIntro": "Capitoli selezionati su istruzione, imprenditoria, trasferimento a Milano e una nuova direzione professionale.",
+    "storyTitle": "La mia storia · Mari in Milan",
+    "storyText": "Da Sokyriany a Milano, dall’insegnamento all’imprenditoria e ora verso la gestione dell’innovazione digitale. Alcuni capitoli del mio percorso personale e professionale.",
+    "topics": [
+      "Business e strategia",
+      "Innovazione digitale",
+      "Marketing ed esperienza del cliente",
+      "Management e leadership",
+      "Il business con i miei occhi"
+    ],
+    "topicTitle": "Di cosa scrivo",
+    "caseLabel": "Esperienza imprenditoriale",
+    "all": "Tutti i capitoli",
+    "learning": "Il mio percorso di studio",
+    "archived": "Questo articolo non è più pubblicato."
+  },
+  "ru": {
+    "diary": "Журнал",
+    "title": "Mari in Milan · Журнал",
+    "intro": "Бизнес, стратегия и цифровые инновации глазами предпринимательницы в Милане. Исследую реальные бизнес-кейсы, клиентский опыт, управленческие решения и ценность технологий. Различаю наблюдения, доказательства, гипотезы и результаты.",
+    "storyIntro": "Избранные главы об образовании, предпринимательстве, переезде в Милан и новом профессиональном направлении.",
+    "storyTitle": "Моя история · Mari in Milan",
+    "storyText": "От Сокирян до Милана, от преподавания к предпринимательству, а теперь к управлению цифровыми инновациями. Избранные главы моего личного и профессионального пути.",
+    "topics": [
+      "Бизнес и стратегия",
+      "Цифровые инновации",
+      "Маркетинг и клиентский опыт",
+      "Менеджмент и лидерство",
+      "Бизнес моими глазами"
+    ],
+    "topicTitle": "О чём я пишу",
+    "caseLabel": "Предпринимательский опыт",
+    "all": "Все главы",
+    "learning": "Мой путь обучения",
+    "archived": "Этот текст больше не публикуется."
+  }
+};
+for (const lang of langs) Object.assign(ui[lang], editorialScope[lang]);
 const column = {
   uk: { name: 'Колонка', featured: 'Нова колонка', latest: 'Остання колонка', weekly: 'Новий текст щочетверга', read: 'Читати', archive: 'Усі колонки', earlier: 'Інші тексти', follow: 'Не пропустити новий текст', followText: 'Я планую писати щотижня. Стежте за новими текстами у Threads або у своїй RSS-стрічці.', share: 'Поділитися текстом', copy: 'Копіювати посилання', copied: 'Посилання скопійовано', related: 'Читати далі' },
   en: { name: 'Column', featured: 'New column', latest: 'Latest column', weekly: 'A new piece every Thursday', read: 'Read', archive: 'All columns', earlier: 'More columns', follow: 'Keep up with new writing', followText: 'I plan to write every week. Follow new pieces on Threads or in your RSS reader.', share: 'Share this piece', copy: 'Copy link', copied: 'Link copied', related: 'Read next' },
@@ -119,7 +202,7 @@ const professional = {
   }
 };
 const professionalSlugs = ['moya-istoriia','dvi-shkoly','vid-podorozhei-do-ai'];
-const professionalArticleSlugs = new Set([...professionalSlugs,'mriia-v-kredyt','koly-kamera-vymknulasia','tsina-moho-chasu','hraty-v-dovhu','yakshcho-vzhe-ne-poklykannia']);
+const professionalArticleSlugs = new Set([...professionalSlugs,'tsina-moho-chasu','hraty-v-dovhu','shcho-iak-vona-vtomylasia']);
 const professionalLinks = (lang) => '<p><a href="' + prefix[lang] + '/cases">' + esc(professional[lang].projects) + ' →</a> · <a href="' + homePath[lang] + '/#project-form">' + esc(professional[lang].contact) + ' →</a></p>';
 
 const themes = {
@@ -168,30 +251,6 @@ const excerpts = {
     en: 'I named my price and heard: “Wow, that’s expensive.”',
     it: 'Ho detto quanto chiedevo per il mio lavoro e mi sono sentita rispondere: «Caspita, è caro».',
     ru: 'Я назвала цену за свою работу и услышала: «Ого, дорого».',
-  },
-  'hraty-v-dovhu': {
-    uk: 'О сьомій ранку вся партія залежить від одного ходу: встану я чи переставлю будильник.',
-    en: 'At seven in the morning the whole game comes down to one move: do I get up, or hit snooze?',
-    it: 'Alle sette del mattino tutta la partita dipende da una sola mossa: mi alzo o rimando la sveglia?',
-    ru: 'В семь утра вся партия зависит от одного хода: встану я или отложу будильник.',
-  },
-  'sim-dniv': {
-    uk: 'Ну що, синій паспорт повернувся до Італії.',
-    en: 'Well then, the blue passport is back in Italy.',
-    it: 'E niente, il passaporto blu è tornato in Italia.',
-    ru: 'Ну что, синий паспорт вернулся в Италию.',
-  },
-  'shcho-iak-vona-vtomylasia': {
-    uk: 'Конфлікт тривав хвилину, а в голові він крутився вже пів години.',
-    en: 'The argument had lasted a minute. I’d been replaying it for half an hour.',
-    it: 'Il litigio era durato un minuto. Nella mia testa andava avanti da mezz’ora.',
-    ru: 'Ссора длилась минуту, а в голове крутилась уже полчаса.',
-  },
-  'zminy-bazhan': {
-    uk: 'Колись мені хотілося весь час кудись виходити. Тепер іноді весь день чекаю вечора вдома.',
-    en: 'I used to want to go out all the time. Now I sometimes spend the whole day looking forward to an evening at home.',
-    it: 'Una volta volevo uscire in continuazione. Adesso a volte passo la giornata ad aspettare la sera a casa.',
-    ru: 'Раньше мне всё время хотелось куда-нибудь выходить. Теперь я иногда весь день жду вечера дома.',
   },
 };
 const columnExcerpt = (lang, slug, lead) => excerpts[slug]?.[lang] ?? clip(lead, 145);
@@ -296,6 +355,8 @@ for (const item of index) {
   entries.push({ ...item, versions, available: Object.keys(versions) });
 }
 const story = entries.filter((e) => e.section === 'story');
+const cases = entries.filter((e) => e.section === 'case');
+const archivedSlugs = ["avtobus-proikhav-povz", "mriia-v-kredyt", "rik-koly-vse-zminylosia", "rozluchennia-i-viina", "sim-dniv"];
 const notes = entries.filter((e) => e.section === 'notes').sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
 for (const entry of notes) if (entry.published && (!/^\d{4}-\d{2}-\d{2}$/.test(entry.published) || !Number.isFinite(Date.parse(entry.published)))) throw new Error(`Invalid publication date: ${entry.slug}`);
 for (const entry of notes) if (entry.published && entry.available.length !== langs.length) throw new Error(`Dated column requires all four translations: ${entry.slug}`);
@@ -311,7 +372,7 @@ for (const lang of langs) {
   for (const entry of entries) {
     const page = entry.versions[lang];
     if (!page) continue;
-    const list = entry.section === 'story' ? story : notes;
+    const list = entry.section === 'story' ? story : entry.section === 'case' ? cases : notes;
     const position = list.indexOf(entry);
     const near = (i) => {
       const e = list[i];
@@ -326,7 +387,7 @@ for (const lang of langs) {
     alternates.push(['x-default', url(entry.available.includes('en') ? 'en' : 'uk', entry.slug)]);
     const label = entry.section === 'story'
       ? `${t.story} · ${String(position + 1).padStart(2, '0')} / ${String(story.length).padStart(2, '0')}`
-      : c.name;
+      : entry.section === 'case' ? t.caseLabel : c.name;
     const html = head({ lang, title: page.title + ' · Mari in Milan', description: clip(lead.text), canonical: url(lang, entry.slug), alternates, type: 'article', image: `${origin}/assets/images/diary/${entry.image}-og.jpg`, published: entry.published })
       + topbar(lang, languageLinks(lang, entry.available, entry.slug))
       + `
@@ -348,8 +409,8 @@ for (const lang of langs) {
     ${next ? `<a class="chapter-next" href="${next.href}"><small>${next.num} · ${esc(t.next)} →</small><em>${esc(next.theme)}</em><strong>${esc(next.title)}</strong></a>` : '<span></span>'}
   </nav>` : ''}
   ${entry.section === 'notes' ? `<nav class="read-next" aria-label="${esc(c.related)}"><h2>${esc(c.related)}</h2><ul>${notes.filter(e => e !== entry && e.versions[lang]).slice(0, 2).map(e => `<li><a href="${path(lang, e.slug)}">${esc(e.versions[lang].title)} <span aria-hidden="true">→</span></a></li>`).join('')}</ul></nav>${followBlock(lang)}` : ''}
-  ${supportBlock(lang)}
-  <p class="back"><a href="${path(lang, 'journal')}${entry.section === 'notes' ? '#notes' : '#story'}">← ${esc(entry.section === 'notes' ? c.archive : t.all)}</a></p>
+  ${entry.section === 'notes' ? supportBlock(lang) : ''}
+  <p class="back"><a href="${path(lang, entry.section === 'story' ? 'my-story' : 'journal')}${entry.section === 'notes' ? '#notes' : ''}">← ${esc(entry.section === 'notes' ? c.archive : entry.section === 'story' ? t.all : t.diary)}</a></p>
   <p class="reading-notice">${esc(metricsNotice[lang])}</p>
 </main>
 <script src="/reading-metrics.js" defer></script>
@@ -376,7 +437,7 @@ for (const lang of langs) {
   const featuredPath = path(pick(featuredNote), featuredNote.slug);
   const alternates = langs.map((l) => [l, url(l, 'journal')]);
   alternates.push(['x-default', url('en', 'journal')]);
-  const journal = head({ lang, title: t.title, description: clip(t.intro + ' ' + t.storyIntro), canonical: url(lang, 'journal'), alternates, type: 'website' })
+  const journal = head({ lang, title: t.title, description: clip(t.intro), canonical: url(lang, 'journal'), alternates, type: 'website' })
     + topbar(lang, languageLinks(lang, langs, 'journal'))
     + `
 <main class="journal">
@@ -385,7 +446,7 @@ for (const lang of langs) {
     <h1>${esc(t.title)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
-  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=story.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
+  <section class="column-section" aria-labelledby="topics-title"><h2 class="shelf-title" id="topics-title">${esc(t.topicTitle)}</h2><ul class="cards column-cards">${t.topics.map(topic=>`<li><span class="t">${esc(topic)}</span></li>`).join('')}</ul></section>
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
@@ -401,19 +462,23 @@ for (const lang of langs) {
     <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>
     ${followBlock(lang)}
   </section>
-  <details class="shelf" id="story">
-    <summary><span class="shelf-title">${esc(t.story)}</span><span class="shelf-count">${story.length} ${esc(t.chapters)}</span><span class="shelf-icon" aria-hidden="true"></span></summary>
-    <div class="shelf-body">
-      <p class="shelf-intro">${esc(t.storyIntro)}</p>
-      <ol class="timeline">${story.map(chapter).join('')}</ol>
-    </div>
-  </details>
-<script>if(location.hash){const d=document.querySelector(location.hash);if(d&&d.tagName==='DETAILS')d.open=true}</script>
+  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=cases.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
+  <section class="column-section" id="story"><h2 class="shelf-title">${esc(t.story)}</h2><p class="shelf-intro">${esc(t.storyIntro)}</p><p><a class="column-action" href="${path(lang, 'my-story')}">${esc(t.story)} →</a></p><p><a href="${path(lang, 'now')}">${esc(t.learning)} →</a></p></section>
   ${supportBlock(lang)}
 </main>
 ` + footer(lang);
   await writeFile(`dist${prefix[lang]}/journal.html`, journal);
   sitemap.push(url(lang, 'journal'));
+  const storyAlternates = langs.map(l => [l, url(l, 'my-story')]);
+  storyAlternates.push(['x-default', url('en','my-story')]);
+  const storyPage = head({lang,title:t.storyTitle,description:t.storyText,canonical:url(lang,'my-story'),alternates:storyAlternates,type:'website'})
+    + topbar(lang,languageLinks(lang,langs,'my-story'))
+    + `<main class="journal"><header class="journal-head"><h1>${esc(t.story)}</h1><p class="intro">${esc(t.storyText)}</p></header><section class="column-section"><h2 class="shelf-title">${esc(professional[lang].title)}</h2><ol class="timeline">${cases.map(chapter).join('')}</ol></section><section class="column-section"><h2 class="shelf-title">${esc(t.all)}</h2><ol class="timeline">${story.map(chapter).join('')}</ol></section><p class="back"><a href="${path(lang,'journal')}">← ${esc(t.diary)}</a> · <a href="${path(lang,'now')}">${esc(t.learning)} →</a></p></main>` + footer(lang);
+  await writeFile(`dist${prefix[lang]}/my-story.html`,storyPage);
+  sitemap.push(url(lang,'my-story'));
+  for (const slug of archivedSlugs) {
+    await writeFile(`dist${prefix[lang]}/${slug}.html`, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Mari in Milan</title><link rel="stylesheet" href="/diary.css?v=18"></head><body><main class="journal"><h1>${esc(t.archived)}</h1><p><a href="${path(lang,'journal')}">${esc(t.diary)} →</a></p></main></body></html>`);
+  }
   const feed = [featuredNote, ...notes.filter(e => e !== featuredNote)].filter(e => e.versions[lang]);
   await writeFile(`dist${prefix[lang]}/column.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(c.name + ' · Mari in Milan')}</title><link>${url(lang, 'journal')}#notes</link><description>${esc(t.intro)}</description><language>${lang}</language><atom:link href="${origin}${prefix[lang]}/column.xml" rel="self" type="application/rss+xml"/>${feed.map(e => `<item><title>${esc(e.versions[lang].title)}</title><link>${url(lang, e.slug)}</link><guid isPermaLink="true">${url(lang, e.slug)}</guid><description>${esc(columnExcerpt(lang, e.slug, e.versions[lang].blocks[0].text))}</description>${e.published ? `<pubDate>${new Date(e.published + 'T00:00:00Z').toUTCString()}</pubDate>` : ''}</item>`).join('')}</channel></rss>\n`);
 }

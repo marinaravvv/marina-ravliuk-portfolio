@@ -22,6 +22,11 @@ Sometimes a client sees only a digital tool and asks about the price, without se
 
 In a digital project, price should relate not to the number of AI tools used, but to the agreed scope, implementation complexity and expected business value. I want to discuss with a client what can be measured after launch: work time, errors, service speed or another agreed indicator. And not promise an outcome before it has been tested.
 
+
+## How to assess a digital project
+
+Before agreeing on a budget, I would separate one-off implementation costs from recurring support, subscriptions and team training. Then I would define measurable benefits: time saved, fewer errors or faster service. This is a basis for assessing payback, not a promise of results.
+
 + A discount nobody asked for is an answer to your own fear, not to the client.
 
 + A client’s “no” isn’t a verdict on your price.

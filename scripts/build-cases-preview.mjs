@@ -6,22 +6,22 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 const pages = {
   uk: {
-    title: 'Кейси', path: '', homePath: '/ua/', diary: 'Щоденник', work: 'Працювати зі мною',
+    title: 'Кейси', path: '', homePath: '/ua/', diary: 'Журнал', work: 'Працювати зі мною',
     intro: 'Я будую не окремі сайти, а робочі системи: розбираю процес, створюю рішення й супроводжую його після запуску. Спершу клієнтські проєкти, частину з яких я веду на Digital Care, а далі мої власні AI-агенти, на яких я перевіряю те, що пропоную клієнтам. Тут лише те, що реально зроблено й працює.',
     before: 'Що було', did: 'Що я зробила', after: 'Що змінилося', stack: 'Інструменти', open: 'Відкрити проєкт', site: 'Сайт', review: 'Ви клієнт? Залишити відгук', own: 'AI-агенти: спершу перевіряю на собі', clients: 'Клієнтські проєкти', next: 'Куди я рухаюся далі: від окремих систем до того, щоб разом із командами змінювати, як працює весь бізнес. Тому у 2027 році я повертаюся до університету вивчати управління інноваціями.', cta: 'Маєте схожу задачу? Розкажіть про неї', support: 'Підтримати авторку', desc: 'Кейси Марини Равлюк: AI-агенти, автоматизація, навчальні платформи й цифрові продукти.',
   },
   en: {
-    title: 'Case studies', path: '/en', homePath: '/en/', diary: 'Diary', work: 'Work with me',
+    title: 'Case studies', path: '/en', homePath: '/en/', diary: 'Journal', work: 'Work with me',
     intro: 'I don’t build standalone websites, I build working systems: I map the process, build the solution and look after it once it’s live. First come client projects, some of which I run on Digital Care, then my own AI agents, where I test what I later offer clients. Only what was actually built and runs.',
     before: 'Before', did: 'What I built', after: 'What changed', stack: 'Tools', open: 'Open the project', site: 'Website', review: 'Client? Leave a review', own: 'AI agents: tested on myself first', clients: 'Client projects', next: 'Where I’m heading next: from single systems to working with teams on how the whole business runs. That’s why in 2027 I’m going back to university to study innovation management.', cta: 'Got a similar problem? Tell me about it', support: 'Support the author', desc: 'Case studies by Marina Ravliuk: AI agents, automation, learning platforms and digital products.',
   },
   it: {
-    title: 'Progetti', path: '/it', homePath: '/it/', diary: 'Diario', work: 'Lavora con me',
+    title: 'Progetti', path: '/it', homePath: '/it/', diary: 'Journal', work: 'Lavora con me',
     intro: 'Non costruisco semplici siti, costruisco sistemi che lavorano: analizzo il processo, creo la soluzione e la seguo dopo il lancio. Prima i progetti per clienti, alcuni dei quali seguo in Digital Care, poi i miei agenti AI, su cui provo ciò che propongo ai clienti. Solo ciò che è stato davvero realizzato e funziona.',
     before: 'Prima', did: 'Cosa ho realizzato', after: 'Cosa è cambiato', stack: 'Strumenti', open: 'Apri il progetto', site: 'Sito', review: 'Sei un cliente? Lascia una recensione', own: 'Agenti AI: prima li provo su di me', clients: 'Progetti per clienti', next: 'Dove sto andando: dai singoli sistemi al lavoro con i team su come funziona l’intera azienda. Per questo nel 2027 torno all’università per studiare gestione dell’innovazione.', cta: 'Hai un problema simile? Raccontamelo', support: 'Sostieni l’autrice', desc: 'Progetti di Marina Ravliuk: agenti AI, automazione, piattaforme didattiche e prodotti digitali.',
   },
   ru: {
-    title: 'Кейсы', path: '/ru', homePath: '/ru/', diary: 'Дневник', work: 'Работать со мной',
+    title: 'Кейсы', path: '/ru', homePath: '/ru/', diary: 'Журнал', work: 'Работать со мной',
     intro: 'Я строю не отдельные сайты, а рабочие системы: разбираю процесс, создаю решение и сопровождаю его после запуска. Сначала клиентские проекты, часть из которых я веду на Digital Care, а дальше мои собственные AI-агенты, на которых я проверяю то, что предлагаю клиентам. Здесь только то, что реально сделано и работает.',
     before: 'Что было', did: 'Что я сделала', after: 'Что изменилось', stack: 'Инструменты', open: 'Открыть проект', site: 'Сайт', review: 'Вы клиент? Оставить отзыв', own: 'AI-агенты: сначала проверяю на себе', clients: 'Клиентские проекты', next: 'Куда я двигаюсь дальше: от отдельных систем к тому, чтобы вместе с командами менять то, как работает весь бизнес. Поэтому в 2027 году я возвращаюсь в университет изучать управление инновациями.', cta: 'Похожая задача? Расскажите о ней', support: 'Поддержать автора', desc: 'Кейсы Марины Равлюк: AI-агенты, автоматизация, учебные платформы и цифровые продукты.',
   },

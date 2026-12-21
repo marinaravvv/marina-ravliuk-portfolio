@@ -2,43 +2,27 @@
   const copy = {
   "en": [
     "",
-    "Mari in Milan",
-    [
-      "This is my personal diary from Milan: the stories, choices and everyday moments that shape who I am.",
-      "I write about starting over, life in Italy, work, money and finding my professional identity.",
-      "My next chapter is about learning, business, strategy and digital innovation. I want to share that journey as it unfolds."
-    ],
-    "Open the diary"
+    "Mari in Milan · Journal",
+    "Business, strategy and digital innovation, seen through the eyes of an entrepreneur in Milan. I explore real business cases, customer experience, management decisions and the value of technology. I distinguish observation from evidence and hypotheses from results.",
+    "Read the journal"
   ],
   "uk": [
     "",
-    "Mari in Milan",
-    [
-      "Це мій особистий щоденник з Мілана: історії, рішення та щоденні моменти, які формують мене.",
-      "Пишу про новий початок, життя в Італії, роботу, гроші та пошук професійної ідентичності.",
-      "Мій наступний етап про навчання, бізнес, стратегію й цифрові інновації. Хочу ділитися цим шляхом поступово."
-    ],
-    "Відкрити щоденник"
+    "Mari in Milan · Журнал",
+    "Бізнес, стратегія та цифрові інновації очима підприємниці в Мілані. Досліджую реальні бізнес-кейси, клієнтський досвід, управлінські рішення та цінність технологій. Відокремлюю спостереження від доказів, а гіпотези від результатів.",
+    "Читати журнал"
   ],
   "it": [
     "",
-    "Mari in Milan",
-    [
-      "Questo è il mio diario personale da Milano: storie, scelte e momenti quotidiani che mi definiscono.",
-      "Scrivo di nuovi inizi, vita in Italia, lavoro, denaro e ricerca della mia identità professionale.",
-      "Il mio prossimo capitolo riguarda lo studio, il business, la strategia e l’innovazione digitale. Voglio condividere questo percorso mentre prende forma."
-    ],
-    "Apri il diario"
+    "Mari in Milan · Journal",
+    "Business, strategia e innovazione digitale attraverso lo sguardo di un’imprenditrice a Milano. Esploro casi aziendali reali, esperienza del cliente, decisioni manageriali e valore della tecnologia. Distinguo osservazioni, evidenze, ipotesi e risultati.",
+    "Leggi il journal"
   ],
   "ru": [
     "",
-    "Mari in Milan",
-    [
-      "Это мой личный дневник из Милана: истории, решения и повседневные моменты, которые формируют меня.",
-      "Пишу о новом начале, жизни в Италии, работе, деньгах и поиске профессиональной идентичности.",
-      "Мой следующий этап о знаниях, бизнесе, стратегии и цифровых инновациях. Хочу делиться этим путём постепенно."
-    ],
-    "Открыть дневник"
+    "Mari in Milan · Журнал",
+    "Бизнес, стратегия и цифровые инновации глазами предпринимательницы в Милане. Исследую реальные бизнес-кейсы, клиентский опыт, управленческие решения и ценность технологий. Различаю наблюдения, доказательства, гипотезы и результаты.",
+    "Читать журнал"
   ]
 };
   const title = document.querySelector("[data-diary-title]");
