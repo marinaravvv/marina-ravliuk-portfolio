@@ -3,10 +3,10 @@ await cp('editorial', 'dist', { recursive: true });
 const home = await readFile('dist/index.html', 'utf8');
 const origin = 'https://marinaravliuk.com';
 const pages = {
-  en: ["en","Marina Ravliuk | Business & Innovation","Marina Ravliuk in Milan. Entrepreneurship, business strategy, digital innovation, current digital projects and a personal learning journey."],
-  ua: ["uk","Марина Равлюк | Бізнес та інновації","Марина Равлюк у Мілані. Підприємництво, бізнес-стратегія, цифрові інновації, поточні цифрові проєкти та особистий шлях навчання."],
-  it: ["it","Marina Ravliuk | Business e innovazione","Marina Ravliuk a Milano. Imprenditoria, strategia aziendale, innovazione digitale, progetti digitali e un percorso personale di studio."],
-  ru: ["ru","Марина Равлюк | Бизнес и инновации","Марина Равлюк в Милане. Предпринимательство, бизнес-стратегия, цифровые инновации, текущие цифровые проекты и личный путь учёбы."],
+  en: ["en","Marina Ravliuk | Digital Innovation Manager","Marina Ravliuk in Milan. Entrepreneurship, business strategy, digital innovation, current digital projects and a personal learning journey."],
+  ua: ["uk","Марина Равлюк | Digital Innovation Manager","Марина Равлюк у Мілані. Підприємництво, бізнес-стратегія, цифрові інновації, поточні цифрові проєкти та особистий шлях навчання."],
+  it: ["it","Marina Ravliuk | Digital Innovation Manager","Marina Ravliuk a Milano. Imprenditoria, strategia aziendale, innovazione digitale, progetti digitali e un percorso personale di studio."],
+  ru: ["ru","Марина Равлюк | Digital Innovation Manager","Марина Равлюк в Милане. Предпринимательство, бизнес-стратегия, цифровые инновации, текущие цифровые проекты и личный путь учёбы."],
 };
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const alternates = Object.entries(pages).map(([route, [lang]]) =>
