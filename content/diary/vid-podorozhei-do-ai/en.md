@@ -16,7 +16,7 @@ This project taught me product thinking. Before the launch I was thinking about 
 
 At the school I had a team. At Mamma Mia Trips I didn't, and that turned out to be the most valuable part. For the first time I had to build everything myself: the idea, the product, the processes, the communication and whatever holds them together. And I noticed that what gave me the most satisfaction wasn't the events themselves, but the systems that make everything work.
 
-! I didn't change professions. I found what I actually love in mine.
+! I changed professions, but gradually understood what connects my experience.
 
 So I closed the project deliberately. Organising events took too much manual work and gave too little in return, and I already knew where I wanted to go next. Mamma Mia Trips wasn't a mistake. It was a step where I learned to build on my own and understood that I want to build systems.
 
@@ -27,6 +27,8 @@ Today I build AI agents and automations for businesses. Camps, trips and agents 
 This experience also made me think about growth. I realised I want to do more than build digital solutions: I want to understand why a business needs them, how they change processes and how to assess the value they create. That is why I am declaring 2027 my year of learning and preparing to apply for a master’s in innovation management in Milan. Digital Innovation Management is my next professional direction.
 
 > Every project I built taught me the next one. This one taught me to build without a team, led me to AI and showed me where to grow next.
+
+For me Mamma Mia Trips remains an example of product work: six meetups, over three hundred people meeting in person, a community of over a thousand, and the decision to stop when the operating model no longer matched my goal. Those numbers show the actual scale of what I organised; they do not prove financial success. I now want to approach new projects by connecting customer needs, the business model, operations and technology.
 
 + People come for the event and come back for their own people.
 

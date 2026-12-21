@@ -32,6 +32,8 @@ When I think about home now, I ask myself: where do I feel good right now? So fa
 
 > I don’t know where I’ll live next. I know what feeling I’m looking for.
 
+Milan is not only the place I live now, but also the environment where I want to develop professionally. I am learning to understand the local language and culture better and preparing for studies in innovation management. I am curious about Italian companies, their products and decisions, while recognising that I am still getting to know this market.
+
 + A plan B you never planned sometimes turns out better than plan A.
 
 + A one-way ticket disciplines you better than any coach.

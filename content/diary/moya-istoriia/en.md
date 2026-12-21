@@ -26,6 +26,8 @@ On 1 December 2021 the school opened with three classrooms and five teachers. Th
 
 For almost another year I combined the school with the lyceum, and in October 2022 I quit, not for heroic reasons but for purely arithmetical ones, because my day had simply run out of hours.
 
+Today I see my first lesson in product thinking here. Before opening the school, I tested demand through my own lessons, then compared rental costs with the way demand developed. When someone proposes a new digital product, I first want to understand who is willing to pay for it and which problem it solves. Technology comes after those questions.
+
 + The cheapest way to test an idea is to start with what’s already at hand. For me, it was a kitchen.
 
 + Count the boring things. Hourly rent that costs more than a full lease exists in every life, just under a different name.

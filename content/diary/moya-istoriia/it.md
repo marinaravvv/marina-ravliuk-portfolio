@@ -26,6 +26,8 @@ Il 1° dicembre 2021 la scuola ha aperto con tre aule e cinque insegnanti. Il pr
 
 Per quasi un altro anno ho tenuto insieme la scuola e il liceo, e nell’ottobre 2022 mi sono licenziata, non per eroismo ma per pura aritmetica, perché la mia giornata aveva semplicemente finito le ore.
 
+Oggi ci vedo la mia prima lezione di product thinking. Prima di aprire la scuola ho verificato la domanda con le mie lezioni, poi ho confrontato i costi dell’affitto con l’andamento della domanda. Quando qualcuno propone un nuovo prodotto digitale voglio prima capire chi sarebbe disposto a pagarlo e quale problema risolve. La tecnologia viene dopo.
+
 + Il modo più economico per testare un’idea è partire da quello che hai già. Per me era una cucina.
 
 + Contate le cose noiose. L’affitto a ore che costa più di quello intero esiste in ogni vita, solo con un altro nome.

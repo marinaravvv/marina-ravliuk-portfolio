@@ -16,9 +16,11 @@ That meant giving them more room, and the hardest part was accepting that they�
 
 ## What I handed over to the system
 
-To keep from drowning, I started handing over to the system everything that repeated every day: lesson bookings, payments, reminders, the timetable. I built the website and the bots, and in 2023 I put together our own digital platform for teaching and admin. Nobody hired me to do it; there just wasn’t enough of me to go round, and back then I had no idea that this forced automation would one day become my profession.
+To keep from drowning, I started handing over to the system everything that repeated every day: lesson bookings, payments, reminders, the timetable. I built the website and the bots, and in 2023 I put together our own digital platform for teaching and admin. Nobody hired me to do it; there just wasn’t enough of me to go round, and back then I had no idea that this experience with automation would become my first practical lesson in digital transformation.
 
 In autumn 2024 I moved to Milan, and the school kept running, both in Kyiv and online, because the team was there and I managed it remotely. That was the first time I saw that I had built something that didn’t rest on me alone, and it was a strange feeling: a little pride, and a little jealousy of my own system for coping so calmly without me.
+
+From a digital innovation management perspective, the challenge was not simply to make a website or a bot. It was to make two locations, the teams, payments, schedules and customers less dependent on my presence in every operation. The 2023 platform was part of that solution, and remote management from Milan demonstrated its practical value. I do not have exact time-saving measurements from that period, so I will not invent percentages.
 
 + If everything passes through you, you’re not the manager, you’re the bottleneck.
 

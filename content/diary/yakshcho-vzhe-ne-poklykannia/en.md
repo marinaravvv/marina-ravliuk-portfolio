@@ -20,6 +20,8 @@ Now I think that knowing when to finish something important is as much a strateg
 
 > But I took with me the ability to start small, bring people together and see an idea through to its first launch. Later all of it came in useful in a completely different line of work.
 
+I take into my new direction not the title of my previous profession, but its skills: product creation, customer work, team management, communication and building processes. I do not think they automatically make me an expert in every industry. That is why I want to complement my practical experience with foundational business and innovation knowledge.
+
 + Years invested don’t oblige you to carry on.
 
 + A calling has an expiry date. It’s more honest to notice it than to let it lapse.

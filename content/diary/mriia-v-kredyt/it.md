@@ -26,6 +26,8 @@ Ricordo bene perché chiedevo soldi: volevo aprire un’attività mia e non avev
 
 Il pensiero strategico, come lo capisco adesso, non comincia dai grandi piani ma dalla disponibilità a guardare i numeri spiacevoli. Finché ti nascondi da loro, non stai pianificando, stai solo reagendo, e tutte le tue decisioni le prende la paura, non tu.
 
+Per questo oggi mi interessa la contabilità come base del management. Un’idea può piacere ai clienti, ma l’azienda deve conoscere costi, flussi di cassa e rischi. Se valutassi un nuovo progetto vorrei vedere, accanto a un bel piano, un modello finanziario e uno scenario in caso di domanda inferiore alle aspettative.
+
 + La parola «temporaneo» va letta con la stessa attenzione di un contratto.
 
 + Il numero spaventoso che guardi è più piccolo di quello da cui ti nascondi.

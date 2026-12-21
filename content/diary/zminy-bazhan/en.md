@@ -14,6 +14,8 @@ Psychologists have noticed that we are bad at predicting what will make us happy
 
 From time to time I ask myself whether I still want the life I tried to build a few years ago. I like that the answer doesn’t have to be the same. Seneca advised reviewing your day every evening. For now I do it once every few months, but honestly.
 
+Strategy, like life, needs to be revisited. Not every idea I once invested time in must remain a priority forever. My plan for 2027 is therefore not to take on the maximum number of new projects, but to choose a direction, study consistently and gradually deepen my business and digital innovation skills.
+
 + Desires change quietly. It’s worth checking now and then whether they’re still yours.
 
 + A plan written for your former self may not fit your present one.

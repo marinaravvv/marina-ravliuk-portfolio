@@ -20,6 +20,8 @@ Sul telefono posso avere un orario perfetto. L’autobus, a quanto pare, non lo 
 
 > E se l’autobus mi passa di nuovo davanti, posso comunque arrabbiarmi ed essere felice di vivere proprio qui.
 
+Anche le giornate normali a Milano mi insegnano a osservare. Come passeggera, cliente o utente di un servizio vedo che la promessa e l’esperienza reale possono essere diverse. È un piccolo promemoria sul customer journey: migliorare ciò che aiuta davvero le persone in un giorno normale, non solo ciò che è bello in una presentazione.
+
 + La vita in foto e la vita per strada sono due versioni diverse. Entrambe vere, ma si vive nella seconda.
 
 + Casa si sente in un giorno qualunque, non in un giorno di festa.

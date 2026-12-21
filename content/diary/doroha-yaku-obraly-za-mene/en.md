@@ -40,6 +40,8 @@ Sartre wrote that we are condemned to be free, because even refusing to choose i
 
 The girl who organised contests and imagined herself on stage never disappeared. She was just waiting a long time for me to open the settings menu. And honestly, there are far more options there than I was ever told.
 
+I am not starting my professional life from zero: I bring teaching, building a team, managing a school and selling a business with me. Digital Innovation Management is my next step, not an attempt to erase the years before it. I want to learn how to connect management, finance, strategy and technology in the same decision.
+
 + Default settings are convenient precisely because nobody chose them. It is worth opening the menu at least once.
 
 + Someone else's plan can be written with love and still not fit you.

@@ -20,6 +20,8 @@ Pascal wrote that all of humanity’s problems stem from our inability to sit qu
 
 > Some guests stayed with me precisely because of what we never said on air.
 
+Those four podcast episodes were practice in doing research through conversation. In business and digital product work I want to use the same principle: first listen to how people describe their actual problem, then formulate a solution. Otherwise it is possible to create a beautiful product that nobody needs.
+
 + The most important thing in a conversation often comes after the pause, not instead of it.
 
 + Wanting to be paid for sincere work doesn’t contradict sincerity.

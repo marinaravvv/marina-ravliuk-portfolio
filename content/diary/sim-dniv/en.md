@@ -20,6 +20,8 @@ After this trip I began to look differently at the most ordinary things. The lig
 
 > For me, money equals freedom of choice.
 
+This is also a story about how circumstances affect decisions. Timely information, reliable access to tools and a chance to rest change how people can work. When I think about digital innovation, I want to remember users and the environment they live in, not only the system's features.
+
 + Comfort isn’t a luxury when it’s the condition for thinking and working.
 
 + The most valuable things quickly become background. Sometimes you have to turn off the light to see them.

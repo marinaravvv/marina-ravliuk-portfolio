@@ -24,6 +24,8 @@ Sinceramente, non sono ancora sicura di aver imparato a fermarmi in tempo. Ora a
 
 Dopo le cure sono tornata a poco a poco alle mie solite cose. E mi sono sorpresa a desiderare, prima di tutto, una giornata normale e tranquilla.
 
+Dopo questa esperienza guardo all’efficienza in modo diverso. Il numero di progetti e il calendario pieno non dimostrano che un’attività sia organizzata bene. I cambiamenti operativi devono ridurre la dipendenza da una persona e lasciare al team un carico realistico. È una questione di management, non solo di automazione.
+
 + Un’ora vuota nel calendario non è una minaccia. È il posto dove puoi sentirti.
 
 + Essere necessaria e stare bene non sono la stessa cosa.

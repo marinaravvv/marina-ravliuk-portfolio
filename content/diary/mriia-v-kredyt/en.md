@@ -26,6 +26,8 @@ I remember well why I borrowed: I wanted to start my own business and had no bac
 
 Strategic thinking, as I now understand it, doesn’t begin with big plans but with a willingness to look at unpleasant numbers. While you hide from them, you aren’t planning, you’re only reacting, and all your decisions are made by fear rather than by you.
 
+That is why financial accounting interests me now as a foundation for management. Customers may love an idea, but a business still needs to understand its costs, cash flow and risks. If I were assessing a new project today, alongside the appealing plan I would want to see a financial model and a scenario for demand falling below expectations.
+
 + The word “temporary” deserves as careful a reading as a contract.
 
 + The scary number you look at is smaller than the one you hide from.

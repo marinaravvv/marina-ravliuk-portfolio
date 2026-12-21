@@ -22,6 +22,8 @@ Per me può essere un tono brusco che dimentico in un’ora. Un’altra persona 
 
 Oggi mi è facile pensarla così. Domani forse mi irriterò di nuovo in fila per una sciocchezza. Non sono diventata una santa per una brioche. Ma forse allora mi ricorderò di quella panchina, del tè caldo e di quanto poco sapessi della donna con cui avevo appena litigato.
 
+Questa attenzione conta anche nel lavoro di squadra. Prima di spiegare un errore con il carattere o la motivazione di una persona, conviene guardare carico, istruzioni e condizioni di lavoro. Non elimina la responsabilità, ma aiuta a cercare la causa invece di una persona da incolpare.
+
 + La nostra durezza la spieghiamo con la stanchezza, quella degli altri con il carattere. Vale la pena scambiarle ogni tanto.
 
 + La tensione che non noti esce dove il filo è più sottile.

@@ -40,6 +40,8 @@ Sartre scriveva che l'uomo è condannato a essere libero, perché anche rinuncia
 
 La bambina che organizzava concorsi e si immaginava su un palco non è mai sparita. Ha solo aspettato a lungo che aprissi il menu delle impostazioni. E, a dire il vero, lì dentro ci sono molte più opzioni di quante me ne avessero mai raccontate.
 
+Non ricomincio da zero: porto con me l’esperienza dell’insegnamento, della costruzione di un team, della gestione e della vendita di un’attività. Il Digital Innovation Management è il mio prossimo passo, non un tentativo di cancellare gli anni precedenti. Voglio imparare a unire management, finanza, strategia e tecnologia in una decisione.
+
 + Le impostazioni predefinite sono comode proprio perché nessuno le ha scelte. Vale la pena aprire il menu almeno una volta.
 
 + Il piano di un altro può essere scritto con amore e comunque non essere adatto a te.

@@ -16,9 +16,11 @@ When I was covering one loan with another, I thought above all about the next pa
 
 Now, when I name a price, I think about how many hours I’ll give to the work. And whether I’d agree to it for the same sum if I weren’t afraid the client would leave. I think this question shows how much I have grown: I used to calculate how not to lose a client, and now I calculate how not to lose myself in the work I take on.
 
-Sometimes a client sees how much time AI saves and asks about the price. I explain what I’m responsible for: how everything is set up, what is tested before launch and how the system will work for the team. The machine works fast. Responsibility for what it does still rests with a person.
+Sometimes a client sees only a digital tool and asks about the price, without seeing the work behind its implementation. I explain what I’m responsible for: how everything is set up, what is tested before launch and how the system will work for the team. The machine works fast. Responsibility for what it does still rests with a person.
 
 > Sometimes, after the price is named, there’s silence. I used to rush to fill it. Now I let it be.
+
+In a digital project, price should relate not to the number of AI tools used, but to the agreed scope, implementation complexity and expected business value. I want to discuss with a client what can be measured after launch: work time, errors, service speed or another agreed indicator. And not promise an outcome before it has been tested.
 
 + A discount nobody asked for is an answer to your own fear, not to the client.
 
