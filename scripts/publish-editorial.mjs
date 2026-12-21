@@ -3,10 +3,10 @@ await cp('editorial', 'dist', { recursive: true });
 const home = await readFile('dist/index.html', 'utf8');
 const origin = 'https://marinaravliuk.com';
 const pages = {
-  ua: ['uk', 'Марина Равлюк | AI-агенти, автоматизація та цифрові системи', 'Марина Равлюк, незалежна розробниця з Мілана. Створюю AI-агентів, автоматизую бізнес-процеси й розробляю цифрові системи.'],
-  en: ['en', 'Marina Ravliuk | AI Agents, Automation & Digital Systems', 'Marina Ravliuk builds AI agents, automates business workflows and develops digital systems. Independent developer based in Milan, Italy.'],
-  it: ['it', 'Marina Ravliuk | Agenti AI, automazione e sistemi digitali', 'Marina Ravliuk, sviluppatrice indipendente a Milano. Sviluppo agenti AI e sistemi digitali e automatizzo i processi aziendali.'],
-  ru: ['ru', 'Марина Равлюк | ИИ-агенты, автоматизация и цифровые системы', 'Марина Равлюк, независимая разработчица из Милана. Создаю ИИ-агентов и цифровые системы, автоматизирую бизнес-процессы.'],
+  en: ["en","Marina Ravliuk | Business & Innovation","Marina Ravliuk in Milan. Entrepreneurship, business strategy, digital innovation, current digital projects and a personal learning journey."],
+  ua: ["uk","Марина Равлюк | Бізнес та інновації","Марина Равлюк у Мілані. Підприємництво, бізнес-стратегія, цифрові інновації, поточні цифрові проєкти та особистий шлях навчання."],
+  it: ["it","Marina Ravliuk | Business e innovazione","Marina Ravliuk a Milano. Imprenditoria, strategia aziendale, innovazione digitale, progetti digitali e un percorso personale di studio."],
+  ru: ["ru","Марина Равлюк | Бизнес и инновации","Марина Равлюк в Милане. Предпринимательство, бизнес-стратегия, цифровые инновации, текущие цифровые проекты и личный путь учёбы."],
 };
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const alternates = Object.entries(pages).map(([route, [lang]]) =>
@@ -34,7 +34,7 @@ for (const route of ['', ...Object.keys(pages)]) {
         alternateName: ['Marina Rav', 'Marina Ravliuk', 'Марина Равлюк'],
         url: origin + '/',
         sameAs: ['https://www.instagram.com/marinaravvv/', 'https://www.threads.com/@marinaravvv', 'https://www.linkedin.com/in/marina-rav-609504b9/'],
-        jobTitle: 'AI Agents & Automation Developer',
+        knowsAbout: ['Entrepreneurship', 'Business Strategy', 'Digital Innovation', 'Business Automation'],
         description,
       },
     }) + '</script>',
