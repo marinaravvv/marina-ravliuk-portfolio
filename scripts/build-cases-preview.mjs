@@ -93,12 +93,15 @@ const leadDemo = {
   }
 };
 
-const serviceNames = {
-  uk: { label: 'Кроки', 1: '01 · Розбір процесу', 2: '02 · Створення системи', 3: '03 · Супровід Digital Care' },
-  en: { label: 'Steps', 1: '01 · Process review', 2: '02 · Building the system', 3: '03 · Digital Care support' },
-  it: { label: 'Passi', 1: '01 · Analisi del processo', 2: '02 · Realizzazione del sistema', 3: '03 · Assistenza Digital Care' },
-  ru: { label: 'Шаги', 1: '01 · Разбор процесса', 2: '02 · Создание системы', 3: '03 · Сопровождение Digital Care' },
-};
+Object.assign(pages.uk,{"before": "Бізнес-задача", "role": "Моя роль і підхід", "did": "Реалізоване рішення", "after": "Результат", "competencies": "Компетенції", "own": "Власні проєкти та експерименти", "desc": "Проєкти Марини Равлюк: управління цифровими продуктами, бізнес-процеси, впровадження та інновації."});
+Object.assign(pages.en,{"before": "Business challenge", "role": "My role and approach", "did": "Delivered solution", "after": "Outcome", "competencies": "Competencies", "own": "Independent projects and experiments", "desc": "Marina Ravliuk’s projects: digital product management, business processes, implementation and innovation."});
+Object.assign(pages.it,{"before": "Esigenza aziendale", "role": "Il mio ruolo e approccio", "did": "Soluzione realizzata", "after": "Risultato", "competencies": "Competenze", "own": "Progetti indipendenti ed esperimenti", "desc": "Progetti di Marina Ravliuk: prodotti digitali, processi aziendali, implementazione e innovazione."});
+Object.assign(pages.ru,{"before": "Бизнес-задача", "role": "Моя роль и подход", "did": "Реализованное решение", "after": "Результат", "competencies": "Компетенции", "own": "Собственные проекты и эксперименты", "desc": "Проекты Марины Равлюк: цифровые продукты, бизнес-процессы, внедрение и инновации."});
+Object.assign(leadDemo.uk,{"label": "ВЛАСНИЙ ЕКСПЕРИМЕНТ · ОПТИМІЗАЦІЯ ПРОДАЖІВ", "title": "AI Lead Qualification: процес первинної оцінки заявок", "lede": "Як стандартизувати роботу з вхідними заявками та залишити рішення за командою продажів.", "p": "Типова бізнес-задача: заявки з різних джерел потребують первинної оцінки, пріоритету й запису в CRM. Це сценарій для дослідження, а не діагностика конкретної компанії.", "role": "Я визначила критерії пріоритизації (потреба, бюджет, термін), правила валідації та контроль людини перед надсиланням листа.", "solution": "Реалізоване рішення", "s": "Створила прототип: webhook приймає заявку, AI визначає пріоритет High / Medium / Low, Google Sheets зберігає структуровані дані, Gmail готує ненадіслану чернетку для перевірки.", "competencies": "Sales process design · AI evaluation · Data validation · Human oversight", "cta": "Обговорити ваш процес продажів"});
+Object.assign(leadDemo.en,{"label": "INDEPENDENT EXPERIMENT · SALES PROCESS OPTIMIZATION", "title": "AI Lead Qualification: designing the intake process", "lede": "Standardising inbound lead assessment while keeping the sales team in control.", "p": "A typical business challenge: inquiries from several sources need initial assessment, prioritisation and CRM capture. This is a research scenario, not an assessment of a specific company.", "role": "I defined prioritisation criteria (need, budget and timing), validation rules and human review before sending an email.", "solution": "Delivered solution", "s": "I built a prototype: a webhook accepts an inquiry, AI assigns High / Medium / Low priority, Google Sheets stores structured data and Gmail creates an unsent draft for review.", "competencies": "Sales process design · AI evaluation · Data validation · Human oversight", "cta": "Discuss your sales process"});
+Object.assign(leadDemo.it,{"label": "ESPERIMENTO INDIPENDENTE · OTTIMIZZAZIONE DEL PROCESSO COMMERCIALE", "title": "AI Lead Qualification: progettare il processo di valutazione", "lede": "Standardizzare la valutazione delle richieste mantenendo il controllo al team commerciale.", "p": "Un’esigenza aziendale tipica: valutare, assegnare priorità e registrare nel CRM richieste provenienti da più canali. È uno scenario di ricerca, non l’analisi di un’azienda specifica.", "role": "Ho definito criteri di priorità (esigenza, budget e tempi), regole di validazione e revisione umana prima dell’invio.", "solution": "Soluzione realizzata", "s": "Ho creato un prototipo: il webhook riceve la richiesta, l’AI assegna priorità High / Medium / Low, Google Sheets registra i dati strutturati e Gmail prepara una bozza non inviata per la revisione.", "competencies": "Progettazione dei processi commerciali · Valutazione AI · Validazione dati · Supervisione umana", "cta": "Parliamo del tuo processo commerciale"});
+Object.assign(leadDemo.ru,{"label": "СОБСТВЕННЫЙ ЭКСПЕРИМЕНТ · ОПТИМИЗАЦИЯ ПРОДАЖ", "title": "AI Lead Qualification: процесс первичной оценки заявок", "lede": "Как стандартизировать оценку входящих заявок, сохраняя контроль команды продаж.", "p": "Типичная задача бизнеса: заявки из разных каналов требуют оценки, приоритизации и записи в CRM. Это исследовательский сценарий, а не анализ конкретной компании.", "role": "Я определила критерии приоритизации (потребность, бюджет, сроки), правила валидации и проверку человеком до отправки письма.", "solution": "Реализованное решение", "s": "Создала прототип: webhook принимает заявку, AI определяет приоритет High / Medium / Low, Google Sheets сохраняет структурированные данные, Gmail создаёт неотправленный черновик для проверки.", "competencies": "Проектирование продаж · Оценка AI · Валидация данных · Человеческий контроль", "cta": "Обсудить ваш процесс продаж"});
+const serviceNames = {"uk": {"label": "Послуги", "1": "Аналіз бізнес-процесів", "2": "Цифровий продукт і впровадження", "3": "Адаптація та підтримка"}, "en": {"label": "Services", "1": "Business process analysis", "2": "Digital product & implementation", "3": "Adoption & ongoing support"}, "it": {"label": "Servizi", "1": "Analisi dei processi aziendali", "2": "Prodotti digitali e implementazione", "3": "Adozione e assistenza"}, "ru": {"label": "Услуги", "1": "Анализ бизнес-процессов", "2": "Цифровой продукт и внедрение", "3": "Адаптация и поддержка"}};
 const labels = { uk: 'UA', en: 'EN', it: 'IT', ru: 'RU' };
 const supportUrl = 'https://buy.stripe.com/5kQaEXgE2fYv7Oy6Hg77O05';
 
@@ -150,10 +153,14 @@ for (const [lang, page] of Object.entries(pages)) {
   <p class="client">${esc(t.client)}</p>
   <h3>${esc(page.before)}</h3>
   <p>${esc(t.before)}</p>
+  <h3>${esc(page.role)}</h3>
+  <p>${esc(t.role)}</p>
   <h3>${esc(page.did)}</h3>
   <ul>${t.did.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
   <h3>${esc(page.after)}</h3>
   <p>${esc(t.after)}</p>
+  <h3>${esc(page.competencies)}</h3>
+  <p>${esc(t.competencies)}</p>
   <div class="case-foot"><small>${esc(page.stack)}: ${esc(c.stack)}</small>${btns ? `<div class="case-btns">${btns}</div>` : ''}</div>
 </li>`;
   };
@@ -164,9 +171,10 @@ for (const [lang, page] of Object.entries(pages)) {
       <p class="kicker">${demo.label}</p>
       <h2>${demo.title}</h2><p class="lead-case-lede">${demo.lede}</p>
       <figure><img src="/assets/cases/lead/visual-01.png" alt="Webhook, OpenAI, JSON, Google Sheets and Gmail"><figcaption>${demo.caption}</figcaption></figure>
-      <div class="lead-case-details"><section><h3>${demo.problem}</h3><p>${demo.p}</p></section><section><h3>${demo.solution}</h3><p>${demo.s}</p></section></div>
+      <div class="lead-case-details"><section><h3>${demo.problem}</h3><p>${demo.p}</p></section><section><h3>${esc(page.role)}</h3><p>${esc(demo.role)}</p></section><section><h3>${demo.solution}</h3><p>${demo.s}</p></section></div>
       <section><h3>${demo.result}</h3><p>${demo.r}</p>
       <figure><img src="/assets/cases/lead/visual-06.png" alt="HTTP 200, CRM record and Gmail draft verified"><figcaption>${demo.caption}</figcaption></figure></section>
+      <section><h3>${esc(page.competencies)}</h3><p>${esc(demo.competencies)}</p></section>
       <h3>${demo.video}</h3><video controls playsinline preload="metadata" poster="/assets/cases/lead/visual-01.png" src="/assets/cases/lead/Demo.mp4"></video>
       <p><a class="lead-case-cta" href="${page.homePath}#project-form">${demo.cta} ↗</a></p>
     </article>`;
