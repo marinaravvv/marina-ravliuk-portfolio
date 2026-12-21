@@ -1,15 +1,15 @@
-# What is behind a mistake: the person or the process?
+# Before blaming a person, check the process
 
-^ One day I accidentally stepped ahead of a woman in a queue. We argued, and I spent much longer thinking about the exchange than it had lasted. I knew only what I had seen, yet I rushed to judge the person.
+^ One day I accidentally stepped in front of a woman in a queue. We argued, and I kept thinking about that one-minute dispute. How much we decide about people while knowing so little about them!
 
-It reminds me of working with teams. When a customer receives no reply or a teacher makes a timetable mistake, it is easy to focus on the individual. Before drawing conclusions, however, it is worth examining the process.
+Business can be similar. A customer didn't receive a reply, a teacher made a scheduling mistake, an order was lost. It's easy to say that someone wasn't paying attention.
 
-## Three questions for a manager
+## Three questions I would ask first
 
-Did the person have the information and instructions they needed? Was the workload reasonable for the time available? Was it clear who owned the next step?
+Did the person have the information they needed? Could they complete the task in the available time? Was it clear who owned the next action?
 
-That does not excuse every mistake. It helps identify its cause. If the same mistake recurs across different people, examine the system instead of simply asking everyone to pay more attention.
+These questions don't remove accountability for mistakes. They help distinguish an isolated error from a problem with the way work is organised.
 
-! Good digital tools support people rather than creating more work for them.
+If different people repeatedly lose the same kind of inquiry, another instruction to “be more careful” may not change much. Perhaps the channels need to be consolidated, the handoff adjusted or ownership clarified. Only then decide whether automation is necessary.
 
-When evaluating a new tool, look beyond speed: consider workload, clarity and team feedback. This is the side of change management I want to explore.
+I like the idea of technology that makes people's work easier rather than adding yet another window to their screens.

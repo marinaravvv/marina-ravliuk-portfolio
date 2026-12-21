@@ -1,15 +1,15 @@
-# Dietro un errore: la persona o il processo?
+# Prima di incolpare una persona, controlla il processo
 
-^ Un giorno ho superato involontariamente una donna in fila. Abbiamo discusso e io ho ripensato a quell’episodio molto più a lungo di quanto fosse durato. Conoscevo solo quello che avevo visto, eppure avevo già giudicato la persona.
+^ Un giorno mi sono messa per sbaglio davanti a una signora in fila. Abbiamo discusso e io ho ripensato a lungo a quel minuto. Quante cose decidiamo sulle persone sapendo così poco di loro!
 
-Mi ricorda il lavoro con i team. Se un cliente non riceve risposta o un docente sbaglia un orario, è facile concentrarsi sulla persona. Prima di trarre conclusioni, però, bisogna esaminare il processo.
+Nel business può succedere qualcosa di simile. Un cliente non riceve risposta, un insegnante sbaglia l'orario, un ordine si perde. È facile dire che qualcuno è stato disattento.
 
-## Tre domande per chi gestisce un team
+## Tre domande che farei per prime
 
-La persona aveva le informazioni e le istruzioni necessarie? Il carico di lavoro era adeguato al tempo disponibile? Era chiaro chi fosse responsabile del passaggio successivo?
+La persona aveva le informazioni necessarie? Poteva svolgere il compito nel tempo disponibile? Era chiaro chi fosse responsabile dell'azione successiva?
 
-Non significa giustificare ogni errore, ma cercarne la causa. Se l’errore si ripete con persone diverse, è utile esaminare il sistema, anziché chiedere semplicemente maggiore attenzione.
+Queste domande non eliminano la responsabilità degli errori. Aiutano a distinguere un errore isolato da un problema nell'organizzazione del lavoro.
 
-! Un buon strumento digitale aiuta le persone, senza aumentare inutilmente il loro lavoro.
+Se persone diverse perdono ripetutamente lo stesso tipo di richiesta, un'altra istruzione a «fare più attenzione» potrebbe cambiare poco. Forse occorre unificare i canali, modificare il passaggio delle richieste o chiarire le responsabilità. Solo dopo decidere se serva l'automazione.
 
-Per valutare uno strumento, oltre alla velocità considero il carico di lavoro, la chiarezza e il feedback del team. È questo l’aspetto del change management che voglio approfondire.
+Mi piace l'idea di una tecnologia che semplifica il lavoro delle persone invece di aggiungere un'altra finestra sullo schermo.

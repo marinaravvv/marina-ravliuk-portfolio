@@ -1,15 +1,15 @@
-# Perché la strategia comincia dopo la decisione
+# Una strategia che arriva fino a lunedì
 
-^ La sera posso pianificare i prossimi dieci anni. La mattina a volte perdo contro la sveglia. Un piccolo esempio della differenza tra intenzione ed esecuzione.
+^ La sera riesco a pianificare i prossimi dieci anni. La mattina a volte perdo contro la sveglia. Tra una decisione e la sua esecuzione c'è un passaggio piccolo, ma importante.
 
-Quando gestivo due scuole, decidere che l’attività dovesse funzionare senza la mia presenza costante non bastava. Servivano responsabilità chiare per orari, pagamenti e comunicazione, e informazioni accessibili al team.
+Quando gestivo le scuole volevo che funzionassero senza la mia presenza costante. Il desiderio da solo non cambiava nulla. Servivano responsabilità chiare per orari, pagamenti e comunicazione, e informazioni accessibili al team.
 
-## Dalla strategia all’azione
+## Come capire se una decisione funziona
 
-Partire dal risultato desiderato: per esempio, non dover più sommare manualmente le ore dei docenti. Descrivere il processo, assegnare le responsabilità e scegliere un indicatore: tempo necessario per un report, frequenza degli errori o richieste che necessitano dell’intervento della titolare.
+Immaginiamo una responsabile che dedica troppo tempo a contare le ore degli insegnanti. Prima di acquistare un nuovo servizio, descriverei il processo attuale: chi fornisce i dati, quanto tempo richiede il report e dove si verificano gli errori.
 
-Non serve acquistare subito uno strumento AI. Prima capire il processo attuale, poi confrontare lo stesso indicatore e verificare che il nuovo metodo funzioni davvero per il team.
+Poi si può modificare il flusso, assegnare responsabilità o introdurre uno strumento. Dopo un periodo concordato, confrontare tempi del report, errori e facilità d'uso per il team. Forse la tecnologia aiuterà. O forse prima conviene eliminare un passaggio inutile.
 
-! La strategia diventa concreta quando cambia il lavoro quotidiano.
+È questo che mi interessa della gestione dell'innovazione: non quanti strumenti nuovi si usano in azienda, ma cosa cambia per le persone e per il business.
 
-Voglio applicare lo stesso approccio allo studio: piccole azioni, un risultato concreto e verifiche periodiche. Non dieci anni di promesse, ma un prossimo passo possibile.
+Un piano che si può mettere in pratica lunedì mi interessa più di un piano perfetto per dieci anni.

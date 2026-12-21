@@ -1,29 +1,11 @@
-# Quando ho lasciato andare l’istruzione
+# Vendere una scuola senza ripartire da zero
 
-^ Ricordo la cucina, una tazza di tè freddo e la lista delle cose da fare sul portatile. Mi aggrappavo all’istruzione da molto tempo.
+^ Nel settembre 2025 ho venduto la mia scuola. La cosa più strana non è stata nemmeno la decisione, ma quanto tempo mi è servito per abituarmi alla domanda: «Di cosa ti occupi?».
 
-Era il lavoro da cui era nata la mia indipendenza, e le persone intorno a me si erano abituate a vederci la mia vocazione. «Ma ti sei impegnata così tanto», dicevano. Me lo ripetevo anch’io, soprattutto nei giorni in cui avevo più voglia di tirare il fiato.
+Ho insegnato per anni, creato una scuola e un team e imparato a gestire l'attività a distanza. È stata una parte importante della mia vita. Ma più investivo nell'istruzione, più era difficile ammettere che desideravo qualcosa di diverso.
 
-Più anni investivo nell’istruzione, più era difficile ammettere con me stessa che non lo volevo più. Gli economisti la chiamano fallacia dei costi irrecuperabili: continuiamo a fare qualcosa solo perché ci abbiamo già investito tanto. Conoscevo il termine. Questo non mi ha impedito di esserne per anni l’esempio perfetto.
+Poi ho capito che cambiare direzione non cancella l'esperienza. Creare prodotti, lavorare con i clienti, negoziare, organizzare le persone e prendere decisioni sono competenze che mi sono rimaste.
 
-## Una decisione silenziosa
+La tecnologia è diventata un modo per applicarle in un altro settore. Ora voglio comprendere meglio il business: finanza, strategia, mercati e gestione del cambiamento. Per questo mi preparo a un nuovo capitolo universitario.
 
-Non avevo ancora un piano su cosa fare dopo. Ogni mattina aprivo il portatile con un peso sul petto.
-
-Quando ho aperto la scuola, volevo proprio questa vita. Quando le cose sono cambiate, faticavo a credere a me stessa. Come se la vocazione si ricevesse una volta per sempre, come un passaporto, e non come un abbonamento che si può anche non rinnovare.
-
-! Ho chiuso il portatile e per la prima volta mi sono concessa un pensiero semplice: posso smettere di volerlo.
-
-Nel settembre 2025 ho venduto la mia attività educativa a Kyiv. Mi spaventava che dopo tanti anni una parte della risposta alla domanda «chi sei?» sparisse semplicemente. Eraclito direbbe che tutto scorre. Io aggiungerei: soprattutto le risposte alla domanda «chi sei?».
-
-Oggi penso che saper chiudere al momento giusto qualcosa di importante sia un’abilità strategica quanto saper cominciare. Parliamo molto del coraggio degli inizi e molto meno del coraggio dei finali, anche se è proprio il finale a fare spazio al capitolo successivo.
-
-> Ma ho portato con me la capacità di partire in piccolo, riunire le persone e portare un’idea fino al primo lancio. Più avanti tutto questo mi è servito in un lavoro completamente diverso.
-
-Nel nuovo percorso porto non il titolo della mia professione precedente, ma le competenze: creazione di prodotti, lavoro con i clienti, gestione del team, comunicazione e processi. Non penso che questo mi renda automaticamente esperta di ogni settore. Per questo voglio integrare l’esperienza pratica con conoscenze di base su business e innovazione.
-
-+ Gli anni investiti non ti obbligano a continuare.
-
-+ Una vocazione ha una data di scadenza. È più onesto accorgersene che lasciarla scadere.
-
-+ Le competenze non restano nel vecchio lavoro. Traslocano con te.
+Chiamo il 2027 il mio anno dell'apprendimento e dell'identità. Non perché debba reinventarmi da zero. Voglio mettere insieme quello che so già e quello che desidero ancora imparare.

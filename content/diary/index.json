@@ -1,11 +1,5 @@
 [
   {
-    "slug": "perestaty-movchaty",
-    "section": "story",
-    "theme": "roots",
-    "image": "perestaty-movchaty"
-  },
-  {
     "slug": "doroha-yaku-obraly-za-mene",
     "section": "story",
     "theme": "path",
@@ -68,13 +62,7 @@
   {
     "slug": "shcho-iak-vona-vtomylasia",
     "section": "notes",
-    "theme": "psychology",
+    "theme": "management",
     "image": "shcho-iak-vona-vtomylasia"
-  },
-  {
-    "slug": "zminy-bazhan",
-    "section": "story",
-    "theme": "philosophy",
-    "image": "zminy-bazhan"
   }
 ]

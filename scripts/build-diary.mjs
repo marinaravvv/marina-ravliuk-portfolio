@@ -212,6 +212,23 @@ const themes = {
   ru: { roots: 'Корни', path: 'Путь', start: 'Первое дело', debt: 'Долги', choice: 'Выбор', health: 'Тело', voice: 'Голос', team: 'Команда', burnout: 'Усталость', move: 'Переезд', home: 'Дом', letgo: 'Отпустить', next: 'Новое', strategy: 'Стратегия', money: 'Деньги', psychology: 'Психология', philosophy: 'Философия' },
 };
 
+Object.assign(ui.uk,{"intro": "Я пишу про бізнес, людей і рішення, які змінюють те, як ми працюємо. Історії з мого підприємницького досвіду, спостереження з Мілана й питання про цифрові інновації, на які я шукаю відповіді.", "storyIntro": "П’ять особистих розділів: від Сокирян і першої професії до Мілана та нового етапу навчання.", "storyText": "Я Марина Равлюк. Тут п’ять невеликих розділів про те, як змінювалися мої плани, робота й уявлення про себе."});
+Object.assign(professional.uk,{"title": "Історії з бізнесу", "intro": "Три історії про мої власні проєкти: як я починала, розвивала справу та вирішувала, що робити далі."});
+Object.assign(themes.uk,{"management": "Управління людьми", "money": "Бізнес і ціна"});
+Object.assign(column.uk,{"name": "Авторські колонки", "featured": "Вибрана колонка", "weekly": ""});
+Object.assign(ui.en,{"intro": "I write about business, people and decisions that change the way we work. Stories from my own entrepreneurial experience, observations from Milan and questions about digital innovation I am still exploring.", "storyIntro": "Five personal chapters: from Sokyriany and my first profession to Milan and a new chapter of learning.", "storyText": "I’m Marina Ravliuk. These five short chapters tell the story of how my plans, work and sense of identity have changed."});
+Object.assign(professional.en,{"title": "Stories from business", "intro": "Three stories from my own projects: starting out, growing a business and deciding what to do next."});
+Object.assign(themes.en,{"management": "People management", "money": "Business & pricing"});
+Object.assign(column.en,{"name": "Personal columns", "featured": "Featured column", "weekly": ""});
+Object.assign(ui.it,{"intro": "Scrivo di business, persone e decisioni che cambiano il nostro modo di lavorare. Storie della mia esperienza imprenditoriale, osservazioni da Milano e domande sull’innovazione digitale che sto ancora esplorando.", "storyIntro": "Cinque capitoli personali: da Sokyriany e dalla mia prima professione a Milano e a un nuovo percorso di studio.", "storyText": "Sono Marina Ravliuk. Questi cinque brevi capitoli raccontano come sono cambiati i miei progetti, il mio lavoro e la mia identità."});
+Object.assign(professional.it,{"title": "Storie di business", "intro": "Tre storie dei miei progetti: come ho iniziato, fatto crescere un’attività e deciso cosa fare dopo."});
+Object.assign(themes.it,{"management": "Gestione delle persone", "money": "Business e prezzi"});
+Object.assign(column.it,{"name": "Rubriche d’autrice", "featured": "Articolo in evidenza", "weekly": ""});
+Object.assign(ui.ru,{"intro": "Пишу о бизнесе, людях и решениях, которые меняют наш способ работать. Истории из моего предпринимательского опыта, наблюдения из Милана и вопросы о цифровых инновациях, на которые ищу ответы.", "storyIntro": "Пять личных глав: от Сокирян и первой профессии до Милана и нового этапа учёбы.", "storyText": "Я Марина Равлюк. Здесь пять небольших глав о том, как менялись мои планы, работа и представление о себе."});
+Object.assign(professional.ru,{"title": "Истории из бизнеса", "intro": "Три истории о моих проектах: как я начинала, развивала дело и решала, что делать дальше."});
+Object.assign(themes.ru,{"management": "Управление людьми", "money": "Бизнес и цена"});
+Object.assign(column.ru,{"name": "Авторские колонки", "featured": "Избранная колонка", "weekly": ""});
+
 const esc = (v) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const exists = (p) => access(p).then(() => true, () => false);
 const url = (lang, slug) => origin + prefix[lang] + '/' + slug;
@@ -253,7 +270,7 @@ const excerpts = {
     ru: 'Я назвала цену за свою работу и услышала: «Ого, дорого».',
   },
 };
-const columnExcerpt = (lang, slug, lead) => excerpts[slug]?.[lang] ?? clip(lead, 145);
+const columnExcerpt = (lang, slug, lead) => clip(lead, 180);
 
 const clip = (v, n = 158) => (v.length <= n ? v : v.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
@@ -356,7 +373,7 @@ for (const item of index) {
 }
 const story = entries.filter((e) => e.section === 'story');
 const cases = entries.filter((e) => e.section === 'case');
-const archivedSlugs = ["avtobus-proikhav-povz", "mriia-v-kredyt", "rik-koly-vse-zminylosia", "rozluchennia-i-viina", "sim-dniv"];
+const archivedSlugs = ["avtobus-proikhav-povz", "mriia-v-kredyt", "rik-koly-vse-zminylosia", "rozluchennia-i-viina", "sim-dniv", "perestaty-movchaty", "zminy-bazhan"];
 const notes = entries.filter((e) => e.section === 'notes').sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
 for (const entry of notes) if (entry.published && (!/^\d{4}-\d{2}-\d{2}$/.test(entry.published) || !Number.isFinite(Date.parse(entry.published)))) throw new Error(`Invalid publication date: ${entry.slug}`);
 for (const entry of notes) if (entry.published && entry.available.length !== langs.length) throw new Error(`Dated column requires all four translations: ${entry.slug}`);
@@ -402,7 +419,7 @@ for (const lang of langs) {
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
   </article>
-  ${professionalArticleSlugs.has(entry.slug) ? `<aside class="column-follow"><h2>${esc(professional[lang].title)}</h2>${professionalLinks(lang)}</aside>` : ''}
+  ${entry.section === 'case' ? `<p class="back"><a href="${path(lang, 'cases')}">${esc(professional[lang].projects)} →</a></p>` : ''}
   ${shareBlock(lang, url(lang, entry.slug))}
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
     ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)} · ${prev.num}</small><em>${esc(prev.theme)}</em><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
@@ -430,7 +447,7 @@ for (const lang of langs) {
   const card = (e) => {
     const l = pick(e); const v = e.versions[l];
     const lead = (v.blocks.find((b) => b.kind === 'lead') ?? v.blocks[0]).text;
-    return `<li><a href="${path(l, e.slug)}">${dateMarkup(lang, e)}<span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(columnExcerpt(l, e.slug, lead))}</span><span class="m">→</span></a></li>`;
+    return `<li><a href="${path(l, e.slug)}">${dateMarkup(lang, e)}<span class="ch-theme">${esc(themes[lang][e.theme])}</span><span class="t">${esc(v.title)}${badge(e)}</span><span class="ch-lead">${esc(columnExcerpt(l, e.slug, lead))}</span><span class="m">→</span></a></li>`;
   };
   const featured = featuredNote.versions[pick(featuredNote)];
   const featuredLead = featured.blocks.find((block) => block.kind === 'lead') ?? featured.blocks[0];
@@ -446,24 +463,22 @@ for (const lang of langs) {
     <h1>${esc(t.title)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
-  <section class="column-section" aria-labelledby="topics-title"><h2 class="shelf-title" id="topics-title">${esc(t.topicTitle)}</h2><ul class="cards column-cards">${t.topics.map(topic=>`<li><span class="t">${esc(topic)}</span></li>`).join('')}</ul></section>
+  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=cases.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>
-      <p class="column-cadence">${esc(c.weekly)}</p>
     </div>
     <a class="column-feature" href="${featuredPath}">
-      <span class="kicker">${esc(featuredNote.published ? c.latest : c.featured)}${featuredNote.published ? ' · ' + dateMarkup(lang, featuredNote) : ''}</span>
+      <span class="kicker">${esc(featuredNote.published ? c.latest : c.featured)}${featuredNote.published ? ' · ' + dateMarkup(lang, featuredNote) : ''} · ${esc(themes[lang][featuredNote.theme])}</span>
       <h3>${esc(featured.title)}</h3>
       <p>${esc(columnExcerpt(pick(featuredNote), featuredNote.slug, featuredLead.text))}</p>
       <span class="column-action">${esc(c.read)} <span aria-hidden="true">→</span></span>
     </a>
     <h3 class="column-archive-heading">${esc(c.earlier)}</h3>
     <ul class="cards column-cards">${notes.filter((entry) => entry !== featuredNote).map(card).join('')}</ul>
-    ${followBlock(lang)}
   </section>
-  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=cases.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
   <section class="column-section" id="story"><h2 class="shelf-title">${esc(t.story)}</h2><p class="shelf-intro">${esc(t.storyIntro)}</p><p><a class="column-action" href="${path(lang, 'my-story')}">${esc(t.story)} →</a></p><p><a href="${path(lang, 'now')}">${esc(t.learning)} →</a></p></section>
+  ${followBlock(lang)}
   ${supportBlock(lang)}
 </main>
 ` + footer(lang);
@@ -473,7 +488,7 @@ for (const lang of langs) {
   storyAlternates.push(['x-default', url('en','my-story')]);
   const storyPage = head({lang,title:t.storyTitle,description:t.storyText,canonical:url(lang,'my-story'),alternates:storyAlternates,type:'website'})
     + topbar(lang,languageLinks(lang,langs,'my-story'))
-    + `<main class="journal"><header class="journal-head"><h1>${esc(t.story)}</h1><p class="intro">${esc(t.storyText)}</p></header><section class="column-section"><h2 class="shelf-title">${esc(professional[lang].title)}</h2><ol class="timeline">${cases.map(chapter).join('')}</ol></section><section class="column-section"><h2 class="shelf-title">${esc(t.all)}</h2><ol class="timeline">${story.map(chapter).join('')}</ol></section><p class="back"><a href="${path(lang,'journal')}">← ${esc(t.diary)}</a> · <a href="${path(lang,'now')}">${esc(t.learning)} →</a></p></main>` + footer(lang);
+    + `<main class="journal"><header class="journal-head"><h1>${esc(t.story)}</h1><p class="intro">${esc(t.storyText)}</p></header><section class="column-section"><h2 class="shelf-title">${esc(t.all)}</h2><ol class="timeline">${story.map(chapter).join('')}</ol></section><p class="back"><a href="${path(lang,'journal')}">← ${esc(t.diary)}</a> · <a href="${path(lang,'now')}">${esc(t.learning)} →</a></p></main>` + footer(lang);
   await writeFile(`dist${prefix[lang]}/my-story.html`,storyPage);
   sitemap.push(url(lang,'my-story'));
   for (const slug of archivedSlugs) {

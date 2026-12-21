@@ -1,29 +1,19 @@
-# Due scuole, e le ore degli insegnanti le contavo ancora io
+# Due scuole e una calcolatrice
 
-^ Quando due centri didattici hanno iniziato a funzionare, ciascuno con il suo team, mi sono finalmente concessa di pensare: ce l’ho fatta.
+^ Nelle foto avevo due spazi didattici e due team. Dietro le quinte aprivo il budget e contavo le ore degli insegnanti. È il lato meno glamour della crescita.
 
-Nelle foto c’erano i loghi, gli orari e due team, mentre io chiudevo Instagram, aprivo il bilancio e contavo le ore degli insegnanti. A volte, nello stesso minuto, ero fiera di quello che avevo costruito e non sapevo come sarei arrivata al mese dopo. Fare impresa è un ottimo allenamento a tenere in testa due pensieri opposti nello stesso momento, e se i filosofi la chiamano dialettica, io allora la chiamavo semplicemente martedì.
+Mi piaceva costruire team. Per molto tempo, però, ho tenuto alcune decisioni per me, un'abitudine di quando facevo tutto da sola. Più cresceva l'attività, più tutti sentivano quanto dipendeva da me. Me compresa.
 
-## Quello che facevo ancora da sola
+## Non un altro sito
 
-Avere un’attività mia mi ha dato il diritto di prendere decisioni che prima aspettavo dagli altri, e insieme a quel diritto è arrivata la responsabilità verso le persone che ora aspettavano decisioni da me. Ho imparato a parlare quando avrei voluto rimandare una conversazione, e a sedermi allo stesso tavolo con il team quando sarebbe stato più comodo dare semplicemente un ordine, ed è proprio in quei piccoli momenti scomodi, come capisco adesso, che avveniva la mia vera crescita come responsabile.
+Iscrizioni alle lezioni, orari, pagamenti, promemoria: attività che si ripetevano. Ho creato un sito e dei bot, poi nel 2023 una piattaforma digitale per la didattica e l'amministrazione. Non mi serviva uno strumento di moda, ma un modo per organizzare il lavoro di ogni giorno.
 
-Ogni scuola aveva ormai il suo team, ma certe decisioni le tenevo ancora per me, perché l’abitudine di controllare tutto mi era rimasta da quando avevo cominciato da sola. In ingegneria si chiama collo di bottiglia: tutto passa per un solo punto, e la velocità dell’intero sistema è pari alla velocità di quel punto. Quel punto ero io, e più l’attività cresceva, più lo sentivo dolorosamente.
+Nel frattempo imparavo a delegare. La parte più difficile era accettare che gli altri facessero le cose diversamente da me. A volte persino meglio, un piccolo esame per il mio ego.
 
-! Volevo che le persone accanto a me potessero diventare più brave di me nel loro lavoro.
+Nell'autunno 2024 mi sono trasferita a Milano. La scuola ha continuato a lavorare a Kyiv e online, mentre la gestivo da remoto. Nel 2025 ho venduto l'attività.
 
-Per riuscirci dovevo lasciare loro più spazio, e la cosa più difficile era accettare che certe cose le avrebbero fatte diversamente da me e, cosa ancora più fastidiosa per il mio ego, a volte meglio. Gli psicologi spiegano il bisogno di controllare tutto con la paura dell’incertezza, e oggi vedo che il mio controllo riguardava meno la qualità e più l’ansia. Lasciando andare i compiti, imparavo a fidarmi non solo delle persone ma anche di me stessa, perché se so scegliere un team, ho il diritto di appoggiarmici.
+## Cosa ho imparato
 
-## Quello che ho affidato al sistema
+Non ho misurato le ore risparmiate allora grazie alla piattaforma, quindi non posso indicare una percentuale. Ma so che il problema era più ampio della tecnologia: responsabilità del team, accesso alle informazioni e possibilità di lavorare senza la mia presenza fisica.
 
-Per non affogare, ho cominciato ad affidare al sistema tutto ciò che si ripeteva ogni giorno: le prenotazioni delle lezioni, i pagamenti, i promemoria, gli orari. Ho fatto il sito e i bot, e nel 2023 ho messo in piedi per la scuola una piattaforma digitale tutta nostra per la didattica e l’amministrazione. Nessuno mi aveva assunta per farlo; semplicemente io non bastavo per tutto, e allora non immaginavo ancora che questa automazione sarebbe diventata la mia prima lezione pratica di trasformazione digitale.
-
-Nell’autunno del 2024 mi sono trasferita a Milano, e la scuola ha continuato a funzionare, sia a Kyiv sia online, perché c’era il team e io la gestivo a distanza. È stata la prima volta che ho visto di aver costruito qualcosa che non si reggeva solo su di me, ed è stata una sensazione strana: un po’ di orgoglio, e un po’ di gelosia per un sistema mio che se la cavava così tranquillamente senza di me.
-
-Dal punto di vista del Digital Innovation Management, il problema non era semplicemente creare un sito o un bot. Era far sì che due sedi, team, pagamenti, orari e clienti dipendessero meno dalla mia presenza in ogni operazione. La piattaforma del 2023 è stata parte della soluzione e la gestione da Milano ne ha mostrato il valore pratico. Non ho dati precisi sul tempo risparmiato allora, quindi non invento percentuali.
-
-+ Se tutto passa da te, non sei la manager, sei il collo di bottiglia.
-
-+ Delegare significa accettare che sarà fatto diversamente. A volte meglio.
-
-+ Affida la routine quotidiana a un sistema prima che sia lei a prendersi te.
+Oggi, quando penso al cambiamento digitale in azienda, mi chiedo prima: cosa non funziona nel processo? E se fossi io stessa il collo di bottiglia?

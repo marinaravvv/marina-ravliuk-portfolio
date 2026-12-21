@@ -3,25 +3,25 @@
   "en": [
     "",
     "Mari in Milan · Journal",
-    "Business, strategy and digital innovation, seen through the eyes of an entrepreneur in Milan. I explore real business cases, customer experience, management decisions and the value of technology. I distinguish observation from evidence and hypotheses from results.",
+    "I write about business, people and decisions that change the way we work. Stories from my own entrepreneurial experience, observations from Milan and questions about digital innovation I am still exploring.",
     "Read the journal"
   ],
   "uk": [
     "",
     "Mari in Milan · Журнал",
-    "Бізнес, стратегія та цифрові інновації очима підприємниці в Мілані. Досліджую реальні бізнес-кейси, клієнтський досвід, управлінські рішення та цінність технологій. Відокремлюю спостереження від доказів, а гіпотези від результатів.",
+    "Я пишу про бізнес, людей і рішення, які змінюють те, як ми працюємо. Історії з мого підприємницького досвіду, спостереження з Мілана й питання про цифрові інновації, на які я шукаю відповіді.",
     "Читати журнал"
   ],
   "it": [
     "",
     "Mari in Milan · Journal",
-    "Business, strategia e innovazione digitale attraverso lo sguardo di un’imprenditrice a Milano. Esploro casi aziendali reali, esperienza del cliente, decisioni manageriali e valore della tecnologia. Distinguo osservazioni, evidenze, ipotesi e risultati.",
+    "Scrivo di business, persone e decisioni che cambiano il nostro modo di lavorare. Storie della mia esperienza imprenditoriale, osservazioni da Milano e domande sull’innovazione digitale che sto ancora esplorando.",
     "Leggi il journal"
   ],
   "ru": [
     "",
     "Mari in Milan · Журнал",
-    "Бизнес, стратегия и цифровые инновации глазами предпринимательницы в Милане. Исследую реальные бизнес-кейсы, клиентский опыт, управленческие решения и ценность технологий. Различаю наблюдения, доказательства, гипотезы и результаты.",
+    "Пишу о бизнесе, людях и решениях, которые меняют наш способ работать. Истории из моего предпринимательского опыта, наблюдения из Милана и вопросы о цифровых инновациях, на которые ищу ответы.",
     "Читать журнал"
   ]
 };
