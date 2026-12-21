@@ -32,6 +32,8 @@ Quando oggi penso a casa, mi chiedo: dove sto bene adesso? Per ora la risposta �
 
 > Non so dove vivrò dopo. So quale sensazione sto cercando.
 
+Milano oggi non è solo il luogo in cui vivo, ma anche l’ambiente in cui voglio crescere professionalmente. Sto imparando a conoscere meglio lingua e cultura locali e mi preparo agli studi di gestione dell’innovazione. Mi interessa osservare le aziende italiane, i loro prodotti e le loro decisioni, sapendo che sto ancora conoscendo questo mercato.
+
 + Un piano B che non avevi previsto a volte si rivela migliore del piano A.
 
 + Un biglietto di sola andata disciplina meglio di qualsiasi coach.

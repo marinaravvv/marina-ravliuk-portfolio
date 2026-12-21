@@ -72,6 +72,56 @@ const newsletter = {
   ru: { title:'Новая колонка на вашу почту', intro:'Оставьте email, и я буду раз в неделю присылать вам ссылку на новый текст.', email:'Ваш email', consent:'Хочу получать новые тексты Марины Равлюк по электронной почте.', button:'Подписаться', sent:'Если вы ещё не подписаны, проверьте почту и подтвердите подписку.', error:'Не удалось оформить подписку. Попробуйте чуть позже.', preview:'Это предварительная версия. Письмо не отправлено.', privacy:'О подписке и приватности', details:'Я храню email, язык и дату согласия, чтобы отправлять колонку через Resend. Неподтверждённые адреса не используются для рассылки. Отписаться можно в каждом письме. По вопросам доступа или удаления данных: info@marinaravliuk.com.', threads:'Также можно следить в Threads' },
 };
 
+const professional = {
+  "en": {
+    "title": "Business & innovation in practice",
+    "intro": "Start with the stories behind my work: building an education business, redesigning its operations and creating new products.",
+    "projects": "Explore my completed projects",
+    "contact": "Discuss a business challenge",
+    "labels": [
+      "Testing demand before launching",
+      "Managing two locations and digitising operations",
+      "Product thinking and building a community"
+    ]
+  },
+  "uk": {
+    "title": "Бізнес та інновації на практиці",
+    "intro": "Почніть з історій про мій реальний досвід: створення освітнього бізнесу, зміни операційних процесів і запуск нових продуктів.",
+    "projects": "Переглянути реалізовані проєкти",
+    "contact": "Обговорити бізнес-задачу",
+    "labels": [
+      "Перевірка попиту перед запуском",
+      "Управління двома локаціями та цифровізація процесів",
+      "Продуктове мислення й розвиток спільноти"
+    ]
+  },
+  "it": {
+    "title": "Business e innovazione nella pratica",
+    "intro": "Parti dalle storie dietro il mio lavoro: costruire un’attività educativa, ripensare i processi e creare nuovi prodotti.",
+    "projects": "Scopri i progetti realizzati",
+    "contact": "Parliamo di una sfida aziendale",
+    "labels": [
+      "Verificare la domanda prima del lancio",
+      "Gestire due sedi e digitalizzare i processi",
+      "Product thinking e crescita di una comunità"
+    ]
+  },
+  "ru": {
+    "title": "Бизнес и инновации на практике",
+    "intro": "Начните с историй о моём реальном опыте: создание образовательного бизнеса, изменение процессов и запуск новых продуктов.",
+    "projects": "Посмотреть реализованные проекты",
+    "contact": "Обсудить бизнес-задачу",
+    "labels": [
+      "Проверка спроса перед запуском",
+      "Управление двумя локациями и цифровизация процессов",
+      "Продуктовое мышление и развитие сообщества"
+    ]
+  }
+};
+const professionalSlugs = ['moya-istoriia','dvi-shkoly','vid-podorozhei-do-ai'];
+const professionalArticleSlugs = new Set([...professionalSlugs,'mriia-v-kredyt','koly-kamera-vymknulasia','tsina-moho-chasu','hraty-v-dovhu','yakshcho-vzhe-ne-poklykannia']);
+const professionalLinks = (lang) => '<p><a href="' + prefix[lang] + '/cases">' + esc(professional[lang].projects) + ' →</a> · <a href="' + homePath[lang] + '/#project-form">' + esc(professional[lang].contact) + ' →</a></p>';
+
 const themes = {
   uk: { roots: 'Коріння', path: 'Шлях', start: 'Перша справа', debt: 'Борги', choice: 'Вибір', health: 'Тіло', voice: 'Голос', team: 'Команда', burnout: 'Втома', move: 'Переїзд', home: 'Дім', letgo: 'Відпустити', next: 'Нове', strategy: 'Стратегія', money: 'Гроші', psychology: 'Психологія', philosophy: 'Філософія' },
   en: { roots: 'Roots', path: 'The road', start: 'First venture', debt: 'Debt', choice: 'Choice', health: 'Body', voice: 'Voice', team: 'Team', burnout: 'Burnout', move: 'Moving', home: 'Home', letgo: 'Letting go', next: 'What’s next', strategy: 'Strategy', money: 'Money', psychology: 'Psychology', philosophy: 'Philosophy' },
@@ -291,6 +341,7 @@ for (const lang of langs) {
   <article class="essay-body">
     ${renderBody(page.blocks, lang)}
   </article>
+  ${professionalArticleSlugs.has(entry.slug) ? `<aside class="column-follow"><h2>${esc(professional[lang].title)}</h2>${professionalLinks(lang)}</aside>` : ''}
   ${shareBlock(lang, url(lang, entry.slug))}
   ${prev || next ? `<nav class="chapters" aria-label="${esc(t.story)}">
     ${prev ? `<a class="chapter-prev" href="${prev.href}"><small>← ${esc(t.prev)} · ${prev.num}</small><em>${esc(prev.theme)}</em><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
@@ -334,6 +385,7 @@ for (const lang of langs) {
     <h1>${esc(t.title)}</h1>
     <p class="intro">${esc(t.intro)}</p>
   </header>
+  <section class="column-section" aria-labelledby="professional-title"><div class="column-heading"><h2 class="shelf-title" id="professional-title">${esc(professional[lang].title)}</h2></div><p class="shelf-intro">${esc(professional[lang].intro)}</p><ul class="cards column-cards">${professionalSlugs.map((slug, i) => {const e=story.find(item=>item.slug===slug);return `<li><a href="${path(lang,slug)}"><span class="t">${esc(e.versions[lang].title)}</span><span class="ch-lead">${esc(professional[lang].labels[i])}</span><span class="m">→</span></a></li>`;}).join('')}</ul>${professionalLinks(lang)}</section>
   <section class="column-section" id="notes" aria-labelledby="column-title">
     <div class="column-heading">
       <h2 class="shelf-title" id="column-title">${esc(c.name)}</h2>

@@ -22,6 +22,8 @@ At the same time I saw my country in a new way. People who were at their own lim
 
 > Back then I didn’t yet know whether I wanted to live in Ukraine for good. I felt a strong bond with my country and the people holding it together. At the same time it mattered to me to keep the ability to choose. I wanted to live where I could feel at peace.
 
+This is not a business story, and I do not want to turn it into a professional case study. It is about choosing one's own direction and people supporting one another when circumstances change. I carry those values into the next chapter of my life.
+
 + “Have to” often means “I’m afraid to decide for myself”.
 
 + The fear of leaving and the wish to stay look the same. Only an honest question tells them apart.

@@ -20,6 +20,8 @@ Oggi penso che saper chiudere al momento giusto qualcosa di importante sia un’
 
 > Ma ho portato con me la capacità di partire in piccolo, riunire le persone e portare un’idea fino al primo lancio. Più avanti tutto questo mi è servito in un lavoro completamente diverso.
 
+Nel nuovo percorso porto non il titolo della mia professione precedente, ma le competenze: creazione di prodotti, lavoro con i clienti, gestione del team, comunicazione e processi. Non penso che questo mi renda automaticamente esperta di ogni settore. Per questo voglio integrare l’esperienza pratica con conoscenze di base su business e innovazione.
+
 + Gli anni investiti non ti obbligano a continuare.
 
 + Una vocazione ha una data di scadenza. È più onesto accorgersene che lasciarla scadere.

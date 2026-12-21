@@ -22,6 +22,8 @@ In quel periodo ho visto il mio paese con occhi nuovi. Persone che erano al limi
 
 > Allora non sapevo ancora se volevo vivere in Ucraina per sempre. Sentivo un legame forte con il mio paese e con le persone che lo tenevano unito. Allo stesso tempo per me era importante lasciarmi la possibilità di scegliere. Volevo vivere dove potessi sentirmi in pace.
 
+Questa non è una storia di business e non voglio trasformarla in un caso professionale. Parla della possibilità di scegliere la propria direzione e di persone che si sostengono quando cambiano le circostanze. Porto questi valori nel prossimo capitolo della mia vita.
+
 + «Si deve» spesso significa «ho paura di decidere da sola».
 
 + La paura di andarsene e il desiderio di restare si somigliano. Solo una domanda onesta li distingue.

@@ -26,6 +26,8 @@ Sometimes I think a personal AI agent would notice right away how many times Iâ€
 
 For now the plan for tomorrow is simple: get up at the first alarm.
 
+From a change management perspective, the alarm clock illustrates a problem: intention does not equal execution. I want to learn how companies turn strategy into daily actions, define progress indicators and revise their approach when it fails. I want to use the same principle in my studies, without making ten-year promises to myself.
+
 + A big plan lives in a small morning move.
 
 + A decision made in the evening needs protecting from your morning self.

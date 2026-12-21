@@ -20,6 +20,8 @@ My phone can have a perfect timetable. The bus, it seems, hasn’t heard about i
 
 > And if the bus drives past me again, I can still be angry and glad that this is where I live.
 
+Ordinary days in Milan also teach me to observe. As a passenger, shopper or service user, I see how a promise and the actual experience can differ. It is a small reminder about the customer journey: improve what genuinely helps people on an ordinary day, not only what looks good in a presentation.
+
 + Life in photos and life on the street are two different versions. Both are real, but you have to live in the second one.
 
 + You feel home on an ordinary day, not a festive one.

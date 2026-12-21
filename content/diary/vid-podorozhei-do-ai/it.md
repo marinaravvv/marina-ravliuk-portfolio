@@ -16,7 +16,7 @@ Questo progetto mi ha insegnato il pensiero di prodotto. Prima del lancio pensav
 
 Nella scuola avevo un team. In Mamma Mia Trips no, ed è proprio questo che si è rivelato la parte più preziosa. Per la prima volta ho dovuto costruire tutto da sola: l'idea, il prodotto, i processi, la comunicazione e ciò che li tiene insieme. E ho notato che la soddisfazione più grande non me la davano gli eventi in sé, ma i sistemi che fanno funzionare tutto.
 
-! Non ho cambiato professione. Ho trovato ciò che amo davvero nella mia.
+! Ho cambiato professione, ma ho capito poco a poco cosa unisce le mie esperienze.
 
 Per questo ho chiuso il progetto consapevolmente. Organizzare eventi richiedeva troppo lavoro manuale e rendeva troppo poco, e io sapevo già dove volevo andare. Mamma Mia Trips non è stato un errore. È stato un gradino su cui ho imparato a costruire da sola e ho capito che voglio costruire sistemi.
 
@@ -27,6 +27,8 @@ Oggi creo agenti AI e automazioni per le aziende. Campi estivi, viaggi e agenti 
 Questa esperienza mi ha anche fatto pensare alla crescita. Ho capito che voglio fare più che creare soluzioni digitali: capire perché servono alle aziende, come cambiano i processi e come valutarne il valore. Per questo dichiaro il 2027 il mio anno di studio e mi preparo a candidarmi alla laurea magistrale in gestione dell’innovazione a Milano. Digital Innovation Management è la mia prossima direzione professionale.
 
 > Ogni progetto che ho costruito mi ha insegnato il successivo. Questo mi ha insegnato a costruire senza un team, mi ha portata all'AI e mi ha mostrato dove crescere.
+
+Per me Mamma Mia Trips resta un esempio di lavoro sul prodotto: sei incontri, oltre trecento persone incontratesi dal vivo, una comunità di oltre mille e la decisione di fermarmi quando il modello operativo non era più coerente con il mio obiettivo. Questi numeri mostrano la portata reale del progetto, non ne dimostrano il successo finanziario. Ora voglio affrontare i nuovi progetti unendo esigenze dei clienti, modello di business, operazioni e tecnologia.
 
 + Le persone vengono per l'evento e tornano per le loro persone.
 

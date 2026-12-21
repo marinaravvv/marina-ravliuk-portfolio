@@ -20,6 +20,8 @@ Pascal scriveva che tutta l’infelicità degli uomini deriva dal non saper star
 
 > Alcuni ospiti mi sono rimasti accanto proprio per quello che in onda non ci siamo mai detti.
 
+Quelle quattro puntate del podcast sono state per me un esercizio di ricerca attraverso la conversazione. Nel business e nei prodotti digitali voglio seguire lo stesso principio: prima ascoltare come le persone raccontano il loro problema, poi formulare una soluzione. Altrimenti si può creare un ottimo prodotto che non serve a nessuno.
+
 + La cosa più importante in una conversazione arriva spesso dopo la pausa, non al suo posto.
 
 + Voler essere pagata per un lavoro sincero non contraddice la sincerità.

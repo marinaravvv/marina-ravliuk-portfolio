@@ -26,6 +26,8 @@ A volte penso che un agente AI personale noterebbe subito quante volte ho rimand
 
 Intanto il piano per domani è semplice: alzarmi alla prima sveglia.
 
+Dal punto di vista della gestione del cambiamento, la sveglia mostra un problema: intenzione non significa esecuzione. Voglio studiare come le aziende trasformano la strategia in azioni quotidiane, definiscono indicatori di progresso e cambiano approccio quando non funziona. Voglio applicare lo stesso principio allo studio, senza promettermi oggi i prossimi dieci anni.
+
 + Un grande piano vive in una piccola mossa del mattino.
 
 + Una decisione presa la sera va protetta dalla te del mattino.

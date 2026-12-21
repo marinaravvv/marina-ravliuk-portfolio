@@ -28,6 +28,8 @@ So I write this story first of all for myself. I want to go back to that girl an
 
 I leave this story here for anyone who knows the feeling of life passing by while you try to please everyone around you. Maybe you’ll recognise something of your own in it, or maybe you’ll just smile and think: here’s another straight-A student of being convenient who has finally decided to leave the class.
 
+When I think about working with people and developing businesses now, listening matters more to me than ready-made answers. If people are afraid to speak up about problems, a manager cannot see the full picture. I want to help create environments where difficult questions can be asked without fear of getting things wrong.
+
 + Silence isn’t free. It just sends the bill later.
 
 + Rules learned in childhood can be rewritten. First you have to at least read them.

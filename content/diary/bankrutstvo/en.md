@@ -24,6 +24,8 @@ Honestly, I’m still not sure I’ve learned to stop in time. Now at least I ch
 
 After my treatment I slowly returned to my usual routine. And I caught myself wanting, above all, a calm ordinary day.
 
+I look at efficiency differently after this. The number of projects and a full calendar do not show whether a business is structured in a healthy way. Operational changes need to reduce dependence on one person and leave the team with a realistic workload. To me that is a management question, not just an automation question.
+
 + An empty hour in the calendar isn’t a threat. It’s a place where you can hear yourself.
 
 + Being needed and feeling well are not the same thing.

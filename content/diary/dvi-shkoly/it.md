@@ -16,9 +16,11 @@ Per riuscirci dovevo lasciare loro più spazio, e la cosa più difficile era acc
 
 ## Quello che ho affidato al sistema
 
-Per non affogare, ho cominciato ad affidare al sistema tutto ciò che si ripeteva ogni giorno: le prenotazioni delle lezioni, i pagamenti, i promemoria, gli orari. Ho fatto il sito e i bot, e nel 2023 ho messo in piedi per la scuola una piattaforma digitale tutta nostra per la didattica e l’amministrazione. Nessuno mi aveva assunta per farlo; semplicemente io non bastavo per tutto, e allora non immaginavo ancora che proprio questa automazione forzata sarebbe diventata un giorno la mia professione.
+Per non affogare, ho cominciato ad affidare al sistema tutto ciò che si ripeteva ogni giorno: le prenotazioni delle lezioni, i pagamenti, i promemoria, gli orari. Ho fatto il sito e i bot, e nel 2023 ho messo in piedi per la scuola una piattaforma digitale tutta nostra per la didattica e l’amministrazione. Nessuno mi aveva assunta per farlo; semplicemente io non bastavo per tutto, e allora non immaginavo ancora che questa automazione sarebbe diventata la mia prima lezione pratica di trasformazione digitale.
 
 Nell’autunno del 2024 mi sono trasferita a Milano, e la scuola ha continuato a funzionare, sia a Kyiv sia online, perché c’era il team e io la gestivo a distanza. È stata la prima volta che ho visto di aver costruito qualcosa che non si reggeva solo su di me, ed è stata una sensazione strana: un po’ di orgoglio, e un po’ di gelosia per un sistema mio che se la cavava così tranquillamente senza di me.
+
+Dal punto di vista del Digital Innovation Management, il problema non era semplicemente creare un sito o un bot. Era far sì che due sedi, team, pagamenti, orari e clienti dipendessero meno dalla mia presenza in ogni operazione. La piattaforma del 2023 è stata parte della soluzione e la gestione da Milano ne ha mostrato il valore pratico. Non ho dati precisi sul tempo risparmiato allora, quindi non invento percentuali.
 
 + Se tutto passa da te, non sei la manager, sei il collo di bottiglia.
 

@@ -16,9 +16,11 @@ Quando coprivo un prestito con un altro, pensavo soprattutto alla rata successiv
 
 Ora, quando dico un prezzo, penso a quante ore darò a quel lavoro. E se lo accetterei per la stessa cifra, se non avessi paura che il cliente se ne vada. Credo che proprio questa domanda mostri quanto sono cresciuta: un tempo calcolavo come non perdere un cliente, ora calcolo come non perdere me stessa nel lavoro che accetto.
 
-A volte un cliente vede quanto tempo fa risparmiare l’AI e chiede del prezzo. Spiego di cosa rispondo io: come è configurato tutto, cosa viene verificato prima del lancio e come il sistema funzionerà per il team. La macchina lavora in fretta. La responsabilità di ciò che fa resta comunque a una persona.
+A volte un cliente vede solo uno strumento digitale e chiede del prezzo, senza vedere il lavoro dietro la sua implementazione. Spiego di cosa rispondo io: come è configurato tutto, cosa viene verificato prima del lancio e come il sistema funzionerà per il team. La macchina lavora in fretta. La responsabilità di ciò che fa resta comunque a una persona.
 
 > A volte, dopo aver detto il prezzo, cala il silenzio. Un tempo mi affrettavo a riempirlo. Ora lo lascio stare.
+
+Nei progetti digitali il prezzo dovrebbe dipendere non dal numero di strumenti AI usati, ma dal lavoro concordato, dalla complessità dell’implementazione e dal valore aziendale atteso. Voglio discutere con il cliente cosa misurare dopo il lancio: tempi di lavoro, errori, velocità del servizio o un altro indicatore concordato. Senza promettere un risultato non ancora verificato.
 
 + Uno sconto che nessuno ha chiesto risponde alla tua paura, non al cliente.
 

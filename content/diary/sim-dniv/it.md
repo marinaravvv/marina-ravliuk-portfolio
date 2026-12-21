@@ -20,6 +20,8 @@ Dopo questo viaggio ho cominciato a guardare in un altro modo le cose più ordin
 
 > Per me i soldi sono libertà di scelta.
 
+È anche una storia di come le condizioni influenzano le decisioni. Informazioni tempestive, accesso affidabile agli strumenti e possibilità di riposare cambiano il modo in cui si lavora. Quando penso all’innovazione digitale voglio ricordarmi degli utenti e del loro ambiente, non solo delle funzioni del sistema.
+
 + Il comfort non è un lusso, se è la condizione per pensare e lavorare.
 
 + Le cose più preziose diventano in fretta sfondo. A volte bisogna spegnere la luce per vederle.

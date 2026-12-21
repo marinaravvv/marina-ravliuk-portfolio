@@ -48,6 +48,8 @@ With time it got easier. Sometimes I still dream of hospital lights and blood. I
 
 Simone Weil wrote that attention is the rarest and purest form of generosity. That year I had no attention for anyone, not even for myself. All of it went into getting through one more week between tests. Now I’m learning to give it more slowly, and first of all to myself, and perhaps this is the most important thing that year taught me: strength isn’t about enduring everything in silence, but about learning, after it all, to live again rather than merely function.
 
+I do not measure this experience in professional achievements. It taught me not to treat myself as a resource that can be used without end. As I think about my future work and studies, I want to leave room for health, rest and life outside work.
+
 + Paying for yourself alone is hard. But it’s also proof that you can.
 
 + A search engine at three in the morning is a bad doctor.
