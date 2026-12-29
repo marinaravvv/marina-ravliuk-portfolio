@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /regali/
 
 Sitemap: https://marinaravliuk.com/sitemap.xml
